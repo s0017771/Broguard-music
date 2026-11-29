@@ -361,6 +361,11 @@
     Bb: { tonic: 13, minor: false, names: ["Bb","C","D","Eb","F","G","A"] },
     Eb: { tonic: 9,  minor: false, names: ["Eb","F","G","Ab","Bb","C","D"] },
     Ab: { tonic: 12, minor: false, names: ["Ab","Bb","C","Db","Eb","F","G"] },
+    Db: { tonic: 8,  minor: false, names: ["Db","Eb","F","Gb","Ab","Bb","C"] },
+    Gb: { tonic: 11, minor: false, names: ["Gb","Ab","Bb","Cb","Db","Eb","F"] },
+    "F#": { tonic: 10, minor: false, names: ["F#","G#","A#","B","C#","D#","E#"] },
+    "C#": { tonic: 7,  minor: false, names: ["C#","D#","E#","F#","G#","A#","B#"] },
+    Cb: { tonic: 7,  minor: false, names: ["Cb","Db","Eb","Fb","Gb","Ab","Bb"] },
     // 단조
     Am:  { tonic: 12, minor: true, names: ["A","B","C","D","E","F","G"] },
     Em:  { tonic: 9,  minor: true, names: ["E","F#","G","A","B","C","D"] },
@@ -370,7 +375,13 @@
     Dm:  { tonic: 8,  minor: true, names: ["D","E","F","G","A","Bb","C"] },
     Gm:  { tonic: 11, minor: true, names: ["G","A","Bb","C","D","Eb","F"] },
     Cm:  { tonic: 7,  minor: true, names: ["C","D","Eb","F","G","Ab","Bb"] },
-    Fm:  { tonic: 10, minor: true, names: ["F","G","Ab","Bb","C","Db","Eb"] }
+    Fm:  { tonic: 10, minor: true, names: ["F","G","Ab","Bb","C","Db","Eb"] },
+    Bbm: { tonic: 13, minor: true, names: ["Bb","C","Db","Eb","F","Gb","Ab"] },
+    Ebm: { tonic: 9,  minor: true, names: ["Eb","F","Gb","Ab","Bb","Cb","Db"] },
+    Abm: { tonic: 12, minor: true, names: ["Ab","Bb","Cb","Db","Eb","Fb","Gb"] },
+    "G#m": { tonic: 11, minor: true, names: ["G#","A#","B","C#","D#","E","F#"] },
+    "D#m": { tonic: 8,  minor: true, names: ["D#","E#","F#","G#","A#","B","C#"] },
+    "A#m": { tonic: 12, minor: true, names: ["A#","B#","C#","D#","E#","F#","G#"] }
   };
   var QUAL_MAJ = ["", "m", "m", "", "", "m", "dim"];
   var QUAL_MIN = ["m", "dim", "", "m", "m", "", ""];
@@ -1613,7 +1624,7 @@
       return lm ? lm[1] : null;
     });
     var rawWithChords = rawBars.slice(); /* 적힌 코드 포함 원문 — 재생성 때 글자 그대로 유지 */
-    rawBars = rawBars.map(function (b) { return b.replace(/"[^"]*"\s*/g, "").trim(); });
+    rawBars = rawBars.map(function (b) { return b.replace(/"[^"]*"\s*/g, "").replace(/\[[A-Za-z]+:[^\]]*\]\s*/g, "").trim(); }); /* 인라인 [K:]·[M:] 필드가 음표로 읽히지 않게 분석에서는 제거 (원문 유지 모드에는 그대로 남음) */
 
     /* 마디별 음 분석: 코드 추정 + 마디 길이 합산 */
     var noteRe = /([_^=]*)([A-Ga-g])([,']*)(\d*\/?\d*)/g;
