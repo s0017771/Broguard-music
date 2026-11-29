@@ -87,6 +87,33 @@ if (abcjsSrc) {
     assert.ok(chords >= 8, '8마디 모두 코드 추정(잘림 없음): ' + chords + '개 — ' + hist.slice(0, 140));
   });
 
+  await check('lab.html: 라라라 실전 재현(이음줄·슬러·임시표·도돌이·중간 코드) 16마디 전곡 + 주석 보존 + 왕복', async () => {
+    const REAL = ['X:1', 'T:라라라재현', 'C:SG 워너비', 'L:1/8', 'M:4/4', 'Q:1/4=80',
+      '%%score {RH LH}', 'V:RH clef=treble', 'V:LH clef=bass', 'K:C',
+      'V:RH',
+      ' CC CC/C/- CDEC | G4 z2 EF | GGGG A/-A/G FE/E/- | "C" D4 z2 EF | %4',
+      '"Am" cc/c/- c/B/A/-A/- A2 Ac | dd/d/- dd/d/- A2 z2 | FF F/-F/F/F/-F/- FFAc | d4 GA | %8',
+      ' gf/f/- f/ef/- f2 cd |"C" fe/e/- e/de/-"Am" e2 z2 |"D" dd/d/- dd/d/- dd ed/d/- | d4 z2 GA | %12',
+      ' (fe) e2 z ega | (ed) d2 z2 _ee | c4 z _e e2 |"C" c4 z4 :| %16',
+      'V:LH',
+      ' C,8 | C,8 | C,8 | C,8 | %4', ' A,,8 | D,8 | F,,8 | D,8 | %8',
+      ' G,,8 | F,8 | D,8 | G,8 | %12', ' C,8 | D,8 | C,8 | C,8 | %16'].join('\n');
+    const hist = await arrangeAndHistory(page, REAL);
+    assert.ok(/재분석 완료/.test(hist), '재분석 완료: ' + hist.slice(0, 140));
+    assert.ok(/\.\.\./.test(hist), '코드가 8개 넘음(16마디 전곡): ' + hist.slice(0, 140));
+    const regen = await page.inputValue('#abcInput');
+    const bars = regen.split('\n').filter(l => /^\[V:RH\]/.test(l))
+      .join(' ').split('|').filter(s2 => /[A-Ga-g]/.test(s2)).length;
+    assert.equal(bars, 16, '재생성 악보 16마디: ' + bars);
+    assert.ok(/%4\b/.test(regen) && /%16\b/.test(regen), '마디번호 주석 보존(%4…%16)');
+    // 왕복: 재생성본을 다시 재분석해도 16마디 그대로
+    const hist2 = await arrangeAndHistory(page, regen);
+    assert.ok(/재분석 완료/.test(hist2), '왕복 재분석 성공');
+    const bars2 = (await page.inputValue('#abcInput')).split('\n').filter(l => /^\[V:RH\]/.test(l))
+      .join(' ').split('|').filter(s2 => /[A-Ga-g]/.test(s2)).length;
+    assert.equal(bars2, 16, '왕복 후에도 16마디 유지: ' + bars2);
+  });
+
   await check('lab.html: 기존 [V:이름] 줄 형식도 그대로 재분석된다', async () => {
     const hist = await arrangeAndHistory(page, INLINE_FORM);
     assert.ok(/재분석 완료/.test(hist), '재분석 완료: ' + hist.slice(0, 120));
