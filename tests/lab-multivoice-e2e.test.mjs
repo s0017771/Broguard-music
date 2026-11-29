@@ -48,9 +48,13 @@ async function arrangeAndHistory(page, abc) {
   return page.evaluate(() => window.__st.join(' || '));
 }
 
-const BLOCK_FORM = ['X:1', 'T:블록형식', 'M:4/4', 'L:1/8', 'Q:1/4=90', 'V:1 treble', 'V:2 bass', 'K:C',
-  'V:1', '"C" C2 E2 G2 c2 | "G" d2 B2 G2 A2 |', '"F" A2 F2 A2 c2 | "C" c4 z4 |',
-  'V:2', 'C,4 G,4 | G,4 D4 |', 'F,4 A,4 | C,4 z4 |'].join('\n');
+// score2abc(xml2abc) 실전 모양: V: 블록 + 줄 끝 마디번호 주석(%4, %8) + 가사(w:) 줄
+const BLOCK_FORM = ['X:1', 'T:블록형식', 'M:4/4', 'L:1/8', 'Q:1/4=90', '%%score {RH LH}',
+  'V:RH treble', 'V:LH bass', 'K:C',
+  'V:RH', '"C" C2 E2 G2 c2 | "G" d2 B2 G2 A2 | "F" A2 F2 A2 c2 | "C" c4 z4 | %4',
+  'w: 라 라 라 라 라 라 라 라',
+  '"F" f2 e2 d2 c2 | "G" d2 e2 f2 g2 | "C" e2 c2 G2 E2 | "C" c8 | %8',
+  'V:LH', 'C,4 G,4 | G,4 D4 | F,4 A,4 | C,4 z4 | %4', 'F,8 | G,8 | C,8 | C,8 | %8'].join('\n');
 
 const INLINE_FORM = ['X:1', 'T:인라인형식', 'M:4/4', 'L:1/8', 'K:C',
   '[V:1] "C" C2 E2 G2 c2 | "G" d2 B2 G2 A2 |',
@@ -63,11 +67,24 @@ if (abcjsSrc) {
   await page.route(/abcjs.*\.js/, r => r.fulfill({ contentType: 'application/javascript', body: abcjsSrc }));
   await page.goto(`${base}/lab.html`, { waitUntil: 'domcontentloaded' });
 
-  await check('lab.html: V:이름 블록 형식(score2abc 출력)도 재분석된다', async () => {
+  await check('lab.html: V:이름 블록 형식(score2abc 출력) — 마디번호 주석·가사 줄이 있어도 전곡 재분석', async () => {
     const hist = await arrangeAndHistory(page, BLOCK_FORM);
-    assert.ok(/재분석 완료/.test(hist), '재분석 완료 메시지: ' + hist.slice(0, 120));
-    assert.ok(/C G F C/.test(hist), '적힌 코드 기호 존중(C G F C): ' + hist.slice(0, 120));
+    assert.ok(/재분석 완료/.test(hist), '재분석 완료 메시지: ' + hist.slice(0, 140));
+    assert.ok(/C G F C F G C C/.test(hist), '8마디 코드 전부 존중(첫 % 주석에서 잘리지 않음): ' + hist.slice(0, 140));
     assert.ok(!/해석할 수 없|찾지 못했/.test(hist), '오류 없음');
+    const bars = (await page.inputValue('#abcInput')).split('\n').filter(l => /^\[V:RH\]/.test(l))
+      .join(' ').split('|').filter(s2 => /[A-Ga-g]/.test(s2)).length;
+    assert.ok(bars >= 8, '재생성된 악보도 8마디 유지: ' + bars + '마디');
+  });
+
+  await check('lab.html: 단선율 + 줄 끝 % 주석도 전곡 분석(주석이 곡을 삼키지 않음)', async () => {
+    const SOLO = ['X:1', 'T:주석단선율', 'M:4/4', 'L:1/8', 'K:C',
+      'C2 E2 G2 c2 | d2 B2 G2 A2 | %2', 'A2 F2 A2 c2 | c4 z4 | %4',
+      'e2 g2 e2 c2 | d2 f2 d2 B2 | %6', 'c2 G2 E2 C2 | C8 | %8'].join('\n');
+    const hist = await arrangeAndHistory(page, SOLO);
+    assert.ok(/자동 반주 완료/.test(hist), '자동 반주 완료: ' + hist.slice(0, 120));
+    const chords = (hist.match(/추정 코드: ([^·]+)/) || [, ''])[1].trim().split(/\s+/).length;
+    assert.ok(chords >= 8, '8마디 모두 코드 추정(잘림 없음): ' + chords + '개 — ' + hist.slice(0, 140));
   });
 
   await check('lab.html: 기존 [V:이름] 줄 형식도 그대로 재분석된다', async () => {

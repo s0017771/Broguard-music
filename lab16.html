@@ -726,16 +726,16 @@
       for (var vi = 0; vi < lines.length; vi++) {
         var tV = lines[vi].trim();
         var vm = tV.match(/^\[V:([^\]]+)\]\s*(.*)$/);
-        if (vm) { curV = vm[1]; if (!firstVoice) firstVoice = curV; if (curV === firstVoice && vm[2]) parts.push(vm[2]); continue; }
+        if (vm) { curV = vm[1]; if (!firstVoice) firstVoice = curV; if (curV === firstVoice && vm[2]) parts.push(vm[2].replace(/%.*$/, "")); continue; }
         var vb = tV.match(/^V:\s*(\S+)/);            /* V:1 블록 형식(성부 선언 줄 따로) — score2abc 출력 */
         if (vb) { curV = vb[1]; if (!firstVoice) firstVoice = curV; continue; }
         if (!tV || tV.charAt(0) === "%" || /^[A-Za-z]:/.test(tV)) continue;
-        if (curV !== null && curV === firstVoice) parts.push(tV);
+        if (curV !== null && curV === firstVoice) parts.push(tV.replace(/%.*$/, ""));
       }
       if (!parts.length) return { error: "다중 성부 형식 해석 불가" };
       body = parts.join(" ");
     } else {
-      body = lines.slice(kIdx + 1).join(" ");
+      body = lines.slice(kIdx + 1).map(function (l2) { return l2.replace(/%.*$/, ""); }).join(" ");
     }
     body = body.replace(/%[^\n]*/g, " ").replace(/\{[^}]*\}/g, " ").replace(/~/g, "")
       .replace(/\|\]/g, "|").replace(/\|:|:\|/g, "|").replace(/\|\|/g, "|").replace(/\[[12]/g, " ");
@@ -1460,11 +1460,11 @@
       for (var vi = 0; vi < vLines.length; vi++) {
         var tV = vLines[vi].trim();
         var vm = tV.match(/^\[V:([^\]]+)\]\s*(.*)$/);
-        if (vm) { curV = vm[1]; if (!firstVoice) firstVoice = curV; if (curV === firstVoice && vm[2]) melodyParts.push(vm[2]); continue; }
+        if (vm) { curV = vm[1]; if (!firstVoice) firstVoice = curV; if (curV === firstVoice && vm[2]) melodyParts.push(vm[2].replace(/%.*$/, "")); continue; }
         var vb = tV.match(/^V:\s*(\S+)/);            /* V:1 블록 형식(성부 선언 줄 따로) — score2abc 출력 */
         if (vb) { curV = vb[1]; if (!firstVoice) firstVoice = curV; continue; }
         if (!tV || tV.charAt(0) === "%" || /^[A-Za-z]:/.test(tV)) continue;
-        if (curV !== null && curV === firstVoice) melodyParts.push(tV);
+        if (curV !== null && curV === firstVoice) melodyParts.push(tV.replace(/%.*$/, ""));
       }
       if (!melodyParts.length) { setStatus("다중 성부에서 멜로디 성부를 찾지 못했습니다. [V:이름] 줄 또는 V:이름 블록 형식을 지원해요.", true); return; }
       voiceBody = melodyParts.join(" ");
@@ -1499,7 +1499,7 @@
       if (/^K:/.test(lines[i].trim())) { kLineIdx = i; break; }
     }
     if (kLineIdx < 0) { setStatus("K: (조성) 줄을 찾을 수 없습니다.", true); return; }
-    var body = voiceBody !== null ? voiceBody : lines.slice(kLineIdx + 1).join(" ");
+    var body = voiceBody !== null ? voiceBody : lines.slice(kLineIdx + 1).map(function (l2) { return l2.replace(/%.*$/, ""); }).join(" ");
     body = body.replace(/%[^\n]*/g, " ").replace(/\|\]/g, "|").replace(/\|:|:\|/g, "|").replace(/\|\|/g, "|").replace(/\[[12]/g, " ");
     var rawBars = body.split("|").map(function (x) { return x.trim(); }).filter(Boolean);
     if (rawBars.length < 2) { setStatus("마디를 인식할 수 없습니다. 마디선(|)이 있는 악보인지 확인해주세요.", true); return; }
