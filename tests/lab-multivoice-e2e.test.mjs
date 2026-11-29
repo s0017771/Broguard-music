@@ -114,6 +114,24 @@ if (abcjsSrc) {
     assert.equal(bars2, 16, '왕복 후에도 16마디 유지: ' + bars2);
   });
 
+  await check('lab.html: 적힌 코드(C7·G/B·Am7·N.C.)는 글자 그대로 유지, 「코드만 다시」를 눌러야 추정 코드로 바뀐다', async () => {
+    const CHORDED = ['X:1', 'T:코드유지', 'M:4/4', 'L:1/8', 'K:C',
+      '"C7" C2 E2 G2 _B2 | "G/B" B,2 D2 G2 D2 | "Am7" A2 c2 e2 g2 | "N.C." c8 |'].join('\n');
+    const hist = await arrangeAndHistory(page, CHORDED);
+    assert.ok(/적힌 코드 기호를 글자 그대로 유지/.test(hist), '유지 안내: ' + hist.slice(0, 140));
+    assert.ok(/C7 G\/B Am7 N\.C\./.test(hist), '원문 코드 나열: ' + hist.slice(0, 140));
+    const regen = await page.inputValue('#abcInput');
+    assert.ok(regen.includes('"C7"') && regen.includes('"G/B"') && regen.includes('"Am7"') && regen.includes('"N.C."'),
+      '재생성 악보에 코드 기호가 글자 그대로: ' + regen);
+    assert.ok(/\[V:LH\]/.test(regen), '그 코드를 따라가는 베이스 성부 생성');
+    /* 「코드만 다시」 → 이때만 추정 코드로 교체 */
+    await page.evaluate(() => { window.__st = []; document.getElementById('regenChordBtn').click(); });
+    await page.waitForFunction(() => window.__st.length > 0, undefined, { timeout: 5000 });
+    const regen2 = await page.inputValue('#abcInput');
+    assert.ok(!regen2.includes('"C7"') && /"[A-G]/.test(regen2),
+      '코드만 다시 후에는 추정 코드로 교체: ' + regen2.split('\n').filter(l => /^\[V:RH\]/.test(l)).join(' / '));
+  });
+
   await check('lab.html: 기존 [V:이름] 줄 형식도 그대로 재분석된다', async () => {
     const hist = await arrangeAndHistory(page, INLINE_FORM);
     assert.ok(/재분석 완료/.test(hist), '재분석 완료: ' + hist.slice(0, 120));
