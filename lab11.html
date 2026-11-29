@@ -1225,12 +1225,13 @@
   }
 
   /* ════════ 조립 ════════ */
-  function joinBars(arr, voiceTag) {
+  function joinBars(arr, voiceTag, barNums) {
     var out = [], buf = [];
     for (var j = 0; j < arr.length; j++) {
       buf.push(arr[j]);
       if (buf.length === 4 || j === arr.length - 1) {
-        out.push(voiceTag + buf.join(" | ") + (j === arr.length - 1 ? " |]" : " |"));
+        /* barNums: 줄 끝에 누적 마디번호 주석(%4, %8…) — 가져온 곡은 원본처럼 길잡이 주석을 유지 */
+        out.push(voiceTag + buf.join(" | ") + (j === arr.length - 1 ? " |]" : " |") + (barNums ? " %" + (j + 1) : ""));
         buf = [];
       }
     }
@@ -1288,14 +1289,14 @@
       header += "%%score {RH LH}\nV:RH clef=treble\nV:LH clef=bass\n" + c.kLine + "\n";
       var lhBars = [];
       for (var m2 = 0; m2 < c.bars; m2++) lhBars.push(importedBassBar(c, m2));
-      var rhLines = joinBars(rhBars, "[V:RH] ");
-      var lhLines = joinBars(lhBars, "[V:LH] ");
+      var rhLines = joinBars(rhBars, "[V:RH] ", true);
+      var lhLines = joinBars(lhBars, "[V:LH] ", true);
       var mixed = [];
       for (var L = 0; L < rhLines.length; L++) { mixed.push(rhLines[L]); mixed.push(lhLines[L]); }
       return header + mixed.join("\n");
     }
     header += c.kLine + "\n";
-    return header + joinBars(rhBars, "").join("\n");
+    return header + joinBars(rhBars, "", true).join("\n");
   }
   function composeText(c) {
     if (c.imported) return composeImported(c);
