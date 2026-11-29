@@ -592,7 +592,7 @@ if (typeof window !== 'undefined') window.AbcMidi = AbcMidi;
       <div class="row" style="margin-top:9px;">
         <button id="arrangeBtn" class="btn-ink btn-wide" type="button">&#127929; 자동 반주 / 재분석 (레이어 버튼 활성화)</button>
       </div>
-      <p class="hint">단선율은 코드+베이스를 새로 입히고, 이미 두 줄인 악보는 재분석해 레이어로 등록합니다. 적혀 있는 코드 기호는 그대로 존중해요.</p>
+      <p class="hint">단선율은 코드+베이스를 새로 입히고, 이미 두 줄인 악보는 재분석해 레이어로 등록합니다. 적힌 코드 기호(C7·G/B 등)는 글자 그대로 유지하고 베이스가 그 코드를 따라가요 — 코드를 새로 추정하려면 '코드만 다시'.</p>
     </section>
 
     <section class="card">
@@ -1997,7 +1997,9 @@ if (typeof window !== 'undefined') window.AbcMidi = AbcMidi;
   function composeImported(c) {
     var K = KEYS[c.keyName];
     var showChords = $("optChords").checked;
+    var keepOwn = c.ownChords && !c.chordsRegen; /* 적힌 코드 기호를 글자 그대로 유지 */
     var rhBars = c.melody.map(function (bar, m) {
+      if (keepOwn && bar.rawC !== undefined) return showChords ? bar.rawC : bar.raw;
       var label = showChords ? '"' + chordName(K, c.chordDegs[m]) + '" ' : "";
       var txt = bar.raw !== undefined ? bar.raw :
         bar.notes.map(function (n2) { return ALL[n2.idx] + (n2.len === 1 ? "" : n2.len); }).join(" ");
@@ -2309,7 +2311,9 @@ if (typeof window !== 'undefined') window.AbcMidi = AbcMidi;
         cur.chordDegs[m2] = top.length ? rand(top).d : 0;
       }
       cur.chordDegs[cur.bars - 1] = 0;
-      applyCur("코드를 다시 추정했습니다 (멜로디와 어울리는 후보 중 무작위 선택 — 누를 때마다 달라져요).");
+      cur.chordsRegen = true; /* 이제부터는 적힌 코드 대신 추정 코드를 표시 */
+      applyCur("코드를 다시 추정했습니다 (멜로디와 어울리는 후보 중 무작위 선택 — 누를 때마다 달라져요)." +
+        (cur.ownChords ? " 원래 적혀 있던 코드로 되돌리려면 악보를 다시 불러와 재분석하세요." : ""));
       return;
     }
     var K = KEYS[cur.keyName];
@@ -2450,11 +2454,12 @@ if (typeof window !== 'undefined') window.AbcMidi = AbcMidi;
     body = body.replace(/%[^\n]*/g, " ").replace(/\|\]/g, "|").replace(/\|:|:\|/g, "|").replace(/\|\|/g, "|").replace(/\[[12]/g, " ");
     var rawBars = body.split("|").map(function (x) { return x.trim(); }).filter(Boolean);
     if (rawBars.length < 2) { setStatus("마디를 인식할 수 없습니다. 마디선(|)이 있는 악보인지 확인해주세요.", true); return; }
-    /* 악보에 적힌 코드 기호 캡처 (마디당 첫 번째) 후 본문에서 제거 */
+    /* 악보에 적힌 코드 기호 캡처 (마디당 첫 번째, "^rit." 같은 글자 꾸밈은 제외) */
     var barLabels = rawBars.map(function (b) {
-      var lm = b.match(/"([^"]+)"/);
+      var lm = b.match(/"([A-GN][^"]*)"/);
       return lm ? lm[1] : null;
     });
+    var rawWithChords = rawBars.slice(); /* 적힌 코드 포함 원문 — 재생성 때 글자 그대로 유지 */
     rawBars = rawBars.map(function (b) { return b.replace(/"[^"]*"\s*/g, "").trim(); });
 
     /* 마디별 음 분석: 코드 추정 + 마디 길이 합산 */
@@ -2514,7 +2519,8 @@ if (typeof window !== 'undefined') window.AbcMidi = AbcMidi;
         return !/^%%score|^V:/.test(l.trim());
       }).join("\n"),
       kLine: headerLines[kLineIdx],
-      melody: rawBars.map(function (t) { return { raw: t }; }),
+      melody: rawBars.map(function (t, mi) { return { raw: t, rawC: rawWithChords[mi] }; }),
+      ownChords: barLabels.some(function (l) { return !!l; }),
       barLens: barLens.map(function (x) { return Math.round(x); }),
       weights: allWeights,
       chordDegs: chordDegs,
@@ -2523,10 +2529,15 @@ if (typeof window !== 'undefined') window.AbcMidi = AbcMidi;
     var bs = genBassStyles(cur, cur.mood);
     if (bs === undefined) { cur = null; return; }
     cur.bassStyles = bs;
-    applyCur((isMulti ? "재분석 완료 (기존 코드 기호 존중) — " : "자동 반주 완료 — 추정 ") + "코드: " +
-      chordDegs.slice(0, Math.min(8, chordDegs.length)).map(function (d) { return chordName(K, d); }).join(" ") +
-      (chordDegs.length > 8 ? " ..." : "") +
-      " · 이제 '멜로디만/베이스만/코드만 다시' 버튼으로 변화를 줄 수 있어요. (도돌이표는 풀어서 표시)");
+    applyCur(cur.ownChords
+      ? "재분석 완료 — 적힌 코드 기호를 글자 그대로 유지하고 베이스가 그 코드를 따라가요. 코드: " +
+        barLabels.slice(0, Math.min(8, barLabels.length)).map(function (l) { return l || "·"; }).join(" ") +
+        (barLabels.length > 8 ? " ..." : "") +
+        " · 코드를 새로 추정하려면 '코드만 다시'를 누르세요. (도돌이표는 풀어서 표시)"
+      : (isMulti ? "재분석 완료 — 추정 " : "자동 반주 완료 — 추정 ") + "코드: " +
+        chordDegs.slice(0, Math.min(8, chordDegs.length)).map(function (d) { return chordName(K, d); }).join(" ") +
+        (chordDegs.length > 8 ? " ..." : "") +
+        " · 이제 '멜로디만/베이스만/코드만 다시' 버튼으로 변화를 줄 수 있어요. (도돌이표는 풀어서 표시)");
   }
 
   /* ════════ 조옮김 ════════ */
