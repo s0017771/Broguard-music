@@ -3,7 +3,7 @@
   "v": 1,
   "episode": 11,
   "updated": "2026-12-09",
-  "note": "폴라리스 11화 음악 큐 목록. 사람이 읽는 설명은 같은 폴더의 README.md. 큐를 어디에 걸지는 각 매체(드라마·웹툰·게임)가 정한다. 시간은 모두 초. volume은 0~1(1 = 파일 그대로). status가 draft인 곡은 아직 음원이 없거나 대표님 확인 전이라 값이 바뀔 수 있다.",
+  "note": "폴라리스 11화 음악 큐 목록. 사람이 읽는 설명은 같은 폴더의 README.md. 큐를 어디에 걸지는 각 매체(드라마·웹툰·게임)가 정한다. 시간은 모두 초. volume은 0~1(1 = 파일 그대로). status가 draft인 곡은 아직 음원이 없거나 대표님 확인 전이라 값이 바뀔 수 있다. loopFile이 있으면 그 파일을 처음부터 끝까지 이음새 없이 되풀이해도 된다(loopStart~loopEnd를 잘라 낸 것). retired는 쓰지 않는 시안 목록.",
   "defaults": {
     "fadeIn": 1.0,
     "fadeOut": 2.5,
@@ -12,14 +12,15 @@
   "tracks": [
     {
       "id": "polaris-theme",
-      "title": "폴라리스 · 주제곡",
-      "abc": "polaris-theme.abc",
+      "title": "폴라리스 · 주제곡 — 흐르는 밤",
+      "abc": "polaris-theme-flowing-night.abc",
       "file": "polaris-theme",
+      "loopFile": "polaris-theme_loop",
       "formats": ["wav", "mp3", "ogg"],
       "oneShot": false,
-      "length": 75.0,
-      "loopStart": 37.5,
-      "loopEnd": 67.5,
+      "length": 144.07,
+      "loopStart": 70.588,
+      "loopEnd": 127.059,
       "fadeIn": 1.0,
       "fadeOut": 2.5,
       "volume": 0.5,
@@ -28,7 +29,9 @@
         "webtoon": "1장 첫 컷(ep11-001)",
         "game": "첫 장면 시작"
       },
-      "status": "draft"
+      "approved": "2026-12-09 대표님 확정: 주제곡은 뮤직랩 「흐르는 밤」 편곡(#175)",
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간(플레이어 기본값), 가장 큰 소리 0.5로 맞춤. 악보는 약 142.3초, 뒤 1.8초는 잔향 꼬리. 루프 파일은 WAV의 70.588~127.059초(21–36마디)를 샘플 단위로 잘라 낸 것(56.47초)",
+      "status": "ready"
     },
     {
       "id": "mir-light",
@@ -51,6 +54,28 @@
       "approved": "2026-12-09 대표님 확정(악보·악기 셀레스타)",
       "render": "MusyngKite 셀레스타(GM 8), 잔향 깊게, 가장 큰 소리 0.5로 맞춤. 소리는 약 2.8초에 사라지고 그 뒤는 조용한 잔향 꼬리",
       "status": "ready"
+    }
+  ],
+  "retired": [
+    {
+      "id": "polaris-theme-draft",
+      "abc": "polaris-theme.abc",
+      "note": "첫 시안(D단조). 대표님: 더 애틋하고 좋았다. 주제곡은 흐르는 밤으로 정해져 쓰지 않음 — 장별 음악의 재료로 쓸 수 있음"
+    },
+    {
+      "id": "polaris-theme-a",
+      "abc": "polaris-theme-a.abc",
+      "note": "시안 A. 쓰지 않음(흐르는 밤으로 확정)"
+    },
+    {
+      "id": "polaris-theme-b",
+      "abc": "polaris-theme-b.abc",
+      "note": "시안 B. 쓰지 않음"
+    },
+    {
+      "id": "polaris-theme-c",
+      "abc": "polaris-theme-c.abc",
+      "note": "시안 C. 쓰지 않음"
     }
   ]
 }
