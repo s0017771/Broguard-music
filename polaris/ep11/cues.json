@@ -25,13 +25,101 @@
       "fadeOut": 2.5,
       "volume": 0.5,
       "suggestedCues": {
-        "drama": "11화 첫 암막 글 '폴라리스. 북극성…'부터 1장 끝까지 (장별 음악이 나오면 그것으로 바꿈)",
+        "drama": "11화 첫 암막 글 '폴라리스. 북극성…'부터 1장 끝(컷 011)까지. 1장 음악은 주제곡 그대로",
         "webtoon": "1장 첫 컷(ep11-001)",
         "game": "첫 장면 시작"
       },
       "approved": "2026-12-09 대표님 확정: 주제곡은 뮤직랩 「흐르는 밤」 편곡(#175)",
       "render": "MusyngKite 피아노(GM 0), 잔향 중간(플레이어 기본값), 가장 큰 소리 0.5로 맞춤. 악보는 약 142.3초, 뒤 1.8초는 잔향 꼬리. 루프 파일은 WAV의 70.588~127.059초(21–36마디)를 샘플 단위로 잘라 낸 것(56.47초)",
       "status": "ready"
+    },
+    {
+      "id": "polaris-ch2",
+      "title": "폴라리스 · 2장 — 가장 작은 소리",
+      "abc": "ch2-small-voice.abc",
+      "file": "polaris-ch2",
+      "loopFile": "polaris-ch2_loop",
+      "formats": ["wav", "mp3", "ogg"],
+      "oneShot": false,
+      "length": 82.7,
+      "loopStart": 40.0,
+      "loopEnd": 72.0,
+      "fadeIn": 1.0,
+      "fadeOut": 2.5,
+      "volume": 0.55,
+      "suggestedCues": {
+        "drama": "2장 암막 글 '미르에게는 거리가 없다…'부터 2장 끝(컷 022)까지",
+        "webtoon": "2장 첫 컷(ep11-019)",
+        "game": "2장 시작(밤, 오은심이 잠결에 묻는 장면)"
+      },
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.527",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ch3",
+      "title": "폴라리스 · 3장 — 올라가는 동안",
+      "abc": "ch3-rising-flare.abc",
+      "file": "polaris-ch3",
+      "loopFile": "polaris-ch3_loop",
+      "formats": ["wav", "mp3", "ogg"],
+      "oneShot": false,
+      "length": 122.47,
+      "loopStart": 60.0,
+      "loopEnd": 113.333,
+      "fadeIn": 1.0,
+      "fadeOut": 2.5,
+      "volume": 0.4,
+      "suggestedCues": {
+        "drama": "3장 암막 글 '미르는 쪼개질 수 없다…'부터 3장 끝(컷 119 '가요, 미르. 얼른요.')까지",
+        "webtoon": "3장 첫 컷(ep11-092)",
+        "game": "3장 시작(아침 마루)"
+      },
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.660. 왼손 맥박이 고르게 울려 평균 소리가 주제곡보다 3 dB쯤 커서 권장 볼륨을 0.4로 낮춤",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ch4-bed",
+      "title": "폴라리스 · 4장 — 별빛이 섞인 물결",
+      "abc": "ch4-starlit-waves.abc",
+      "file": "polaris-ch4-bed",
+      "loopFile": "polaris-ch4-bed_loop",
+      "formats": ["wav", "mp3", "ogg"],
+      "oneShot": false,
+      "length": 133.21,
+      "loopStart": 65.455,
+      "loopEnd": 123.636,
+      "fadeIn": 1.0,
+      "fadeOut": 2.0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "4장 암막 글 '곁에 머무는 미르는…'부터 컷 200까지. 컷 201에서 polaris-ch4-climax로 2초 동안 바꿔 넘어감",
+        "webtoon": "4장 첫 컷(ep11-196)",
+        "game": "4장 시작"
+      },
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.528",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ch4-climax",
+      "title": "폴라리스 · 4장 — 깊은 물살",
+      "abc": "ch4-deep-current.abc",
+      "file": "polaris-ch4-climax",
+      "loopFile": "polaris-ch4-climax_loop",
+      "formats": ["wav", "mp3", "ogg"],
+      "oneShot": false,
+      "length": 108.78,
+      "loopStart": 63.529,
+      "loopEnd": 91.765,
+      "fadeIn": 0.5,
+      "fadeOut": 3.0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 201 '저는 여태 제가 숨기만 하는 사람인 줄 알았어요.'에서 시작 → 장 끝과 끝 글 '미르는 약속하지 않는다…'까지. 첫 ff는 큐 뒤 약 14초, 두 번째 ff는 약 28초(컷 205 무렵)",
+        "webtoon": "ep11-201 컷",
+        "game": "오은심이 '숨는 것도 싸우는 것'임을 깨닫는 순간"
+      },
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.913(클라이맥스). 클라이맥스(7–35초)는 한 번만 울리고 그 뒤는 주제가 p로 되풀이됨",
+      "status": "draft"
     },
     {
       "id": "mir-light",
