@@ -2,12 +2,13 @@
   "album": "폴라리스",
   "category": "영화음악",
   "updated": "2026-12-09",
-  "count": 5,
+  "count": 6,
   "tracks": [
     {"no": 1, "id": "polaris-ep11-theme", "title": "폴라리스 · 주제곡", "file": "ep11/polaris-theme.abc"},
     {"no": 2, "id": "polaris-ep11-theme-a", "title": "폴라리스 · 주제곡 시안 A — 별을 올려다보며", "file": "ep11/polaris-theme-a.abc"},
     {"no": 3, "id": "polaris-ep11-theme-b", "title": "폴라리스 · 주제곡 시안 B — 길잡이 별", "file": "ep11/polaris-theme-b.abc"},
     {"no": 4, "id": "polaris-ep11-theme-c", "title": "폴라리스 · 주제곡 시안 C — 먼 불빛", "file": "ep11/polaris-theme-c.abc"},
-    {"no": 5, "id": "polaris-ep11-mir-light", "title": "폴라리스 · 미르의 빛 소리", "file": "ep11/mir-light.abc"}
+    {"no": 5, "id": "polaris-ep11-mir-light", "title": "폴라리스 · 미르의 빛 소리", "file": "ep11/mir-light.abc"},
+    {"no": 6, "id": "polaris-ep11-theme-flowing-night", "title": "폴라리스 · 주제곡 — 흐르는 밤", "file": "ep11/polaris-theme-flowing-night.abc"}
   ]
 }
