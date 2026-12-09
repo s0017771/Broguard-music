@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>브로가드 청음 교실</title>
+<style>
+  :root {
+    --ink: #1c2b3a; --ink-soft: #46586b;
+    --paper: #faf8f2; --card: #ffffff; --line: #ddd6c8;
+    --brass: #b08a2e; --brass-deep: #8f6e1f;
+    --good: #2e8b57; --bad: #c0392b; --hint: #e6b422;
+    --black-key: #2b2b2b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif;
+    background: var(--paper); color: var(--ink); min-height: 100vh; display: flex; flex-direction: column; }
+  header { position: relative; background: var(--ink); color: #f3efe4; padding: 18px 20px 16px; overflow: hidden; }
+  .staff-lines { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 9px; opacity: .18; pointer-events: none; }
+  .staff-lines span { display: block; height: 1px; background: #f3efe4; }
+  header h1 { position: relative; font-size: 1.15rem; font-weight: 800; }
+  header h1 .clef { color: var(--brass); font-size: 1.5rem; vertical-align: -3px; margin-right: 8px; font-weight: 400; }
+  header p { position: relative; margin-top: 4px; font-size: .78rem; color: #c9c2b0; }
+  main { flex: 1; max-width: 920px; width: 100%; margin: 0 auto; padding: 14px 12px 40px; display: flex; flex-direction: column; gap: 12px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  select, button { font-family: inherit; font-size: .9rem; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+  button { cursor: pointer; }
+  .btn-brass { background: var(--brass); color: #fff; border: none; font-weight: 700; }
+  .btn-brass:active { background: var(--brass-deep); }
+  .btn-ghost { background: #fff; color: var(--ink-soft); }
+  label.check { display: flex; align-items: center; gap: 5px; font-size: .85rem; color: var(--ink-soft); }
+  label.fld { font-size: .85rem; color: var(--ink-soft); display: flex; align-items: center; gap: 5px; }
+  #status { font-size: .85rem; color: var(--ink-soft); padding: 8px 12px; background: var(--card); border: 1px dashed var(--line); border-radius: 10px; }
+  #guide { display: flex; align-items: center; gap: 16px; justify-content: center; padding: 14px; flex-wrap: wrap; }
+  #bigNote { font-size: 2rem; font-weight: 800; color: var(--brass-deep); min-width: 190px; min-height: 2.6em;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    border: 2px solid var(--line); border-radius: 14px; padding: 10px 18px; background: #fff; transition: background .15s, border-color .15s; }
+  #bigNote.flash-good { background: #e2f3e8; border-color: var(--good); color: var(--good); }
+  #bigNote.flash-bad { background: #fbe4e0; border-color: var(--bad); color: var(--bad); }
+  #qInfo { font-size: .82rem; color: var(--ink-soft); text-align: center; margin-top: 6px; min-height: 1.2em; }
+  #stats { font-size: .95rem; font-weight: 700; color: var(--ink-soft); display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; }
+  #stats b { color: var(--brass-deep); font-size: 1.25rem; }
+  #stats .streak b { color: var(--good); }
+  #keyboard { position: relative; }
+  .keys-scroll { overflow-x: auto; padding-bottom: 4px; }
+  .keys { position: relative; display: flex; height: 150px; width: max-content; }
+  .wkey { position: relative; width: var(--wkey-w, 50px); flex: 0 0 var(--wkey-w, 50px); background: #fff;
+    border: 1px solid var(--line); border-radius: 0 0 8px 8px; touch-action: none; cursor: pointer; }
+  .wkey.active { background: #f2e8cf; }
+  .wkey.target { background: #fdf3d7; box-shadow: inset 0 -5px 0 var(--hint); }
+  .kname { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); font-size: .62rem; color: #b6ae9c; font-weight: 700; pointer-events: none; }
+  .bkey { position: absolute; top: 0; height: 58%; width: calc(var(--wkey-w, 50px) * 0.62);
+    background: var(--black-key); border-radius: 0 0 6px 6px; touch-action: none; cursor: pointer; z-index: 2; box-shadow: 0 3px 5px rgba(0,0,0,.35); }
+  .bkey.active { background: var(--brass-deep); }
+  .bkey.target { background: var(--hint); }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: .85rem; }
+  details p { margin-top: 8px; color: var(--ink-soft); line-height: 1.6; }
+</style>
+</head>
+<body>
+<header>
+  <div class="staff-lines"><span></span><span></span><span></span><span></span><span></span></div>
+  <a href="index.html" style="position:absolute;right:16px;top:14px;color:#c9c2b0;font-size:.78rem;text-decoration:none;z-index:1;">&larr; 랩 홈</a>
+  <h1><span class="clef">&#119070;</span>브로가드 청음 교실 <span style="font-size:.68rem;color:var(--brass);">NEW</span></h1>
+  <p>듣고 건반으로 답하기 &mdash; 한 음 &middot; 멜로디 받아치기 &middot; 화음</p>
+</header>
+<main>
+
+<div class="panel">
+  <div class="row">
+    <label class="fld">연습
+      <select id="modeSel">
+        <option value="single" selected>한 음 맞히기</option>
+        <option value="melody">멜로디 받아치기</option>
+        <option value="chord">화음 맞히기</option>
+      </select>
+    </label>
+    <label class="fld" id="rangeFld">범위
+      <select id="rangeSel">
+        <option value="r3" selected>도·레·미 (3음)</option>
+        <option value="r5">도~솔 (5음)</option>
+        <option value="r8">한 옥타브 (도~도)</option>
+        <option value="r15">두 옥타브</option>
+        <option value="rc">반음 포함 (한 옥타브)</option>
+      </select>
+    </label>
+    <label class="fld" id="lenFld" style="display:none;">음 개수
+      <select id="lenSel">
+        <option value="2" selected>2개</option>
+        <option value="3">3개</option>
+        <option value="4">4개</option>
+        <option value="5">5개</option>
+      </select>
+    </label>
+    <label class="fld">빠르기
+      <select id="gapSel">
+        <option value="650" selected>보통</option>
+        <option value="900">느리게</option>
+        <option value="430">빠르게</option>
+      </select>
+    </label>
+    <label class="check" title="문제마다 먼저 기준음 '도'를 들려줘요 — 익숙해지면 꺼보세요"><input type="checkbox" id="refChk" checked> 기준음 도 먼저</label>
+    <label class="check"><input type="checkbox" id="autoChk" checked> 맞히면 자동 다음 문제</label>
+    <label class="check" title="켜면 옥타브가 달라도 같은 계이름이면 정답"><input type="checkbox" id="octFree"> 옥타브 무시</label>
+    <label class="check" title="진짜 피아노 녹음 샘플로 재생(다운로드 필요) · 끄면 가벼운 합성음"><input type="checkbox" id="pianoChk" checked> &#127929; 피아노 음색</label>
+  </div>
+  <div class="row" style="margin-top:8px;">
+    <button id="startBtn" class="btn-brass" type="button">&#9654; 문제 시작</button>
+    <button id="replayBtn" class="btn-ghost" type="button">&#128266; 다시 듣기</button>
+    <button id="revealBtn" class="btn-ghost" type="button" title="정답을 보여주고 들려준 뒤 다음 문제로 (이 문제는 오답으로 기록)">&#128161; 정답 보기</button>
+    <button id="stopBtn" class="btn-ghost" type="button">&#9632; 중지</button>
+  </div>
+</div>
+
+<div id="status">연습 종류와 범위를 고르고 &lsquo;문제 시작&rsquo;을 누르세요. 소리를 듣고 그 음을 자판이나 화면 건반으로 치면 돼요.</div>
+
+<div class="panel" id="guide">
+  <div>
+    <div style="font-size:.75rem; color:var(--ink-soft); text-align:center; margin-bottom:4px;">들은 음</div>
+    <div id="bigNote">&mdash;</div>
+    <div id="qInfo"></div>
+  </div>
+  <div id="stats">
+    <span>문제 <b id="stTotal">0</b></span>
+    <span>맞힘 <b id="stCorrect">0</b></span>
+    <span class="streak">연속 <b id="stStreak">0</b></span>
+    <span>최고 연속 <b id="stBest">0</b></span>
+  </div>
+</div>
+
+<div class="panel" id="keyboard">
+  <div class="keys-scroll"><div class="keys" id="keysWrap"></div></div>
+</div>
+
+<details>
+  <summary style="cursor:pointer; font-weight:700; color:var(--brass-deep);">&#9000;&#65039; 키 안내 (피아노 교실과 동일)</summary>
+  <p>오른손 자판(J=레 K=미 L=파 ;=솔 &hellip; P·N=높은도)과 숫자패드, 왼손 자판(A=도3 S=레3 &hellip; Space=도4)을 그대로 씁니다.
+  <b>검은건반: Shift+음키 = &#9839;, 왼쪽 Alt+음키 = &#9837;</b>. 화면 건반을 터치해도 돼요.</p>
+  <p><b>연습 요령:</b> ① 기준음 &lsquo;도&rsquo;와의 거리를 느끼며 맞혀보세요. ② 틀려도 여러 번 다시 칠 수 있어요(첫 시도에 다 맞혀야 &lsquo;맞힘&rsquo;으로 기록). ③ 모르겠으면 &lsquo;다시 듣기&rsquo;, 그래도 모르면 &lsquo;정답 보기&rsquo;.
+  ④ 3음 &rarr; 5음 &rarr; 한 옥타브 &rarr; 멜로디 &rarr; 화음 순서로 올라가 보세요.</p>
+</details>
+
+</main>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var SOLFA = { 0: "도", 1: "도#", 2: "레", 3: "레#", 4: "미", 5: "파", 6: "파#", 7: "솔", 8: "솔#", 9: "라", 10: "라#", 11: "시" };
+  function noteName(midi) {
+    var pc = ((midi % 12) + 12) % 12, oct = Math.floor(midi / 12) - 1;
+    return SOLFA[pc] + oct;
+  }
+
+  /* ════════ 소리 엔진 (피아노 교실과 동일: 샘플 + 합성음 대체) ════════ */
+  var audioCtx = null, voices = {};
+  function ensureAudio() {
+    if (!audioCtx) { var AC = window.AudioContext || window.webkitAudioContext; audioCtx = new AC(); }
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    return audioCtx;
+  }
+  var warmedUp = false;
+  function warmUp() {
+    if (warmedUp || !audioCtx) return;
+    try {
+      var o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      g.gain.value = 0.0001; o.frequency.value = 440;
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(audioCtx.currentTime); o.stop(audioCtx.currentTime + 0.05);
+      warmedUp = true;
+    } catch (e) {}
+  }
+  ["pointerdown", "keydown", "touchstart"].forEach(function (evt) {
+    document.addEventListener(evt, function () { ensureAudio(); warmUp(); });
+  });
+  function wakeAudio() {
+    if (!audioCtx) return;
+    try {
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      var o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      g.gain.value = 0.0001; o.frequency.value = 440;
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(audioCtx.currentTime); o.stop(audioCtx.currentTime + 0.05);
+    } catch (e) {}
+  }
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) wakeAudio(); });
+  window.addEventListener("focus", wakeAudio);
+  window.addEventListener("pageshow", wakeAudio);
+  function freqOf(midi) { return 440 * Math.pow(2, (midi - 69) / 12); }
+  var SF_BASE = "https://paulrosen.github.io/midi-js-soundfonts/MusyngKite/acoustic_grand_piano-mp3/";
+  var SF_NAMES = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"];
+  var sampleBuf = {}, sampleReq = {};
+  function sampleUrl(midi) { var pc = ((midi % 12) + 12) % 12, oct = Math.floor(midi / 12) - 1; return SF_BASE + SF_NAMES[pc] + oct + ".mp3"; }
+  function loadSample(midi) {
+    if (midi < 21 || midi > 108 || !window.fetch) return Promise.resolve(null);
+    if (sampleReq[midi]) return sampleReq[midi];
+    var ctx = ensureAudio();
+    sampleReq[midi] = fetch(sampleUrl(midi))
+      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.arrayBuffer(); })
+      .then(function (ab) { return new Promise(function (res, rej) { ctx.decodeAudioData(ab, res, rej); }); })
+      .then(function (buf) { sampleBuf[midi] = buf; return buf; })
+      .catch(function () { sampleReq[midi] = null; return null; });
+    return sampleReq[midi];
+  }
+  function prefetchSamples(midis) {
+    if (!$("pianoChk").checked) return;
+    var seen = {};
+    (midis || []).forEach(function (m) { if (m != null && !seen[m]) { seen[m] = 1; loadSample(m); } });
+  }
+  function noteOn(handle, midi, vol) {
+    if (voices[handle]) return;
+    var keys = Object.keys(voices);
+    if (keys.length > 12) { for (var q = 0; q < keys.length - 12; q++) noteOff(keys[q]); }
+    try {
+      var ctx = ensureAudio();
+      if ($("pianoChk").checked) {
+        var buf = sampleBuf[midi];
+        if (buf) {
+          var src = ctx.createBufferSource(); src.buffer = buf;
+          var sg = ctx.createGain();
+          src.connect(sg); sg.connect(ctx.destination);
+          var sv = Math.min(1.4, (vol || 0.3) * 3.2);
+          sg.gain.value = sv;
+          src.start(ctx.currentTime);
+          voices[handle] = { sample: true, src: src, g: sg, v: sv };
+          return;
+        }
+        loadSample(midi);
+      }
+      var o1 = ctx.createOscillator(), o2 = ctx.createOscillator();
+      var g = ctx.createGain(), g2 = ctx.createGain();
+      o1.type = "triangle"; o2.type = "sine";
+      o1.frequency.value = freqOf(midi); o2.frequency.value = freqOf(midi) * 2;
+      g2.gain.value = 0.22;
+      o1.connect(g); o2.connect(g2); g2.connect(g); g.connect(ctx.destination);
+      var now = ctx.currentTime, v = vol || 0.3;
+      g.gain.setValueAtTime(0.0001, now);
+      g.gain.exponentialRampToValueAtTime(v, now + 0.012);
+      g.gain.exponentialRampToValueAtTime(v * 0.72, now + 0.35);
+      o1.start(now); o2.start(now);
+      voices[handle] = { o1: o1, o2: o2, g: g, v: v };
+    } catch (e) {}
+  }
+  function noteOff(handle) {
+    var vc = voices[handle];
+    if (!vc) return;
+    delete voices[handle];
+    try {
+      var now = audioCtx.currentTime, rel = 0.3;
+      if (vc.sample) {
+        vc.g.gain.cancelScheduledValues(now);
+        vc.g.gain.setValueAtTime(Math.max(0.0001, vc.v), now);
+        vc.g.gain.exponentialRampToValueAtTime(0.0001, now + rel);
+        vc.src.stop(now + rel + 0.05);
+        return;
+      }
+      vc.g.gain.cancelScheduledValues(now);
+      vc.g.gain.setValueAtTime(Math.max(0.0001, vc.v * 0.7), now);
+      vc.g.gain.exponentialRampToValueAtTime(0.0001, now + rel);
+      vc.o1.stop(now + rel + 0.05); vc.o2.stop(now + rel + 0.05);
+    } catch (e) {}
+  }
+  function allNotesOff() { Object.keys(voices).forEach(noteOff); }
+  function playShort(midi, ms) {
+    var h = "s" + midi + "_" + Math.random();
+    noteOn(h, midi);
+    setTimeout(function () { noteOff(h); }, ms || 420);
+  }
+
+  /* ════════ 범위와 문제 ════════ */
+  var WHITE = [0, 2, 4, 5, 7, 9, 11];
+  function whitesBetween(lo, hi) {
+    var out = [];
+    for (var m = lo; m <= hi; m++) { if (WHITE.indexOf(((m % 12) + 12) % 12) >= 0) out.push(m); }
+    return out;
+  }
+  var RANGES = {
+    r3: [60, 62, 64],
+    r5: [60, 62, 64, 65, 67],
+    r8: whitesBetween(60, 72),
+    r15: whitesBetween(60, 84),
+    rc: (function () { var a = []; for (var m = 60; m <= 72; m++) a.push(m); return a; })()
+  };
+  /* 화음: 다장조 안의 3화음 (근음 자리) */
+  var CHORDS = [
+    { name: "도미솔 (C)", notes: [60, 64, 67] },
+    { name: "레파라 (Dm)", notes: [62, 65, 69] },
+    { name: "미솔시 (Em)", notes: [64, 67, 71] },
+    { name: "파라도 (F)", notes: [65, 69, 72] },
+    { name: "솔시레 (G)", notes: [67, 71, 74] },
+    { name: "라도미 (Am)", notes: [69, 72, 76] },
+    { name: "시레파 (Bdim)", notes: [71, 74, 77] }
+  ];
+  var q = null;          /* 현재 문제: { mode, notes, pos, remaining, firstTry, solved, revealed } */
+  var stats = { total: 0, correct: 0, streak: 0, best: 0 };
+  var pendingTimers = [];
+  function later(fn, ms) { pendingTimers.push(setTimeout(fn, ms)); }
+  function clearTimers() { pendingTimers.forEach(clearTimeout); pendingTimers = []; }
+  function rand(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+
+  function statsKey() { return "listen-best-" + $("modeSel").value + "-" + ($("modeSel").value === "chord" ? "c" : $("rangeSel").value); }
+  function loadBest() {
+    try { stats.best = +(localStorage.getItem(statsKey()) || 0) || 0; } catch (e) { stats.best = 0; }
+    renderStats();
+  }
+  function saveBest() {
+    try { localStorage.setItem(statsKey(), String(stats.best)); } catch (e) {}
+  }
+  function renderStats() {
+    $("stTotal").textContent = stats.total;
+    $("stCorrect").textContent = stats.correct;
+    $("stStreak").textContent = stats.streak;
+    $("stBest").textContent = stats.best;
+  }
+  function setStatus(msg) { $("status").textContent = msg; }
+  function flash(cls) {
+    var el = $("bigNote");
+    el.classList.remove("flash-good", "flash-bad");
+    void el.offsetWidth;
+    el.classList.add(cls);
+    later(function () { el.classList.remove(cls); }, 450);
+  }
+
+  function makeQuestion() {
+    var mode = $("modeSel").value;
+    var prev = q;
+    if (mode === "chord") {
+      var c = rand(CHORDS);
+      if (prev && prev.mode === "chord" && prev.name === c.name) c = rand(CHORDS); /* 연속 같은 문제 줄이기 */
+      return { mode: "chord", name: c.name, notes: c.notes.slice(), remaining: c.notes.slice(), firstTry: true, solved: false, revealed: false };
+    }
+    var pool = RANGES[$("rangeSel").value] || RANGES.r3;
+    var len = mode === "melody" ? +$("lenSel").value : 1;
+    var notes = [];
+    for (var i = 0; i < len; i++) {
+      var cand = pool.filter(function (m) {
+        if (i === 0) return !(len === 1 && prev && prev.mode !== "chord" && prev.notes[0] === m); /* 한 음: 직전 문제와 다른 음 */
+        return Math.abs(m - notes[i - 1]) <= 7; /* 멜로디: 도약은 5도 이내로 — 부르기 쉬운 선율 */
+      });
+      if (!cand.length) cand = pool;
+      notes.push(rand(cand));
+    }
+    return { mode: mode, notes: notes, pos: 0, firstTry: true, solved: false, revealed: false };
+  }
+
+  function playQuestion(withRef) {
+    if (!q) return;
+    clearTimers();
+    var gap = +$("gapSel").value;
+    var t = 0;
+    if (withRef && $("refChk").checked) {
+      later(function () { playShort(60, 380); }, t);
+      t += 900;
+    }
+    if (q.mode === "chord") {
+      later(function () { q.notes.forEach(function (m) { playShort(m, 900); }); }, t);
+      t += 1000;
+    } else {
+      q.notes.forEach(function (m) {
+        later(function () { playShort(m, Math.min(500, gap - 60)); }, t);
+        t += gap;
+      });
+    }
+    return t;
+  }
+
+  function qInfoText() {
+    if (!q) return "";
+    if (q.mode === "chord") return "세 음을 모두 찾아 치세요 (순서 상관없음) — 남은 음 " + q.remaining.length + "개";
+    if (q.mode === "melody") return "들린 순서대로 치세요 — " + (q.pos + 1) + "번째 음 / " + q.notes.length + "개";
+    return "들은 음을 건반으로 치세요";
+  }
+  function progressText() {
+    if (!q) return "—";
+    if (q.mode === "chord") {
+      var found = q.notes.filter(function (m) { return q.remaining.indexOf(m) < 0; });
+      return found.length ? found.map(noteName).join(" ") + " _" : "?";
+    }
+    if (q.mode === "melody") {
+      var done = q.notes.slice(0, q.pos).map(noteName).join(" ");
+      return (done ? done + " " : "") + "_".repeat(q.notes.length - q.pos).split("").join(" ");
+    }
+    return "?";
+  }
+  function renderQ() {
+    $("bigNote").textContent = progressText();
+    $("qInfo").textContent = qInfoText();
+  }
+
+  function newQuestion() {
+    clearTimers();
+    clearTargets();
+    q = makeQuestion();
+    renderStats();
+    buildKeyboard();
+    prefetchSamples(q.notes.concat([60]));
+    renderQ();
+    setStatus("잘 들어보세요… 모르겠으면 '다시 듣기', 포기는 '정답 보기'.");
+    playQuestion(true);
+  }
+
+  function finishCorrect() {
+    q.solved = true;
+    stats.total++; /* 문제 수는 풀이가 끝난 문제만 센다 (정답률 왜곡 방지) */
+    if (q.firstTry) { stats.correct++; stats.streak++; if (stats.streak > stats.best) { stats.best = stats.streak; saveBest(); } }
+    else stats.streak = 0;
+    renderStats();
+    var names = q.mode === "chord" ? q.name : q.notes.map(noteName).join(" ");
+    $("bigNote").textContent = names;
+    $("qInfo").textContent = q.firstTry ? "정답! 한 번에 맞혔어요 👏" : "맞혔어요 (다시 친 적이 있어 연속 기록은 리셋)";
+    flash("flash-good");
+    setStatus(q.firstTry ? "정답! " + names : "맞혔어요: " + names + " — 첫 시도에 맞히면 '맞힘'으로 기록돼요.");
+    if ($("autoChk").checked) later(newQuestion, 1300);
+  }
+
+  function attempt(midi) {
+    if (!q || q.solved || q.revealed) return;
+    var free = $("octFree").checked;
+    var same = function (a, b) { return free ? ((a % 12) + 12) % 12 === ((b % 12) + 12) % 12 : a === b; };
+    if (q.mode === "chord") {
+      var hitIdx = -1;
+      for (var i = 0; i < q.remaining.length; i++) { if (same(midi, q.remaining[i])) { hitIdx = i; break; } }
+      if (hitIdx >= 0) {
+        q.remaining.splice(hitIdx, 1);
+        renderQ();
+        if (!q.remaining.length) finishCorrect();
+        else flash("flash-good");
+      } else { q.firstTry = false; flash("flash-bad"); renderQ(); }
+      return;
+    }
+    if (same(midi, q.notes[q.pos])) {
+      q.pos++;
+      renderQ();
+      if (q.pos >= q.notes.length) finishCorrect();
+      else flash("flash-good");
+    } else { q.firstTry = false; flash("flash-bad"); renderQ(); }
+  }
+
+  function reveal() {
+    if (!q || q.solved) return;
+    q.revealed = true;
+    q.firstTry = false;
+    stats.total++;
+    stats.streak = 0;
+    renderStats();
+    var names = q.mode === "chord" ? q.name : q.notes.map(noteName).join(" ");
+    $("bigNote").textContent = names;
+    $("qInfo").textContent = "정답이에요 — 건반의 노란 표시를 보고 들으며 따라 쳐보세요";
+    setStatus("정답: " + names + " (이 문제는 오답으로 기록)");
+    highlightTargets(q.notes, true);
+    var t = playQuestion(false) || 0;
+    if ($("autoChk").checked) later(newQuestion, t + 2200);
+  }
+
+  function stopAll() {
+    clearTimers();
+    clearTargets();
+    allNotesOff();
+    q = null;
+    $("bigNote").textContent = "—";
+    $("qInfo").textContent = "";
+    setStatus("중지했어요. '문제 시작'으로 다시 시작하세요.");
+  }
+
+  /* ════════ 화면 건반 ════════ */
+  function nextWhite(midi) { var pc = ((midi % 12) + 12) % 12; return midi + ((pc === 4 || pc === 11) ? 1 : 2); }
+  function hasBlackAfter(midi) { var pc = ((midi % 12) + 12) % 12; return pc === 0 || pc === 2 || pc === 5 || pc === 7 || pc === 9; }
+  function keyboardRange() {
+    if ($("modeSel").value === "chord") return [60, 79];
+    return $("rangeSel").value === "r15" ? [60, 84] : [60, 72];
+  }
+  var builtRange = null;
+  function buildKeyboard() {
+    var r = keyboardRange();
+    if (builtRange && builtRange[0] === r[0] && builtRange[1] === r[1]) return;
+    builtRange = r;
+    var wrap = $("keysWrap");
+    wrap.innerHTML = "";
+    var whites = [];
+    for (var m = r[0]; m <= r[1]; m = nextWhite(m)) whites.push(m);
+    whites.forEach(function (midi, i) {
+      var k = document.createElement("div");
+      k.className = "wkey";
+      k.dataset.midi = midi;
+      var pc = ((midi % 12) + 12) % 12;
+      var nm = document.createElement("div");
+      nm.className = "kname";
+      nm.textContent = SOLFA[pc] + (pc === 0 ? (Math.floor(midi / 12) - 1) : "");
+      k.appendChild(nm);
+      wrap.appendChild(k);
+      bindTouch(k, midi);
+      if (i < whites.length - 1 && hasBlackAfter(midi)) {
+        var bk = document.createElement("div");
+        bk.className = "bkey";
+        bk.dataset.midi = midi + 1;
+        bk.style.left = "calc(var(--wkey-w, 50px) * " + (i + 1) + " - var(--wkey-w, 50px) * 0.31)";
+        wrap.appendChild(bk);
+        bindTouch(bk, midi + 1);
+      }
+    });
+  }
+  function bindTouch(el, midi) {
+    var curHandle = null;
+    el.addEventListener("pointerdown", function (e) {
+      e.preventDefault();
+      el.classList.add("active");
+      curHandle = "t" + midi + "_" + Math.random();
+      noteOn(curHandle, midi);
+      attempt(midi);
+    });
+    function up() { el.classList.remove("active"); if (curHandle) { noteOff(curHandle); curHandle = null; } }
+    el.addEventListener("pointerup", up);
+    el.addEventListener("pointercancel", up);
+    el.addEventListener("pointerleave", up);
+    el.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+  }
+  function highlightTargets(midis, on) {
+    var els = document.querySelectorAll(".wkey, .bkey");
+    Array.prototype.forEach.call(els, function (el) {
+      if (on && midis.indexOf(+el.dataset.midi) >= 0) el.classList.add("target");
+      else el.classList.remove("target");
+    });
+  }
+  function clearTargets() {
+    Array.prototype.forEach.call(document.querySelectorAll(".wkey.target, .bkey.target"), function (el) { el.classList.remove("target"); });
+  }
+
+  /* ════════ 키 입력 (피아노 교실과 동일 배치, 조표 없이 Shift=♯ · 왼쪽 Alt=♭) ════════ */
+  var KEY_SCALE = {
+    "ArrowUp": 14, "Delete": -6, "End": -5, "PageDown": -4,
+    "ArrowLeft": -3, "ArrowDown": -2, "ArrowRight": -1,
+    "Numpad0": 0, "Numpad1": 1, "Numpad2": 2, "Numpad3": 3, "Numpad4": 4, "Numpad5": 5, "Numpad6": 6,
+    "NumpadAdd": 7, "Numpad7": 8, "Numpad8": 9, "Numpad9": 10,
+    "NumpadSubtract": 11, "NumpadDivide": 12, "NumpadMultiply": 13,
+    "KeyT": 1, "KeyJ": 1, "KeyK": 2, "KeyL": 3, "Semicolon": 4, "KeyU": 4,
+    "Quote": 5, "KeyI": 5, "KeyO": 6, "KeyP": 7, "KeyN": 7, "BracketLeft": 8, "KeyM": 8,
+    "Comma": 9, "Period": 10, "Slash": 11,
+    "Digit7": 11, "Digit8": 12, "Digit9": 13, "Digit0": 14,
+    "Minus": 15, "Equal": 16, "Backslash": 17
+  };
+  var LEFT_SCALE = {
+    "KeyZ": -3, "KeyX": -2, "KeyC": -1,
+    "KeyA": 0, "KeyS": 1, "KeyD": 2, "KeyF": 3, "KeyQ": 3,
+    "KeyW": 4, "KeyG": 4, "KeyE": 5, "KeyR": 6, "KeyH": 6, "Space": 7
+  };
+  var MAJOR_SEMI = [0, 2, 4, 5, 7, 9, 11];
+  function scaleToMidi(s, base) {
+    var oct = Math.floor(s / 7), within = ((s % 7) + 7) % 7;
+    return base + oct * 12 + MAJOR_SEMI[within];
+  }
+  var heldCodes = {}, lastKeyTime = {};
+  document.addEventListener("keydown", function (e) {
+    var tag = (e.target.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "select" || tag === "textarea") return;
+    if (e.isComposing || e.keyCode === 229) return;
+    var isMusicKey = (e.code in KEY_SCALE) || (e.code in LEFT_SCALE);
+    if (!isMusicKey) return;
+    e.preventDefault();
+    if (e.repeat) return;
+    var tnow = performance.now();
+    if (lastKeyTime[e.code] !== undefined && (tnow - lastKeyTime[e.code]) < 40) return;
+    lastKeyTime[e.code] = tnow;
+    if (heldCodes[e.code] !== undefined) releaseHeld(e.code);
+    var base = (e.code in LEFT_SCALE)
+      ? scaleToMidi(LEFT_SCALE[e.code], 48)
+      : scaleToMidi(KEY_SCALE[e.code], 60);
+    var midi = base + (e.shiftKey ? 1 : 0) - (e.altKey ? 1 : 0);
+    attempt(midi);
+    var h = e.code + "_" + Math.random();
+    noteOn(h, midi);
+    heldCodes[e.code] = { handle: h };
+  });
+  function releaseHeld(codeKey) {
+    var h = heldCodes[codeKey];
+    if (h === undefined) return;
+    delete heldCodes[codeKey];
+    if (h.handle) noteOff(h.handle);
+  }
+  document.addEventListener("keyup", function (e) { releaseHeld(e.code); });
+  window.addEventListener("blur", function () { heldCodes = {}; allNotesOff(); });
+
+  /* ════════ 화면 연결 ════════ */
+  function onModeChange() {
+    var mode = $("modeSel").value;
+    $("lenFld").style.display = mode === "melody" ? "" : "none";
+    $("rangeFld").style.display = mode === "chord" ? "none" : "";
+    stats.total = 0; stats.correct = 0; stats.streak = 0;
+    loadBest();
+    stopAll();
+    builtRange = null;
+    buildKeyboard();
+    setStatus(mode === "chord"
+      ? "화음 맞히기: 세 음이 동시에 울려요. 들린 세 음을 순서 상관없이 모두 치면 정답!"
+      : mode === "melody"
+        ? "멜로디 받아치기: 여러 음이 차례로 울려요. 들린 순서대로 따라 치세요."
+        : "한 음 맞히기: 한 음이 울려요. 그 음을 치면 정답!");
+  }
+  $("modeSel").addEventListener("change", onModeChange);
+  $("rangeSel").addEventListener("change", function () { stats.total = 0; stats.correct = 0; stats.streak = 0; loadBest(); stopAll(); builtRange = null; buildKeyboard(); });
+  $("startBtn").addEventListener("click", function () { ensureAudio(); newQuestion(); });
+  $("replayBtn").addEventListener("click", function () { if (q && !q.solved) { setStatus("다시 들려드릴게요…"); playQuestion(false); } });
+  $("revealBtn").addEventListener("click", reveal);
+  $("stopBtn").addEventListener("click", stopAll);
+
+  buildKeyboard();
+  loadBest();
+
+  /* E2E 테스트 훅 */
+  window.__listen = {
+    newQuestion: newQuestion,
+    answer: attempt,
+    reveal: reveal,
+    stop: stopAll,
+    state: function () {
+      return {
+        q: q ? { mode: q.mode, notes: q.notes.slice(), pos: q.pos, remaining: q.remaining ? q.remaining.slice() : null, firstTry: q.firstTry, solved: q.solved, revealed: q.revealed } : null,
+        stats: { total: stats.total, correct: stats.correct, streak: stats.streak, best: stats.best }
+      };
+    },
+    ranges: RANGES,
+    chords: CHORDS
+  };
+})();
+</script>
+</body>
+</html>

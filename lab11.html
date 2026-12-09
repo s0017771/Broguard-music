@@ -146,7 +146,7 @@
       <div class="row" style="margin-top:9px;">
         <button id="arrangeBtn" class="btn-ink btn-wide" type="button">&#127929; 자동 반주 / 재분석 (레이어 버튼 활성화)</button>
       </div>
-      <p class="hint">단선율은 코드+베이스를 새로 입히고, 이미 두 줄인 악보는 재분석해 레이어로 등록합니다. 적혀 있는 코드 기호는 그대로 존중해요.</p>
+      <p class="hint">단선율은 코드+베이스를 새로 입히고, 이미 두 줄인 악보는 재분석해 레이어로 등록합니다. 적힌 코드 기호(C7·G/B 등)는 글자 그대로 유지하고 베이스가 그 코드를 따라가요 — 코드를 새로 추정하려면 '코드만 다시'.</p>
     </section>
 
     <section class="card">
@@ -361,6 +361,11 @@
     Bb: { tonic: 13, minor: false, names: ["Bb","C","D","Eb","F","G","A"] },
     Eb: { tonic: 9,  minor: false, names: ["Eb","F","G","Ab","Bb","C","D"] },
     Ab: { tonic: 12, minor: false, names: ["Ab","Bb","C","Db","Eb","F","G"] },
+    Db: { tonic: 8,  minor: false, names: ["Db","Eb","F","Gb","Ab","Bb","C"] },
+    Gb: { tonic: 11, minor: false, names: ["Gb","Ab","Bb","Cb","Db","Eb","F"] },
+    "F#": { tonic: 10, minor: false, names: ["F#","G#","A#","B","C#","D#","E#"] },
+    "C#": { tonic: 7,  minor: false, names: ["C#","D#","E#","F#","G#","A#","B#"] },
+    Cb: { tonic: 7,  minor: false, names: ["Cb","Db","Eb","Fb","Gb","Ab","Bb"] },
     // 단조
     Am:  { tonic: 12, minor: true, names: ["A","B","C","D","E","F","G"] },
     Em:  { tonic: 9,  minor: true, names: ["E","F#","G","A","B","C","D"] },
@@ -370,7 +375,13 @@
     Dm:  { tonic: 8,  minor: true, names: ["D","E","F","G","A","Bb","C"] },
     Gm:  { tonic: 11, minor: true, names: ["G","A","Bb","C","D","Eb","F"] },
     Cm:  { tonic: 7,  minor: true, names: ["C","D","Eb","F","G","Ab","Bb"] },
-    Fm:  { tonic: 10, minor: true, names: ["F","G","Ab","Bb","C","Db","Eb"] }
+    Fm:  { tonic: 10, minor: true, names: ["F","G","Ab","Bb","C","Db","Eb"] },
+    Bbm: { tonic: 13, minor: true, names: ["Bb","C","Db","Eb","F","Gb","Ab"] },
+    Ebm: { tonic: 9,  minor: true, names: ["Eb","F","Gb","Ab","Bb","Cb","Db"] },
+    Abm: { tonic: 12, minor: true, names: ["Ab","Bb","Cb","Db","Eb","Fb","Gb"] },
+    "G#m": { tonic: 11, minor: true, names: ["G#","A#","B","C#","D#","E","F#"] },
+    "D#m": { tonic: 8,  minor: true, names: ["D#","E#","F#","G#","A#","B","C#"] },
+    "A#m": { tonic: 12, minor: true, names: ["A#","B#","C#","D#","E#","F#","G#"] }
   };
   var QUAL_MAJ = ["", "m", "m", "", "", "m", "dim"];
   var QUAL_MIN = ["m", "dim", "", "m", "m", "", ""];
@@ -780,18 +791,20 @@
     if (kIdx < 0) return { error: "K: 줄 없음" };
     var body;
     if (/%%score|^\[?V:/m.test(text)) {
-      var firstVoice = null, parts = [];
+      var firstVoice = null, curV = null, parts = [];
       for (var vi = 0; vi < lines.length; vi++) {
-        var vm = lines[vi].match(/^\[V:([^\]]+)\]\s*(.*)$/);
-        if (vm) {
-          if (!firstVoice) firstVoice = vm[1];
-          if (vm[1] === firstVoice) parts.push(vm[2]);
-        }
+        var tV = lines[vi].trim();
+        var vm = tV.match(/^\[V:([^\]]+)\]\s*(.*)$/);
+        if (vm) { curV = vm[1]; if (!firstVoice) firstVoice = curV; if (curV === firstVoice && vm[2]) parts.push(vm[2].replace(/%.*$/, "")); continue; }
+        var vb = tV.match(/^V:\s*(\S+)/);            /* V:1 블록 형식(성부 선언 줄 따로) — score2abc 출력 */
+        if (vb) { curV = vb[1]; if (!firstVoice) firstVoice = curV; continue; }
+        if (!tV || tV.charAt(0) === "%" || /^[A-Za-z]:/.test(tV)) continue;
+        if (curV !== null && curV === firstVoice) parts.push(tV.replace(/%.*$/, ""));
       }
       if (!parts.length) return { error: "다중 성부 형식 해석 불가" };
       body = parts.join(" ");
     } else {
-      body = lines.slice(kIdx + 1).join(" ");
+      body = lines.slice(kIdx + 1).map(function (l2) { return l2.replace(/%.*$/, ""); }).join(" ");
     }
     body = body.replace(/%[^\n]*/g, " ").replace(/\{[^}]*\}/g, " ").replace(/~/g, "")
       .replace(/\|\]/g, "|").replace(/\|:|:\|/g, "|").replace(/\|\|/g, "|").replace(/\[[12]/g, " ");
@@ -1223,12 +1236,13 @@
   }
 
   /* ════════ 조립 ════════ */
-  function joinBars(arr, voiceTag) {
+  function joinBars(arr, voiceTag, barNums) {
     var out = [], buf = [];
     for (var j = 0; j < arr.length; j++) {
       buf.push(arr[j]);
       if (buf.length === 4 || j === arr.length - 1) {
-        out.push(voiceTag + buf.join(" | ") + (j === arr.length - 1 ? " |]" : " |"));
+        /* barNums: 줄 끝에 누적 마디번호 주석(%4, %8…) — 가져온 곡은 원본처럼 길잡이 주석을 유지 */
+        out.push(voiceTag + buf.join(" | ") + (j === arr.length - 1 ? " |]" : " |") + (barNums ? " %" + (j + 1) : ""));
         buf = [];
       }
     }
@@ -1275,7 +1289,9 @@
   function composeImported(c) {
     var K = KEYS[c.keyName];
     var showChords = $("optChords").checked;
+    var keepOwn = c.ownChords && !c.chordsRegen; /* 적힌 코드 기호를 글자 그대로 유지 */
     var rhBars = c.melody.map(function (bar, m) {
+      if (keepOwn && bar.rawC !== undefined) return showChords ? bar.rawC : bar.raw;
       var label = showChords ? '"' + chordName(K, c.chordDegs[m]) + '" ' : "";
       var txt = bar.raw !== undefined ? bar.raw :
         bar.notes.map(function (n2) { return ALL[n2.idx] + (n2.len === 1 ? "" : n2.len); }).join(" ");
@@ -1286,14 +1302,14 @@
       header += "%%score {RH LH}\nV:RH clef=treble\nV:LH clef=bass\n" + c.kLine + "\n";
       var lhBars = [];
       for (var m2 = 0; m2 < c.bars; m2++) lhBars.push(importedBassBar(c, m2));
-      var rhLines = joinBars(rhBars, "[V:RH] ");
-      var lhLines = joinBars(lhBars, "[V:LH] ");
+      var rhLines = joinBars(rhBars, "[V:RH] ", true);
+      var lhLines = joinBars(lhBars, "[V:LH] ", true);
       var mixed = [];
       for (var L = 0; L < rhLines.length; L++) { mixed.push(rhLines[L]); mixed.push(lhLines[L]); }
       return header + mixed.join("\n");
     }
     header += c.kLine + "\n";
-    return header + joinBars(rhBars, "").join("\n");
+    return header + joinBars(rhBars, "", true).join("\n");
   }
   function composeText(c) {
     if (c.imported) return composeImported(c);
@@ -1459,7 +1475,9 @@
         cur.chordDegs[m2] = top.length ? rand(top).d : 0;
       }
       cur.chordDegs[cur.bars - 1] = 0;
-      applyCur("코드를 다시 추정했습니다 (멜로디와 어울리는 후보 중 무작위 선택 — 누를 때마다 달라져요).");
+      cur.chordsRegen = true; /* 이제부터는 적힌 코드 대신 추정 코드를 표시 */
+      applyCur("코드를 다시 추정했습니다 (멜로디와 어울리는 후보 중 무작위 선택 — 누를 때마다 달라져요)." +
+        (cur.ownChords ? " 원래 적혀 있던 코드로 되돌리려면 악보를 다시 불러와 재분석하세요." : ""));
       return;
     }
     var K = KEYS[cur.keyName];
@@ -1553,15 +1571,17 @@
     var voiceBody = null;
     if (isMulti) {
       var vLines = text.split(/\r?\n/);
-      var firstVoice = null, melodyParts = [];
+      var firstVoice = null, curV = null, melodyParts = [];
       for (var vi = 0; vi < vLines.length; vi++) {
-        var vm = vLines[vi].match(/^\[V:([^\]]+)\]\s*(.*)$/);
-        if (vm) {
-          if (!firstVoice) firstVoice = vm[1];
-          if (vm[1] === firstVoice) melodyParts.push(vm[2]);
-        }
+        var tV = vLines[vi].trim();
+        var vm = tV.match(/^\[V:([^\]]+)\]\s*(.*)$/);
+        if (vm) { curV = vm[1]; if (!firstVoice) firstVoice = curV; if (curV === firstVoice && vm[2]) melodyParts.push(vm[2].replace(/%.*$/, "")); continue; }
+        var vb = tV.match(/^V:\s*(\S+)/);            /* V:1 블록 형식(성부 선언 줄 따로) — score2abc 출력 */
+        if (vb) { curV = vb[1]; if (!firstVoice) firstVoice = curV; continue; }
+        if (!tV || tV.charAt(0) === "%" || /^[A-Za-z]:/.test(tV)) continue;
+        if (curV !== null && curV === firstVoice) melodyParts.push(tV.replace(/%.*$/, ""));
       }
-      if (!melodyParts.length) { setStatus("다중 성부 형식을 해석할 수 없습니다. [V:이름] 줄 형식만 지원해요.", true); return; }
+      if (!melodyParts.length) { setStatus("다중 성부에서 멜로디 성부를 찾지 못했습니다. [V:이름] 줄 또는 V:이름 블록 형식을 지원해요.", true); return; }
       voiceBody = melodyParts.join(" ");
     }
 
@@ -1594,16 +1614,17 @@
       if (/^K:/.test(lines[i].trim())) { kLineIdx = i; break; }
     }
     if (kLineIdx < 0) { setStatus("K: (조성) 줄을 찾을 수 없습니다.", true); return; }
-    var body = voiceBody !== null ? voiceBody : lines.slice(kLineIdx + 1).join(" ");
+    var body = voiceBody !== null ? voiceBody : lines.slice(kLineIdx + 1).map(function (l2) { return l2.replace(/%.*$/, ""); }).join(" ");
     body = body.replace(/%[^\n]*/g, " ").replace(/\|\]/g, "|").replace(/\|:|:\|/g, "|").replace(/\|\|/g, "|").replace(/\[[12]/g, " ");
     var rawBars = body.split("|").map(function (x) { return x.trim(); }).filter(Boolean);
     if (rawBars.length < 2) { setStatus("마디를 인식할 수 없습니다. 마디선(|)이 있는 악보인지 확인해주세요.", true); return; }
     /* 악보에 적힌 코드 기호 캡처 (마디당 첫 번째) 후 본문에서 제거 */
     var barLabels = rawBars.map(function (b) {
-      var lm = b.match(/"([^"]+)"/);
+      var lm = b.match(/"([A-GN][^"]*)"/);
       return lm ? lm[1] : null;
     });
-    rawBars = rawBars.map(function (b) { return b.replace(/"[^"]*"\s*/g, "").trim(); });
+    var rawWithChords = rawBars.slice(); /* 적힌 코드 포함 원문 — 재생성 때 글자 그대로 유지 */
+    rawBars = rawBars.map(function (b) { return b.replace(/"[^"]*"\s*/g, "").replace(/\[[A-Za-z]+:[^\]]*\]\s*/g, "").trim(); }); /* 인라인 [K:]·[M:] 필드가 음표로 읽히지 않게 분석에서는 제거 (원문 유지 모드에는 그대로 남음) */
 
     /* 마디별 음 분석: 코드 추정 + 마디 길이 합산 */
     var noteRe = /([_^=]*)([A-Ga-g])([,']*)(\d*\/?\d*)/g;
@@ -1662,7 +1683,8 @@
         return !/^%%score|^V:/.test(l.trim());
       }).join("\n"),
       kLine: headerLines[kLineIdx],
-      melody: rawBars.map(function (t) { return { raw: t }; }),
+      melody: rawBars.map(function (t, mi) { return { raw: t, rawC: rawWithChords[mi] }; }),
+      ownChords: barLabels.some(function (l) { return !!l; }),
       barLens: barLens.map(function (x) { return Math.round(x); }),
       weights: allWeights,
       chordDegs: chordDegs,
@@ -1671,10 +1693,15 @@
     var bs = genBassStyles(cur, cur.mood);
     if (bs === undefined) { cur = null; return; }
     cur.bassStyles = bs;
-    applyCur((isMulti ? "재분석 완료 (기존 코드 기호 존중) — " : "자동 반주 완료 — 추정 ") + "코드: " +
-      chordDegs.slice(0, Math.min(8, chordDegs.length)).map(function (d) { return chordName(K, d); }).join(" ") +
-      (chordDegs.length > 8 ? " ..." : "") +
-      " · 이제 '멜로디만/베이스만/코드만 다시' 버튼으로 변화를 줄 수 있어요. (도돌이표는 풀어서 표시)");
+    applyCur(cur.ownChords
+      ? "재분석 완료 — 적힌 코드 기호를 글자 그대로 유지하고 베이스가 그 코드를 따라가요. 코드: " +
+        barLabels.slice(0, Math.min(8, barLabels.length)).map(function (l) { return l || "·"; }).join(" ") +
+        (barLabels.length > 8 ? " ..." : "") +
+        " · 코드를 새로 추정하려면 '코드만 다시'를 누르세요. (도돌이표는 풀어서 표시)"
+      : (isMulti ? "재분석 완료 — 추정 " : "자동 반주 완료 — 추정 ") + "코드: " +
+        chordDegs.slice(0, Math.min(8, chordDegs.length)).map(function (d) { return chordName(K, d); }).join(" ") +
+        (chordDegs.length > 8 ? " ..." : "") +
+        " · 이제 '멜로디만/베이스만/코드만 다시' 버튼으로 변화를 줄 수 있어요. (도돌이표는 풀어서 표시)");
   }
 
   /* ════════ 조옮김 ════════ */

@@ -61,7 +61,21 @@ for (const LAB of ['lab.html', 'lab16.html', 'lab11.html']) {
     assert.ok(!/지원하지 않/.test(st) && /코드:/.test(st), 'Bb장조 지원: ' + st);
     ok('내림표 장조(Bb)도 재분석된다');
 
-    // 4) 여전히 미지원 조성은 지원 목록을 안내(안전한 실패)
+    // 4) 내림표 5개(Db) — 실전 악보처럼 적힌 코드·중간 [M:] 변경이 있어도 재분석
+    const db = 'X:1\nT:Db 테스트\nM:4/4\nL:1/8\nK:Db\n"Db"D2F2 A2d2 | [M:2/4]"F7"c2A2 | [M:4/4]"Bbm"B2d2 f2d2 | "Db"D4 z4 |]';
+    st = await analyze(db);
+    assert.ok(!/지원하지 않/.test(st) && /코드:/.test(st), 'Db장조 지원: ' + st);
+    assert.ok(/Db/.test(st), '적힌 Db 코드 유지: ' + st);
+    ok('내림표 장조(Db)도 재분석된다(중간 [M:] 변경 포함)');
+
+    // 5) 내림표 단조(Ebm)·올림표 장조(F#)까지 24개 장·단조 전부
+    st = await analyze('X:1\nT:x\nM:4/4\nL:1/8\nK:Ebm\nE2F2 G2B2 | E4 z4 |]');
+    assert.ok(!/지원하지 않/.test(st) && /코드:/.test(st), 'Ebm 지원: ' + st);
+    st = await analyze('X:1\nT:x\nM:4/4\nL:1/8\nK:F#\nF2G2 A2c2 | F4 z4 |]');
+    assert.ok(!/지원하지 않/.test(st) && /코드:/.test(st), 'F# 지원: ' + st);
+    ok('내림표 단조(Ebm)·올림표 장조(F#)도 재분석된다');
+
+    // 6) 여전히 미지원 조성은 지원 목록을 안내(안전한 실패)
     const gbMin = 'X:1\nT:x\nM:4/4\nL:1/8\nK:Gbm\nc2c2 c2c2 |]';
     st = await analyze(gbMin);
     assert.ok(/지원하지 않/.test(st) && /지원 조성:/.test(st), '미지원 조성은 목록 안내: ' + st);
