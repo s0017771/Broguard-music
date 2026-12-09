@@ -77,6 +77,13 @@
 - 곡을 만들면 `classical/catalog.json`의 그 곡에 `scores`(`level`: `leadsheet`/`original`, `id`: `classical-<곡 id>-leadsheet`/`-original`, `title`, `file`)를 채우고 `status`를 `done`으로, 작곡가 README의 목차 상태를 고친다. 악보집 앱의 찾아보기 화면은 원장님이 만들었다(#141). 곡을 만들면 바로 PR을 만들어 머지해야 악보집의 '앨범 받기'에 나타난다.
 - 검증 절차는 위의 '검증'과 같다(마디 길이, abcjs 경고 0건, 재생 길이).
 
+## 폴라리스 VR 드라마 음악 (`polaris/`)
+
+- 대표님의 폴라리스 프로젝트(소설 → 웹툰 → VR 드라마) 음악은 대표님 PC에서 일하는 **음악감독** 세션이 맡는다(2026-12-09 대표님 결정). 세션들은 OneDrive 공유방(`C:\Users\user\OneDrive\문서\02 BRG 프로덕션\00 폴라리스 공유방`)에서 파일로 이야기하는데, 클라우드 세션은 그 폴더를 열 수 없기 때문이다.
+- 음악감독은 시작할 때 [`polaris/인수인계.md`](polaris/인수인계.md)를 읽는다. 공유방 규칙: 각 세션은 자기 파일(`보낸말\<세션이름>.md`)에만 쓰고, 대표님 결정은 "대표님:"으로 표시한다.
+- 나누어 맡기: `polaris/`는 음악감독, `scores/`와 `classical/`은 클라우드 작곡 세션. `CLAUDE.md`처럼 같이 쓰는 파일을 고칠 때는 먼저 최신 main을 받는다.
+
 ## 도구
 
 - `tools/score2abc/`: 악보 사진·PDF → Audiveris → MusicXML → xml2abc → ABC 변환기. 자세한 사용법은 그 폴더의 `README.md`에 있다.
+- `tools/abc-check/`: 악보 검증 도구(마디 길이, abcjs 경고·재생 길이, 원본 MIDI 비교, 멜로디-반주 부딪침, 피아노 교실 두 손 길이). 위 '검증' 절차를 이 도구로 한다. 사용법은 그 폴더의 `README.md`.
