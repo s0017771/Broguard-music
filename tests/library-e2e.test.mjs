@@ -51,6 +51,12 @@ const REMIX = {
   tracks: [{ no: 1, id: 'fireflies-remix-901', title: '리믹스 테스트곡', file: 'remix-test.abc' }]
 };
 const REMIX_ABC = { 'remix-test.abc': 'X:1\nT:리믹스 테스트곡\nM:4/4\nL:1/8\nK:D\nD2 F2 A2 d2 |' };
+// 🌟 폴라리스 목록(음악감독) — 분류 '영화음악', file에 하위 폴더(ep11/)가 들어 있다
+const POLARIS = {
+  album: '폴라리스', category: '영화음악', updated: '2026-12-09', count: 1,
+  tracks: [{ no: 1, id: 'polaris-ep11-test', title: '폴라리스 테스트곡', file: 'ep11/polaris-test.abc' }]
+};
+const POLARIS_ABC = { 'polaris-test.abc': 'X:1\nT:폴라리스 테스트곡\nM:4/4\nL:1/8\nK:Dm\nD2 A2 d4 |' };
 // 🏛 클래식 목록(시대→작곡가→곡→단계) — 받기 + 찾아보기 트리 둘 다 이걸 쓴다
 const CLASSICAL = {
   collection: '클래식 악보집', category: '클래식', updated: '2026-11-21',
@@ -81,7 +87,7 @@ const CLASSICAL_ABC = {
   'minuet-1.abc': 'X:1\nT:바흐 · 미뉴에트 G장조 [1 인터미디어트]\nM:3/4\nL:1/8\nK:G\nd2 g2 a2 |',
   'minuet-3.abc': 'X:1\nT:바흐 · 미뉴에트 G장조 [3 원곡]\nM:3/4\nL:1/8\nK:G\nd2 g2 a2 b2 |'
 };
-let scoresDown = false, remixDown = false, classicalDown = false;
+let scoresDown = false, remixDown = false, polarisDown = false, classicalDown = false;
 await page.route(/scores\/album\.json/, r => {
   if (scoresDown) return r.abort();
   r.fulfill({ contentType: 'application/json', body: JSON.stringify(ALBUM) });
@@ -89,6 +95,15 @@ await page.route(/scores\/album\.json/, r => {
 await page.route(/remixes\/album\.json/, r => {
   if (remixDown) return r.abort();
   r.fulfill({ contentType: 'application/json', body: JSON.stringify(REMIX) });
+});
+await page.route(/polaris\/album\.json/, r => {
+  if (polarisDown) return r.abort();
+  r.fulfill({ contentType: 'application/json', body: JSON.stringify(POLARIS) });
+});
+await page.route(/polaris\/ep11\/.*\.abc/, r => {
+  const name = decodeURIComponent(r.request().url().split('/').pop().split('?')[0]);
+  if (POLARIS_ABC[name]) r.fulfill({ contentType: 'text/plain', body: POLARIS_ABC[name] });
+  else r.fulfill({ status: 404, body: 'nf' });
 });
 await page.route(/classical\/catalog\.json/, r => {
   if (classicalDown) return r.abort();
@@ -123,23 +138,23 @@ await page.reload({ waitUntil: 'domcontentloaded' });
 
 const lib = () => page.evaluate(() => JSON.parse(localStorage.getItem('broguard_library')).entries);
 
-await check('버튼 → 확인 화면: 두 앨범(반딧불+리믹스) 합쳐 없는 곡만, 건너뛰는 곡 수 표시', async () => {
+await check('버튼 → 확인 화면: 앨범(반딧불+리믹스+폴라리스+클래식) 합쳐 없는 곡만, 건너뛰는 곡 수 표시', async () => {
   await page.click('#btnAlbum');
   await page.waitForSelector('#albumReview', { state: 'visible', timeout: 5000 });
-  assert.match(await page.textContent('#albumCount'), /새 곡 5곡/, '제목이 같은 1곡은 제외, 리믹스·클래식 포함');
+  assert.match(await page.textContent('#albumCount'), /새 곡 6곡/, '제목이 같은 1곡은 제외, 리믹스·폴라리스·클래식 포함');
   assert.match(await page.textContent('#albumSkip'), /이미 있는 1곡은 건너뜁니다/);
   const boxes = await page.$$eval('#albumList input[data-alb]', els => els.map(c => c.checked));
-  assert.deepEqual(boxes, [true, true, true, true, true], '기본 전체 선택');
+  assert.deepEqual(boxes, [true, true, true, true, true, true], '기본 전체 선택');
   const items = await page.$$eval('#albumList li span', els => els.map(s => s.textContent));
-  assert.deepEqual(items, ['2. 별빛 왈츠', '3. 아침 이슬 연습곡', '1. 리믹스 테스트곡',
-    '바흐 · 미뉴에트 G장조 [1 인터미디어트]', '바흐 · 미뉴에트 G장조 [3 원곡]'], '번호·제목 표시(리믹스·클래식은 뒤에)');
+  assert.deepEqual(items, ['2. 별빛 왈츠', '3. 아침 이슬 연습곡', '1. 리믹스 테스트곡', '1. 폴라리스 테스트곡',
+    '바흐 · 미뉴에트 G장조 [1 인터미디어트]', '바흐 · 미뉴에트 G장조 [3 원곡]'], '번호·제목 표시(리믹스·폴라리스·클래식은 뒤에)');
 });
 
-await check('추가 → 기타/클래식 분류로 저장, 기존 곡은 그대로', async () => {
+await check('추가 → 기타/영화음악/클래식 분류로 저장, 기존 곡은 그대로', async () => {
   await page.click('#btnAlbumConfirm');
   await page.waitForFunction(() => /곡을 추가했어요/.test(document.getElementById('formStatus').textContent), undefined, { timeout: 5000 });
   const es = await lib();
-  assert.equal(es.length, 7, '2 + 새 5곡(리믹스·클래식 포함)');
+  assert.equal(es.length, 8, '2 + 새 6곡(리믹스·폴라리스·클래식 포함)');
   const w = es.find(e => e.id === 'fireflies-album-002');
   const d = es.find(e => e.id === 'fireflies-album-003');
   const x = es.find(e => e.id === 'fireflies-remix-901');
@@ -151,6 +166,10 @@ await check('추가 → 기타/클래식 분류로 저장, 기존 곡은 그대�
   assert.ok(/별빛 왈츠/.test(w.abc), 'abc 본문 저장');
   assert.ok(/리믹스 테스트곡/.test(x.abc), '리믹스는 remixes/ 폴더에서 받아옴');
   assert.ok(/미뉴에트/.test(c1.abc), '클래식은 classical/ 폴더(하위 bach/)에서 받아옴');
+  const p = es.find(e => e.id === 'polaris-ep11-test');
+  assert.ok(p, '폴라리스 곡도 고정 id로 저장');
+  assert.equal(p.cat, '영화음악', "폴라리스는 '영화음악' 분류");
+  assert.ok(/폴라리스 테스트곡/.test(p.abc), '폴라리스는 polaris/ 폴더(하위 ep11/)에서 받아옴');
   const old = es.find(e => e.id === 'rnd123');
   assert.equal(old.abc, EDITED_ABC, '사용자가 고친 기존 곡은 덮어쓰지 않음');
   assert.ok(!(await page.isVisible('#albumReview')), '확인 화면 닫힘');
@@ -159,8 +178,8 @@ await check('추가 → 기타/클래식 분류로 저장, 기존 곡은 그대�
 await check('다시 눌러도 중복 없음 — "새 곡이 없어요"', async () => {
   await page.click('#btnAlbum');
   await page.waitForFunction(() => /새 곡이 없어요/.test(document.getElementById('formStatus').textContent), undefined, { timeout: 5000 });
-  assert.match(await page.textContent('#formStatus'), /6곡이 모두 들어 있어요/);
-  assert.equal((await lib()).length, 7, '중복 0');
+  assert.match(await page.textContent('#formStatus'), /7곡이 모두 들어 있어요/);
+  assert.equal((await lib()).length, 8, '중복 0');
 });
 
 await check('체크 해제한 곡은 추가되지 않는다', async () => {
@@ -174,25 +193,25 @@ await check('체크 해제한 곡은 추가되지 않는다', async () => {
   await page.click('#btnAlbumConfirm');
   await page.waitForFunction(() => /곡을 추가했어요/.test(document.getElementById('formStatus').textContent), undefined, { timeout: 5000 });
   const es = await lib();
-  assert.equal(es.length, 5, '선택한 5곡만(빈 악보집: 전체 6곡 중 1곡 해제)');
+  assert.equal(es.length, 6, '선택한 6곡만(빈 악보집: 전체 7곡 중 1곡 해제)');
   assert.ok(!es.some(e => e.id === 'fireflies-album-001'), '해제한 곡 제외');
 });
 
 await check('한쪽 목록만 실패 → 받은 목록만으로 진행', async () => {
-  scoresDown = true;   // 반딧불 앨범만 실패 — 리믹스·클래식(이미 보유)만 남아 '새 곡 없음'
+  scoresDown = true;   // 반딧불 앨범만 실패 — 리믹스·폴라리스·클래식(이미 보유)만 남아 '새 곡 없음'
   await page.click('#btnAlbum');
   await page.waitForFunction(() => /새 곡이 없어요/.test(document.getElementById('formStatus').textContent), undefined, { timeout: 5000 });
-  assert.match(await page.textContent('#formStatus'), /3곡이 모두 들어 있어요/, '리믹스·클래식 목록만으로 판정');
+  assert.match(await page.textContent('#formStatus'), /4곡이 모두 들어 있어요/, '리믹스·폴라리스·클래식 목록만으로 판정');
   scoresDown = false;
 });
 
 await check('오프라인(목록 전부 실패) → 안내만, 악보집은 그대로', async () => {
   const before = (await lib()).length;
-  scoresDown = true; remixDown = true; classicalDown = true;
+  scoresDown = true; remixDown = true; polarisDown = true; classicalDown = true;
   await page.click('#btnAlbum');
   await page.waitForFunction(() => /앨범 목록을 받지 못했어요/.test(document.getElementById('formStatus').textContent), undefined, { timeout: 5000 });
   assert.equal((await lib()).length, before, '악보집 변화 없음');
-  scoresDown = false; remixDown = false; classicalDown = false;
+  scoresDown = false; remixDown = false; polarisDown = false; classicalDown = false;
 });
 
 // ── 🏛 클래식 찾아보기: 시대 → 작곡가 → 곡 → 단계 ──

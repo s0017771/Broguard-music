@@ -82,6 +82,10 @@
 - 대표님의 폴라리스 프로젝트(소설 → 웹툰 → VR 드라마) 음악은 대표님 PC에서 일하는 **음악감독** 세션이 맡는다(2026-12-09 대표님 결정). 세션들은 OneDrive 공유방(`C:\Users\user\OneDrive\문서\02 BRG 프로덕션\00 폴라리스 공유방`)에서 파일로 이야기하는데, 클라우드 세션은 그 폴더를 열 수 없기 때문이다.
 - 음악감독은 시작할 때 [`polaris/인수인계.md`](polaris/인수인계.md)를 읽는다. 공유방 규칙: 각 세션은 자기 파일(`보낸말\<세션이름>.md`)에만 쓰고, 대표님 결정은 "대표님:"으로 표시한다.
 - 나누어 맡기: `polaris/`는 음악감독, `scores/`와 `classical/`은 클라우드 작곡 세션. `CLAUDE.md`처럼 같이 쓰는 파일을 고칠 때는 먼저 최신 main을 받는다.
+- **악보집 '앨범 받기'용 목록 `polaris/album.json`** (2026-12-09 대표님 요청): 형식은 `scores/album.json`과 같고 분류는 `영화음악`. `file`은 `polaris/` 기준 경로(예: `ep11/polaris-theme-a.abc`), `title`은 그 파일의 첫 `T:` 줄 그대로, `id`(예: `polaris-ep11-theme-a`)는 한 번 정하면 바꾸지 않는다. 폴라리스 곡 목록을 고칠 때마다 이 파일(`count`, `updated` 포함)도 함께 고치고 PR로 main에 머지한다.
+  - 악보집은 id나 제목이 같으면 '이미 있음'으로 건너뛴다. 곡을 고쳐도 제목이 같으면 다시 들어오지 않으니, 대표님께 악보집에서 옛 곡을 지운 뒤 '앨범 받기'를 누르시라고 안내한다.
+  - `library.html`의 `ALBUM_SOURCES`에 `{ url: 'polaris/album.json', base: 'polaris/' }`가 들어 있다(2026-12-09 대표님이 음악감독에게 직접 넣으라고 하심, 요청서 `docs/requests/library-album-polaris.md`). 앱 코드는 원래 원장님 담당이므로 그 밖의 악보집 수정은 하지 않는다.
+  - Windows PC에서 `tests/*.mjs`를 돌릴 때: 테스트는 Playwright를 `/opt/node22/...` 경로로 불러오므로, `tools/abc-check`에 `npm install` + `npx playwright install chromium`을 한 뒤 그 경로만 바꾼 임시 사본으로 실행하고 사본은 지운다.
 
 ## 도구
 
