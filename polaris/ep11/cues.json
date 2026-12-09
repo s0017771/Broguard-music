@@ -37,7 +37,7 @@
       "file": "mir-light",
       "formats": ["wav", "mp3", "ogg"],
       "oneShot": true,
-      "length": 1.3,
+      "length": 4.33,
       "loopStart": null,
       "loopEnd": null,
       "fadeIn": 0,
@@ -48,8 +48,9 @@
         "webtoon": "장이 바뀔 때, 미르가 깃드는 순간 등 몇 곳만 (시나리오작가가 고름)",
         "game": "미르가 말하거나 나타날 때"
       },
-      "approved": "2026-12-09 대표님 확정(악보). 음원은 아직",
-      "status": "draft"
+      "approved": "2026-12-09 대표님 확정(악보·악기 셀레스타)",
+      "render": "MusyngKite 셀레스타(GM 8), 잔향 깊게, 가장 큰 소리 0.5로 맞춤. 소리는 약 2.8초에 사라지고 그 뒤는 조용한 잔향 꼬리",
+      "status": "ready"
     }
   ]
 }
