@@ -1,8 +1,8 @@
 {
   "album": "폴라리스",
   "category": "영화음악",
-  "updated": "2026-12-09",
-  "count": 11,
+  "updated": "2026-12-10",
+  "count": 17,
   "tracks": [
     {"no": 1, "id": "polaris-ep11-theme", "title": "폴라리스 · 주제곡", "file": "ep11/polaris-theme.abc"},
     {"no": 2, "id": "polaris-ep11-theme-a", "title": "폴라리스 · 주제곡 시안 A — 별을 올려다보며", "file": "ep11/polaris-theme-a.abc"},
@@ -14,6 +14,12 @@
     {"no": 8, "id": "polaris-ep11-ch3", "title": "폴라리스 · 3장 — 올라가는 동안", "file": "ep11/ch3-rising-flare.abc"},
     {"no": 9, "id": "polaris-ep11-ch4-bed", "title": "폴라리스 · 4장 — 별빛이 섞인 물결", "file": "ep11/ch4-starlit-waves.abc"},
     {"no": 10, "id": "polaris-ep11-ch4-climax", "title": "폴라리스 · 4장 — 깊은 물살", "file": "ep11/ch4-deep-current.abc"},
-    {"no": 11, "id": "polaris-ep11-theme-flowing-night-complete", "title": "폴라리스 · 주제곡 — 흐르는 밤 (완주판)", "file": "ep11/polaris-theme-flowing-night-complete.abc"}
+    {"no": 11, "id": "polaris-ep11-theme-flowing-night-complete", "title": "폴라리스 · 주제곡 — 흐르는 밤 (완주판)", "file": "ep11/polaris-theme-flowing-night-complete.abc"},
+    {"no": 12, "id": "polaris-ep01-chase", "title": "폴라리스 1화 · 쫓김", "file": "ep01/chase.abc"},
+    {"no": 13, "id": "polaris-ep01-two-alone", "title": "폴라리스 1화 · 둘만의 대화", "file": "ep01/two-alone.abc"},
+    {"no": 14, "id": "polaris-ep01-lights", "title": "폴라리스 1화 · 불빛", "file": "ep01/lights.abc"},
+    {"no": 15, "id": "polaris-ep01-memory", "title": "폴라리스 1화 · 회상", "file": "ep01/memory.abc"},
+    {"no": 16, "id": "polaris-ep01-dont-leave", "title": "폴라리스 1화 · 나가지 마시오", "file": "ep01/dont-leave.abc"},
+    {"no": 17, "id": "polaris-ep01-polestar", "title": "폴라리스 1화 · 북극성", "file": "ep01/polestar.abc"}
   ]
 }

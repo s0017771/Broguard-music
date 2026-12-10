@@ -1,0 +1,202 @@
+{
+  "app": "polaris-music-cues",
+  "v": 1,
+  "episode": 1,
+  "updated": "2026-12-10",
+  "note": "폴라리스 1화 VR 드라마 음악 큐 목록. 형식은 ep11/cues.json과 같다. 사람이 읽는 설명은 같은 폴더의 README.md. 시간은 모두 초, volume은 0~1. status가 draft인 곡은 대표님이 들어 보시기 전이라 값이 바뀔 수 있다. 큐 자리는 VR 시나리오(장면④ v3 '때' 칸) 기준.",
+  "defaults": {
+    "fadeIn": 1.0,
+    "fadeOut": 2.5,
+    "volume": 0.5
+  },
+  "tracks": [
+    {
+      "id": "polaris-ep01-chase",
+      "title": "폴라리스 1화 · 쫓김",
+      "abc": "chase.abc",
+      "file": "polaris-ep01-chase",
+      "loopFile": "polaris-ep01-chase_loop",
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "oneShot": false,
+      "length": 70.37,
+      "loopStart": 34.286,
+      "loopEnd": 64.762,
+      "fadeIn": 1.0,
+      "fadeOut": 2.5,
+      "volume": 0.3,
+      "suggestedCues": {
+        "drama": "장면② 79(먼 호루라기 여럿)에서 시작 → 장면③ 81–86 → 장면④ 87까지 이어지고, 89(불빛이 멀어짐)에서 줄어듦. 장면②의 '음악 5'와 장면④의 '음악 1'은 이 한 곡",
+        "webtoon": "1화 79컷",
+        "game": "헌병에게 쫓기기 시작할 때"
+      },
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.693, 평균 -18.6 dBFS(주제곡 -26.9) → 권장 볼륨 0.3이면 주제곡 0.5보다 약 4 dB 크게 들림(쫓기는 장면이라 일부러 크게 둠)",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-two-alone",
+      "title": "폴라리스 1화 · 둘만의 대화",
+      "abc": "two-alone.abc",
+      "file": "polaris-ep01-two-alone",
+      "loopFile": "polaris-ep01-two-alone_loop",
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "oneShot": false,
+      "length": 91.8,
+      "loopStart": 45.0,
+      "loopEnd": 85.0,
+      "fadeIn": 1.0,
+      "fadeOut": 3.0,
+      "volume": 0.35,
+      "suggestedCues": {
+        "drama": "장면④ 90(\"나는 홍산이오\")에서 시작, 105(음악 3 불빛)에서 바꿔 넘어감. 96–104의 어두워짐 밑에도 그대로",
+        "webtoon": "1화 90컷",
+        "game": "홍산과 미르가 처음 말을 나눌 때"
+      },
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.551, 평균 -24.3 dBFS(주제곡 -26.9) → 권장 볼륨은 주제곡 0.5와 비슷하게 들리도록 맞춤",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-lights",
+      "title": "폴라리스 1화 · 불빛",
+      "abc": "lights.abc",
+      "file": "polaris-ep01-lights",
+      "loopFile": "polaris-ep01-lights_loop",
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "oneShot": false,
+      "length": 73.8,
+      "loopStart": 36.0,
+      "loopEnd": 68.0,
+      "fadeIn": 1.0,
+      "fadeOut": 4.0,
+      "volume": 0.55,
+      "suggestedCues": {
+        "drama": "장면④ 105(\"그런데 불빛이 보였습니다\")에서 시작, 113에서 줄어듦(114–117은 음악 없음)",
+        "webtoon": "1화 105컷",
+        "game": "미르의 기억 — 불빛이 깔리는 어둠"
+      },
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.536, 평균 -27.6 dBFS(주제곡 -26.9) → 권장 볼륨은 주제곡 0.5와 비슷하게 들리도록 맞춤",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-memory",
+      "title": "폴라리스 1화 · 회상",
+      "abc": "memory.abc",
+      "file": "polaris-ep01-memory",
+      "loopFile": "polaris-ep01-memory_loop",
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "oneShot": false,
+      "length": 78.94,
+      "loopStart": 38.571,
+      "loopEnd": 72.857,
+      "fadeIn": 1.0,
+      "fadeOut": 3.0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "장면④ 118(함경도 산골)에서 시작, 121에서 줄어듦. 129(\"우리 아바이 끌려가던 날\")에서 처음부터 다시 틀고 130에서 줄임(약 5초)",
+        "webtoon": "1화 118컷",
+        "game": "홍산의 회상 그림판"
+      },
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.504, 평균 -26.9 dBFS(주제곡 -26.9) → 권장 볼륨은 주제곡 0.5와 비슷하게 들리도록 맞춤. 빈 5도는 반 마디마다 다시 침(피아노 낮은 음이 4초를 못 버팀)",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-dont-leave",
+      "title": "폴라리스 1화 · 나가지 마시오",
+      "abc": "dont-leave.abc",
+      "file": "polaris-ep01-dont-leave",
+      "loopFile": "polaris-ep01-dont-leave_loop",
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "oneShot": false,
+      "length": 69.3,
+      "loopStart": 33.75,
+      "loopEnd": 63.75,
+      "fadeIn": 1.0,
+      "fadeOut": 3.0,
+      "volume": 0.35,
+      "suggestedCues": {
+        "drama": "장면④ 134(\"나가지 마시오\")에서 시작, 143(음악 6 북극성)에서 바꿔 넘어감",
+        "webtoon": "1화 134컷",
+        "game": "홍산이 미르를 붙잡을 때"
+      },
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.647, 평균 -23.5 dBFS(주제곡 -26.9) → 권장 볼륨은 주제곡 0.5와 비슷하게 들리도록 맞춤",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-polestar",
+      "title": "폴라리스 1화 · 북극성",
+      "abc": "polestar.abc",
+      "file": "polaris-ep01-polestar",
+      "loopFile": "polaris-ep01-polestar_loop",
+      "formats": [
+        "wav",
+        "mp3",
+        "ogg"
+      ],
+      "oneShot": false,
+      "length": 78.94,
+      "loopStart": 38.571,
+      "loopEnd": 72.857,
+      "fadeIn": 1.0,
+      "fadeOut": 3.0,
+      "volume": 0.6,
+      "suggestedCues": {
+        "drama": "장면④ 143(하늘을 올려다봄)에서 시작 → 장면⑤로 이어져 150(나무 문이 열림)에서 줄어들어 고요",
+        "webtoon": "1화 143컷",
+        "game": "북극성을 올려다볼 때"
+      },
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.508, 평균 -28.4 dBFS(주제곡 -26.9) → 권장 볼륨은 주제곡 0.5와 비슷하게 들리도록 맞춤",
+      "status": "draft"
+    }
+  ],
+  "planned": [
+    {
+      "id": "polaris-ep01-waking",
+      "title": "음악 0 깨어남",
+      "where": "장면① 12에서 한 음, 14–16 이어짐"
+    },
+    {
+      "id": "polaris-ep01-spring-night",
+      "title": "봄밤의 종로",
+      "where": "장면② 19–38"
+    },
+    {
+      "id": "polaris-ep01-wrist",
+      "title": "손목",
+      "where": "장면② 43–54(호루라기에서 끊김)"
+    },
+    {
+      "id": "polaris-ep01-chase-start",
+      "title": "쫓김의 시작",
+      "where": "장면② 55–62"
+    },
+    {
+      "id": "polaris-ep01-game-aeja",
+      "title": "게임: 애자",
+      "where": "장면② 63–74(탕에서 끊김)"
+    },
+    {
+      "id": "polaris-ep01-ending",
+      "title": "1화 끝 음악",
+      "where": "장면⑤ 152. 제안: 주제곡 「흐르는 밤」 완주판(ep11/polaris-theme-flowing-night-complete.abc, 음원 polaris-theme-complete) — 대표님 확인 전"
+    }
+  ]
+}
