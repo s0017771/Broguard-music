@@ -1,8 +1,8 @@
 {
   "album": "폴라리스",
   "category": "영화음악",
-  "updated": "2026-12-10",
-  "count": 17,
+  "updated": "2026-12-11",
+  "count": 22,
   "tracks": [
     {"no": 1, "id": "polaris-ep11-theme", "title": "폴라리스 · 주제곡", "file": "ep11/polaris-theme.abc"},
     {"no": 2, "id": "polaris-ep11-theme-a", "title": "폴라리스 · 주제곡 시안 A — 별을 올려다보며", "file": "ep11/polaris-theme-a.abc"},
@@ -20,6 +20,11 @@
     {"no": 14, "id": "polaris-ep01-lights", "title": "폴라리스 1화 · 불빛", "file": "ep01/lights.abc"},
     {"no": 15, "id": "polaris-ep01-memory", "title": "폴라리스 1화 · 회상", "file": "ep01/memory.abc"},
     {"no": 16, "id": "polaris-ep01-dont-leave", "title": "폴라리스 1화 · 나가지 마시오", "file": "ep01/dont-leave.abc"},
-    {"no": 17, "id": "polaris-ep01-polestar", "title": "폴라리스 1화 · 북극성", "file": "ep01/polestar.abc"}
+    {"no": 17, "id": "polaris-ep01-polestar", "title": "폴라리스 1화 · 북극성", "file": "ep01/polestar.abc"},
+    {"no": 18, "id": "polaris-ep01-waking", "title": "폴라리스 1화 · 깨어남", "file": "ep01/waking.abc"},
+    {"no": 19, "id": "polaris-ep01-spring-night", "title": "폴라리스 1화 · 봄밤의 종로", "file": "ep01/spring-night.abc"},
+    {"no": 20, "id": "polaris-ep01-wrist", "title": "폴라리스 1화 · 손목", "file": "ep01/wrist.abc"},
+    {"no": 21, "id": "polaris-ep01-chase-start", "title": "폴라리스 1화 · 쫓김의 시작", "file": "ep01/chase-start.abc"},
+    {"no": 22, "id": "polaris-ep01-game-aeja", "title": "폴라리스 1화 · 게임: 애자", "file": "ep01/game-aeja.abc"}
   ]
 }
