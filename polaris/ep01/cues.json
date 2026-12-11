@@ -2,7 +2,7 @@
   "app": "polaris-music-cues",
   "v": 1,
   "episode": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "폴라리스 1화 VR 드라마 음악 큐 목록. 형식은 ep11/cues.json과 같다. 사람이 읽는 설명은 같은 폴더의 README.md. 시간은 모두 초, volume은 0~1. status가 draft인 곡은 대표님이 들어 보시기 전이라 값이 바뀔 수 있다. 큐 자리는 VR 시나리오 '때' 칸 기준(장면① v2 · ② v4 · ④ v3). 촬영감독님의 확정 장면 시간표(공정 7단계)가 오면 다시 맞춘다.",
   "defaults": {
     "fadeIn": 1.0,
@@ -314,6 +314,28 @@
       "approved": "2026-12-11 대표님: 1화 엔딩은 주제곡 완주판 (시나리오작가 제안)",
       "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키움, 가장 큰 소리 0.585(70–100초 클라이맥스). 음원은 11화 polaris-theme-complete와 같은 파일을 1화 이름으로 복사한 것. 되풀이 구간 없음",
       "status": "ready"
+    },
+    {
+      "id": "polaris-ep01-mir-light-soft",
+      "title": "폴라리스 1화 · 미르의 빛 소리 (잔잔한 두 음)",
+      "abc": "mir-light-soft.abc",
+      "file": "mir-light-soft",
+      "formats": [
+        "wav"
+      ],
+      "oneShot": true,
+      "length": 1.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 1.0,
+      "suggestedCues": {
+        "drama": "미르가 반짝이거나 말할 때마다 (11화 mir-light 자리를 바꿈). VaM Custom\\Sounds\\Polaris\\1화\\효과\\미르빛.wav"
+      },
+      "requested": "2026-12-12 대표님(촬영감독 04:00 전달): 더 짧게 2음, 더 낮게, 많이 들어도 거슬리지 않게 잔잔히 — 둥!둥!",
+      "render": "MusyngKite 하프(GM 46), 잔향 중간. 1.5초에서 자르고 1.0초부터 줄임. 가장 큰 소리 0.15(옛 미르 소리 0.5보다 약 10 dB 작음). 44.1kHz 16비트 스테레오 wav. 시안: 하프·마림바·비브라폰·피아노·셀레스타(폴라리스 음악\\1화\\미르 소리 시안)",
+      "status": "draft"
     }
   ]
 }
