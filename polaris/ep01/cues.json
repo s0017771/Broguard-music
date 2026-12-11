@@ -2,7 +2,7 @@
   "app": "polaris-music-cues",
   "v": 1,
   "episode": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "폴라리스 1화 VR 드라마 음악 큐 목록. 형식은 ep11/cues.json과 같다. 사람이 읽는 설명은 같은 폴더의 README.md. 시간은 모두 초, volume은 0~1. status가 draft인 곡은 대표님이 들어 보시기 전이라 값이 바뀔 수 있다. 큐 자리는 VR 시나리오(장면④ v3 '때' 칸) 기준.",
   "defaults": {
     "fadeIn": 1.0,
@@ -165,6 +165,29 @@
       },
       "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키워 곡끼리 셈여림 차이를 그대로 둠. 가장 큰 소리 0.508, 평균 -28.4 dBFS(주제곡 -26.9) → 권장 볼륨은 주제곡 0.5와 비슷하게 들리도록 맞춤",
       "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-ending",
+      "title": "폴라리스 1화 · 끝 — 흐르는 밤 (완주판)",
+      "abc": "../ep11/polaris-theme-flowing-night-complete.abc",
+      "file": "polaris-ep01-ending",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": false,
+      "length": 144.07,
+      "fadeIn": 1.0,
+      "fadeOut": 2.5,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "장면⑤ 152(1화 끝)에서 시작해 되풀이 없이 끝까지. 클라이맥스 70.6–98.8초, 마지막 화음 뒤 잔향 꼬리까지 약 144초. 엔딩 화면이 더 짧으면 fadeOut으로 줄임",
+        "webtoon": "1화 152컷",
+        "game": "1화 끝"
+      },
+      "approved": "2026-12-11 대표님: 1화 엔딩은 주제곡 완주판 (시나리오작가 제안)",
+      "render": "MusyngKite 피아노(GM 0), 잔향 중간. 주제곡과 같은 배율(×1.092)로 키움, 가장 큰 소리 0.585(70–100초 클라이맥스). 음원은 11화 polaris-theme-complete와 같은 파일을 1화 이름으로 복사한 것. 되풀이 구간 없음",
+      "status": "ready"
     }
   ],
   "planned": [
@@ -192,11 +215,6 @@
       "id": "polaris-ep01-game-aeja",
       "title": "게임: 애자",
       "where": "장면② 63–74(탕에서 끊김)"
-    },
-    {
-      "id": "polaris-ep01-ending",
-      "title": "1화 끝 음악",
-      "where": "장면⑤ 152. 제안: 주제곡 「흐르는 밤」 완주판(ep11/polaris-theme-flowing-night-complete.abc, 음원 polaris-theme-complete) — 대표님 확인 전"
     }
   ]
 }
