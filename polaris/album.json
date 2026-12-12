@@ -1,8 +1,8 @@
 {
   "album": "폴라리스",
   "category": "영화음악",
-  "updated": "2026-12-11",
-  "count": 22,
+  "updated": "2026-12-12",
+  "count": 23,
   "tracks": [
     {"no": 1, "id": "polaris-ep11-theme", "title": "폴라리스 · 주제곡", "file": "ep11/polaris-theme.abc"},
     {"no": 2, "id": "polaris-ep11-theme-a", "title": "폴라리스 · 주제곡 시안 A — 별을 올려다보며", "file": "ep11/polaris-theme-a.abc"},
@@ -25,6 +25,7 @@
     {"no": 19, "id": "polaris-ep01-spring-night", "title": "폴라리스 1화 · 봄밤의 종로", "file": "ep01/spring-night.abc"},
     {"no": 20, "id": "polaris-ep01-wrist", "title": "폴라리스 1화 · 손목", "file": "ep01/wrist.abc"},
     {"no": 21, "id": "polaris-ep01-chase-start", "title": "폴라리스 1화 · 쫓김의 시작", "file": "ep01/chase-start.abc"},
-    {"no": 22, "id": "polaris-ep01-game-aeja", "title": "폴라리스 1화 · 게임: 애자", "file": "ep01/game-aeja.abc"}
+    {"no": 22, "id": "polaris-ep01-game-aeja", "title": "폴라리스 1화 · 게임: 애자", "file": "ep01/game-aeja.abc"},
+    {"no": 23, "id": "polaris-teaser-eunsim-interview", "title": "폴라리스 · 은심 인터뷰", "file": "teaser/eunsim-interview.abc"}
   ]
 }
