@@ -91,6 +91,28 @@
       },
       "render": "MusyngKite 클라리넷·첼로·피아노·현악 합주·하프",
       "status": "ready"
+    },
+    {
+      "id": "polaris-ep02-waking-long",
+      "title": "폴라리스 2화 · 깨어남 (어둠 속 문답)",
+      "abc": "waking-long.abc",
+      "file": "polaris-ep02-waking-long",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 66.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.36,
+      "suggestedCues": {
+        "drama": "2화_장면6나_G9 0.1초부터 한 번(23:48–24:53)"
+      },
+      "render": "MusyngKite 피아노·현악 합주·하프",
+      "status": "draft"
     }
   ]
 }
