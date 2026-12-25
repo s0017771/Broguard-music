@@ -4,7 +4,7 @@
 
 - 모두 피아노 한 대, A단조 식구, 코드 기호 없음. 주제곡 「흐르는 밤」의 첫머리(A–B–C–B–A)를 곡마다 다르게 씁니다.
 - 곡마다 **도입 → 몸통 1 → 몸통 2(몸통 1과 똑같음) → 맺음**입니다. 몸통 2를 잘라 낸 `_loop.wav`를 이음새 없이 되풀이할 수 있어서, 장면 길이가 바뀌어도 큐 자리만 옮기면 됩니다.
-- 피아노와 합주로 나누는 계획(2026-12-25, 두 곡 확정, 나머지 초안): [`orchestration-plan.md`](orchestration-plan.md)
+- 피아노와 합주로 나누는 계획(2026-12-25, 모두 확정): [`orchestration-plan.md`](orchestration-plan.md)
 - 기계가 읽는 큐 목록: [`cues.json`](cues.json) (형식은 `ep11/cues.json`과 같음)
 - 음원: `OneDrive\문서\02 BRG 프로덕션\폴라리스 음악\1화\` (mp3 + `_loop.wav`), 전체 WAV는 사무실 PC `D:\BRG music lab\폴라리스 음원\1화\`
 
