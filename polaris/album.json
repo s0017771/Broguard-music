@@ -2,7 +2,7 @@
   "album": "폴라리스",
   "category": "영화음악",
   "updated": "2026-12-25",
-  "count": 35,
+  "count": 36,
   "tracks": [
     {"no": 1, "id": "polaris-ep11-theme", "title": "폴라리스 · 주제곡", "file": "ep11/polaris-theme.abc"},
     {"no": 2, "id": "polaris-ep11-theme-a", "title": "폴라리스 · 주제곡 시안 A — 별을 올려다보며", "file": "ep11/polaris-theme-a.abc"},
@@ -38,6 +38,7 @@
     {"no": 32, "id": "polaris-ep01-polestar-ensemble", "title": "폴라리스 1화 · 북극성 (피아노와 첼로)", "file": "ep01/polestar-ensemble.abc"},
     {"no": 33, "id": "polaris-ep02-naming-mir", "title": "폴라리스 2화 · 미르의 이름", "file": "ep02/naming-mir.abc"},
     {"no": 34, "id": "polaris-ep02-borrow-eyes", "title": "폴라리스 2화 · 눈을 빌려도 되겠습니까", "file": "ep02/borrow-eyes.abc"},
-    {"no": 35, "id": "polaris-ep02-eunsim-confession", "title": "폴라리스 2화 · 은심의 고백", "file": "ep02/eunsim-confession.abc"}
+    {"no": 35, "id": "polaris-ep02-eunsim-confession", "title": "폴라리스 2화 · 은심의 고백", "file": "ep02/eunsim-confession.abc"},
+    {"no": 36, "id": "polaris-ep01-lights-ensemble", "title": "폴라리스 1화 · 불빛 (현악 위의 피아노)", "file": "ep01/lights-ensemble.abc"}
   ]
 }
