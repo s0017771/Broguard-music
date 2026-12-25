@@ -2,7 +2,7 @@
   "project": "polaris",
   "episode": "ep02",
   "updated": "2026-12-25",
-  "note": "곡을 먼저 쓰고 장면을 곡에 맞추는 시험(대표님 12-25). 두 판 가운데 대표님이 고르신 뒤 치프엔지니어가 장면을 맞춘다. 미르 두 음(45.8초)은 음원에 들어 있다.",
+  "note": "곡을 먼저 쓰고 장면을 곡에 맞추는 시험(대표님 12-25). 합주판으로 정함. 끊기지 않게 다시 쓴 판을 대표님이 들어 보신 뒤 치프엔지니어가 장면을 맞춘다. 미르 두 음(45.8초)은 음원에 들어 있다.",
   "tracks": [
     {
       "id": "polaris-ep02-first-meeting-ensemble",
@@ -24,29 +24,7 @@
       "suggestedCues": {
         "drama": "2화_장면1_G9(장면 1 ③ 마주 앉다)의 0초부터 한 번. 자막은 first-meeting-timetable.md의 새 시각으로 옮김"
       },
-      "render": "MusyngKite 클라리넷·첼로 가락 + 피아노·현악 합주·하프. 가장 큰 소리 0.316"
-    },
-    {
-      "id": "polaris-ep02-first-meeting-piano",
-      "title": "폴라리스 2화 · 첫 마주 앉음 (피아노판)",
-      "abc": "first-meeting-piano.abc",
-      "file": "polaris-ep02-first-meeting-piano",
-      "length": 96.0,
-      "loopStart": null,
-      "loopEnd": null,
-      "oneShot": true,
-      "formats": [
-        "wav",
-        "mp3"
-      ],
-      "fadeIn": 0,
-      "fadeOut": 0,
-      "volume": 0.5,
-      "status": "draft",
-      "suggestedCues": {
-        "drama": "2화_장면1_G9(장면 1 ③ 마주 앉다)의 0초부터 한 번. 자막은 first-meeting-timetable.md의 새 시각으로 옮김"
-      },
-      "render": "MusyngKite 피아노. 가장 큰 소리 0.72 (합주판과 큰 대목의 크기를 맞춤)"
+      "render": "MusyngKite 클라리넷·첼로 독주 + 피아노·현악 합주·하프. 독주가 아닌 자리의 클라리넷·첼로는 7~8 dB 여리게. 가장 큰 소리 0.316"
     }
   ]
 }
