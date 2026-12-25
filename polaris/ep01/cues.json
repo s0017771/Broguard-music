@@ -602,6 +602,204 @@
       },
       "render": "MusyngKite 현악 합주만. 피아노 없음. 고르지 않은 시안으로 보관",
       "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-two-alone-pad",
+      "title": "폴라리스 1화 · 둘만의 대화 (현악 위의 피아노)",
+      "abc": "two-alone-pad.abc",
+      "file": "polaris-ep01-two-alone-pad",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": false,
+      "length": 91.8,
+      "loopStart": 45.0,
+      "loopEnd": 85.0,
+      "fadeIn": 1.0,
+      "fadeOut": 3.0,
+      "volume": 0.35,
+      "suggestedCues": {
+        "drama": "polaris-ep01-two-alone와 같은 자리, 길이도 같음. 92초보다 긴 자리는 -pad-long(131.8초)"
+      },
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-wrist-pad",
+      "title": "폴라리스 1화 · 손목 (현악 위의 피아노)",
+      "abc": "wrist-pad.abc",
+      "file": "polaris-ep01-wrist-pad",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": false,
+      "length": 73.8,
+      "loopStart": 36.0,
+      "loopEnd": 68.0,
+      "fadeIn": 1.0,
+      "fadeOut": 0.3,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "polaris-ep01-wrist와 같은 자리, 길이도 같음"
+      },
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-spring-night-pad",
+      "title": "폴라리스 1화 · 봄밤의 종로 (현악 위의 피아노)",
+      "abc": "spring-night-pad.abc",
+      "file": "polaris-ep01-spring-night-pad",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": false,
+      "length": 85.8,
+      "loopStart": 42.0,
+      "loopEnd": 78.0,
+      "fadeIn": 1.0,
+      "fadeOut": 3.0,
+      "volume": 0.3,
+      "suggestedCues": {
+        "drama": "polaris-ep01-spring-night와 같은 자리, 길이도 같음"
+      },
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-dont-leave-pad",
+      "title": "폴라리스 1화 · 나가지 마시오 (현악 위의 피아노)",
+      "abc": "dont-leave-pad.abc",
+      "file": "polaris-ep01-dont-leave-pad",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": false,
+      "length": 69.3,
+      "loopStart": 33.75,
+      "loopEnd": 63.75,
+      "fadeIn": 1.0,
+      "fadeOut": 3.0,
+      "volume": 0.35,
+      "suggestedCues": {
+        "drama": "polaris-ep01-dont-leave와 같은 자리, 길이도 같음"
+      },
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-chase-start-pad",
+      "title": "폴라리스 1화 · 쫓김의 시작 (현악 위의 피아노)",
+      "abc": "chase-start-pad.abc",
+      "file": "polaris-ep01-chase-start-pad",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": false,
+      "length": 78.94,
+      "loopStart": 38.571,
+      "loopEnd": 72.857,
+      "fadeIn": 1.0,
+      "fadeOut": 1.5,
+      "volume": 0.3,
+      "suggestedCues": {
+        "drama": "polaris-ep01-chase-start와 같은 자리, 길이도 같음"
+      },
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-chase-start-breath-pad",
+      "title": "폴라리스 1화 · 쫓김의 시작 (숨을 비운 판) (현악 위의 피아노)",
+      "abc": "chase-start-breath-pad.abc",
+      "file": "polaris-ep01-chase-start-breath-pad",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 46.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.3,
+      "suggestedCues": {
+        "drama": "polaris-ep01-chase-start-breath와 같은 자리, 길이도 같음"
+      },
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-game-aeja-pad",
+      "title": "폴라리스 1화 · 게임: 애자 (현악 위의 피아노)",
+      "abc": "game-aeja-pad.abc",
+      "file": "polaris-ep01-game-aeja-pad",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": false,
+      "length": 61.8,
+      "loopStart": 30.0,
+      "loopEnd": 56.667,
+      "fadeIn": 1.0,
+      "fadeOut": 0.1,
+      "volume": 0.3,
+      "suggestedCues": {
+        "drama": "polaris-ep01-game-aeja와 같은 자리, 길이도 같음"
+      },
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-waking-pad",
+      "title": "폴라리스 1화 · 깨어남 (현악 위의 피아노)",
+      "abc": "waking-pad.abc",
+      "file": "polaris-ep01-waking-pad",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 35.4,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0.0,
+      "fadeOut": 3.0,
+      "volume": 0.55,
+      "suggestedCues": {
+        "drama": "polaris-ep01-waking와 같은 자리, 길이도 같음"
+      },
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-ending-pad",
+      "title": "폴라리스 1화 · 끝 — 흐르는 밤 (완주판) (현악 위의 피아노)",
+      "abc": "ending-pad.abc",
+      "file": "polaris-ep01-ending-pad",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": false,
+      "length": 144.07,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 1.0,
+      "fadeOut": 2.5,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "polaris-ep01-ending와 같은 자리, 길이도 같음"
+      },
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음",
+      "status": "draft"
     }
   ]
 }
