@@ -337,6 +337,50 @@
       "render": "MusyngKite 마림바(GM 12), 잔향 중간. A2 → D3 + 여린 D2 (대표님 12-12 \"더 낮은 음\"으로 처음 판 A3 → D4에서 한 옥타브 내림). 1.5초에서 자르고 1.0초부터 줄임. 가장 큰 소리 0.15(옛 미르 소리 0.5보다 약 10 dB 작음). 44.1kHz 16비트 스테레오 wav. 시안: 낮은 판 하프·피아노·마림바·하프 내려감(D3 → A2), 처음 높이 하프·마림바·비브라폰·피아노·셀레스타(폴라리스 음악\\1화\\미르 소리 시안)",
       "status": "ready",
       "approved": "2026-12-12 대표님: 마림바요. 적절합니다 (한 옥타브 낮은 판 A2 → D3)"
+    },
+    {
+      "id": "polaris-ep01-two-alone-ensemble",
+      "title": "폴라리스 1화 · 둘만의 대화 (합주)",
+      "abc": "two-alone-ensemble.abc",
+      "file": "polaris-ep01-two-alone-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 106.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.35,
+      "suggestedCues": {
+        "drama": "장면④ 90–104(8:02–9:45). polaris-ep01-two-alone과 같은 자리에서 되풀이 없이 한 번"
+      },
+      "render": "MusyngKite 첼로·피아노·현악 합주·하프. 피아노판과 평균 크기를 맞춤",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-spring-night-ensemble",
+      "title": "폴라리스 1화 · 봄밤의 종로 (합주)",
+      "abc": "spring-night-ensemble.abc",
+      "file": "polaris-ep01-spring-night-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 85.8,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.3,
+      "suggestedCues": {
+        "drama": "장면② 19–38(1:52–3:03). polaris-ep01-spring-night와 같은 자리에서 한 번"
+      },
+      "render": "MusyngKite 플루트·현악 합주·첼로·피아노·하프. 피아노판과 평균 크기를 맞춤",
+      "status": "draft"
     }
   ]
 }
