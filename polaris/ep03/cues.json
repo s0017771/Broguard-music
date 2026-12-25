@@ -1,0 +1,74 @@
+{
+  "project": "polaris",
+  "episode": "ep03",
+  "updated": "2026-12-26",
+  "note": "자막 시각이 나오기 전의 초안. 장면이 만들어지면 길이와 숨을 맞춘다. 대표님이 들어 보고 정하신다.",
+  "tracks": [
+    {
+      "id": "polaris-ep03-ferryman",
+      "title": "폴라리스 3화 · 뱃사공의 노래",
+      "abc": "ferryman.abc",
+      "file": "polaris-ep03-ferryman",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 124.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 149–179, 끝 네 마디(41–44)는 247–254에도"
+      },
+      "render": "MusyngKite 잉글리시 호른·첼로·클라리넷·피아노·현악 합주",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-held-out-rifle",
+      "title": "폴라리스 3화 · 내미는 총",
+      "abc": "held-out-rifle.abc",
+      "file": "polaris-ep03-held-out-rifle",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 106.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 214–246. 7.3초가 얼음장이 치는 순간(215), 14.5초가 강이 다시 켜지는 순간(220), 94.5초가 \"좋아하실 게요\"(246)"
+      },
+      "render": "MusyngKite 첼로·클라리넷·피아노·현악 합주·떠는 현악",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-by-the-fire",
+      "title": "폴라리스 3화 · 돌아오려고 가는 길",
+      "abc": "by-the-fire.abc",
+      "file": "polaris-ep03-by-the-fire",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 157.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 255–316. 14.5초가 불가가 켜지는 순간(270), 43.6초가 \"돌아오려고 가는 거요\"(277), 116.4초가 북극성(314)"
+      },
+      "render": "MusyngKite 클라리넷·첼로·피아노·현악 합주·하프",
+      "status": "draft"
+    }
+  ]
+}
