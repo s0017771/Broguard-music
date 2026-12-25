@@ -5,6 +5,94 @@
   "note": "자막 시각이 나오기 전의 초안. 장면이 만들어지면 길이와 숨을 맞춘다. 대표님이 들어 보고 정하신다.",
   "tracks": [
     {
+      "id": "polaris-ep03-northbound",
+      "title": "폴라리스 3화 · 북쪽으로",
+      "abc": "northbound.abc",
+      "file": "polaris-ep03-northbound",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 87.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 1–26. 80.8초가 앞문이 열리는 순간(26)"
+      },
+      "render": "MusyngKite 클라리넷·첼로·피아노·뜯는 현악·현악 합주",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-hairline",
+      "title": "폴라리스 3화 · 실금",
+      "abc": "hairline.abc",
+      "file": "polaris-ep03-hairline",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 124.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.4,
+      "suggestedCues": {
+        "drama": "컷 27–89. 32초부터 어둠(40), 80~88초는 고요(75 \"표를 사랬잖아요!\")"
+      },
+      "render": "MusyngKite 클라리넷·첼로·피아노·뜯는 현악·현악 합주",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-baggage-ticket",
+      "title": "폴라리스 3화 · 짐표 한 장",
+      "abc": "baggage-ticket.abc",
+      "file": "polaris-ep03-baggage-ticket",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 84.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 90–117. 20초가 \"큰일 났어요\"(100), 50초가 총을 받는 순간(107)"
+      },
+      "render": "MusyngKite 클라리넷·첼로·뜯는 현악·피아노·현악 합주",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-only-my-footprints",
+      "title": "폴라리스 3화 · 내 발자국만",
+      "abc": "only-my-footprints.abc",
+      "file": "polaris-ep03-only-my-footprints",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 130.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 118–148. 18.9초가 홍산의 땅(123), 113.7초가 \"사람도 그래요, 미르\"(148)"
+      },
+      "render": "MusyngKite 클라리넷·첼로·피아노·현악 합주·떠는 현악·하프",
+      "status": "draft"
+    },
+    {
       "id": "polaris-ep03-ferryman",
       "title": "폴라리스 3화 · 뱃사공의 노래",
       "abc": "ferryman.abc",
@@ -58,14 +146,14 @@
         "mp3"
       ],
       "oneShot": true,
-      "length": 157.0,
+      "length": 171.5,
       "loopStart": null,
       "loopEnd": null,
       "fadeIn": 0,
       "fadeOut": 0,
       "volume": 0.5,
       "suggestedCues": {
-        "drama": "컷 255–316. 14.5초가 불가가 켜지는 순간(270), 43.6초가 \"돌아오려고 가는 거요\"(277), 116.4초가 북극성(314)"
+        "drama": "컷 255–316. 14.5초가 불가가 켜지는 순간(270), 43.6초가 \"돌아오려고 가는 거요\"(277), 101.8초부터 현악만(304–306), 130.9초가 북극성(314)"
       },
       "render": "MusyngKite 클라리넷·첼로·피아노·현악 합주·하프",
       "status": "draft"
