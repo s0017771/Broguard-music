@@ -1,0 +1,96 @@
+X:1
+T:폴라리스 3화 · 돌아오려고 가는 길
+T:Polaris Ep.3 · Going So We Can Return
+R:VR 드라마 장면 음악 (한 번)
+M:4/4
+L:1/8
+Q:1/4=66
+%%score { 1 | 2 | 3 | 4 | 5 | 6 }
+V:1 clef=treble name="은심 (클라리넷)"
+V:2 clef=bass name="홍산 (첼로)"
+V:3 clef=treble name="피아노 오른손 (미르)"
+V:4 clef=bass name="피아노 왼손"
+V:5 clef=treble name="현악"
+V:6 clef=treble name="하프"
+K:Am
+% 3화 컷 255–316(둑 아래 불가, 북극성). 초안(2026-12-25). 자막 시각이 나오면 길이와 숨을 맞춘다.
+% 5마디 '불가가 켜졌다'(270)에서 C의 밝은 빛으로 열린다. 은심의 물음(12마디, D에서 열린 채 끝남)을 홍산의 첼로가 같은 가락으로 받아 20마디에서 C로 맺는다.
+% 33–38마디 피아노는 1화 끝 곡 「흐르는 밤」의 가락이다(북극성, 314–316). 39–40마디에서 처음으로 밝은 C로 맺는다.
+% ♩=66, 42마디 152.7초. 코드 기호는 넣지 않았다.
+% 1–4마디 — 강 건너 눌린 불빛(255–269)
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z4 e4 | z4 a4 | z4 g4 | z4 d4 |
+[V:4] A,,8 | F,,8 | C,8 | G,,8 |
+[V:5] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 5–8마디 — 불가가 켜짐(270–274)
+[V:1] G4 A2c2 | A6 G2 | E4 G2c2 | d6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] C,G,CEGECG, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [G,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] CEGceg z2 | z8 | z8 | z8 |
+% 9–12마디 — 돌아올 수 있을까요(275)
+[V:1] e4 d2c2 | A4 c4 | d2e2 f4 | d8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | D,A,DFAFDA, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CE]8 | [A,CF]8 | [A,DF]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 13–16마디 — 돌아오려고 가는 거요(277–279)
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] G,4 A,2C2 | C6 A,2 | E4 D2C2 | D6 z2 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] C,G,CEGECG, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [G,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] CEGceg z2 | z8 | z8 | z8 |
+% 17–20마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] A,2B,2 C4 | A,4 F,4 | G,4 B,4 | C8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | G,,D,G,B,DB,G,D, | C,G,CEGECG, |
+[V:5] [A,CE]8 | [A,CF]8 | [G,B,D]8 | [G,CE]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 21–24마디 — 장부를 말리며(282–302)
+[V:1] A2B2 c2e2 | c4 A4 | G2A2 c2d2 | B4 d4 |
+[V:2] A,8 | F,4 A,4 | E,4 G,4 | G,8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] Aceac' z3 | z8 | z8 | z8 |
+% 25–28마디
+[V:1] c4 f4 | e6 d2 | d4 A4 | B8 |
+[V:2] A,8 | G,4 C4 | F4 D4 | D8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] F,,C,F,A,CA,F,C, | C,G,CEGECG, | D,A,DFAFDA, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CF]8 | [G,CE]8 | [A,DF]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 29–32마디 — 가겠습니다(303–313)
+[V:1] G8 | A8 | c8 | B8 |
+[V:2] C8 | C8 | E8 | D8 |
+[V:3] z4 g'2a'2 | c''6 a'2 | g'4 e'4 | d'8 |
+[V:4] C,G,CEGECG, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [G,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] CEGceg z2 | z8 | z8 | z8 |
+% 33–36마디 — 북극성(314–315)
+[V:1] e8 | c8 | G8 | B8 |
+[V:2] A,8 | F,4 A,4 | G,8 | B,4 D4 |
+[V:3] a2b2c'3b/2a/2 | a3a/2g/2f2c2 | g3a/2g/2e2c2 | d3e/2d/2B2G2 |
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] Aceac' z3 | z8 | z8 | z8 |
+% 37–40마디
+[V:1] e8 | c8 | d8 | e8 |
+[V:2] C8 | A,8 | D4 B,4 | C8 |
+[V:3] a2b2c'3b/2a/2 | a3a/2g/2f2c2 | g2a2b2d'2 | c'8 |
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | G,,D,G,B,DB,G,D, | C,G,CEGECG, |
+[V:5] [A,CE]8 | [A,CF]8 | [G,B,D]8 | [G,CE]8 |
+[V:6] Aceac' z3 | z8 | z8 | CEGceg z2 |
+% 41–42마디 — 걷기 시작했다(316)
+[V:1] z8 | z8 |]
+[V:2] z8 | z8 |]
+[V:3] z4 g'4 | c''8 |]
+[V:4] C,8 | C,8 |]
+[V:5] [G,CE]8 | [G,CE]8 |]
+[V:6] z8 | z8 |]
