@@ -1,0 +1,567 @@
+{
+  "project": "polaris",
+  "episode": "ep03",
+  "updated": "2026-12-26",
+  "note": "3화 초안 일곱 곡을 장면 시각에 맞춘 판. 장면 하나에 파일 하나. start/stop은 장면 안의 초. 대표님 확정 전.",
+  "tracks": [
+    {
+      "id": "polaris-ep03-northbound-s1",
+      "title": "폴라리스 3화 · 북쪽으로",
+      "scene": "장면1 객차 안의 손들",
+      "abc": "northbound-s1.abc",
+      "file": "polaris-ep03-northbound-s1",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 1.94,
+      "stop": 143.0,
+      "length": 141.06,
+      "volume": 0.5,
+      "marks": [
+        [
+          1.9,
+          "기차, 은심의 눈, 여러 갈래 생각, 미르"
+        ],
+        [
+          140.4,
+          "앞문이 열리며 멈춤"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-hairline-s2",
+      "title": "폴라리스 3화 · 실금",
+      "scene": "장면2 얕은 손목",
+      "abc": "hairline-s2.abc",
+      "file": "polaris-ep03-hairline-s2",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 5.0,
+      "stop": 205.0,
+      "length": 200.0,
+      "volume": 0.4,
+      "marks": [
+        [
+          5.0,
+          "순사와 사복, 저 사람 손목"
+        ],
+        [
+          61.3,
+          "어둠 속 불빛, 꺼진 한 점"
+        ],
+        [
+          120.7,
+          "깊고 얕은 것"
+        ],
+        [
+          157.0,
+          "홍산의 웃음"
+        ],
+        [
+          164.8,
+          "세 줄 앞"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-hairline-s3a",
+      "title": "폴라리스 3화 · 실금",
+      "scene": "장면3 바가지 ①",
+      "abc": "hairline-s3a.abc",
+      "file": "polaris-ep03-hairline-s3a",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 0.0,
+      "stop": 85.4,
+      "length": 85.4,
+      "volume": 0.4,
+      "marks": [
+        [
+          0.0,
+          "홍산의 눈, 닿은 어깨"
+        ],
+        [
+          19.3,
+          "벌레에 물렸나, 둔하오"
+        ],
+        [
+          54.6,
+          "오늘은 정반대로"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-hairline-s3b",
+      "title": "폴라리스 3화 · 실금",
+      "scene": "장면3 바가지 ②",
+      "abc": "hairline-s3b.abc",
+      "file": "polaris-ep03-hairline-s3b",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 15.7,
+      "stop": 68.2,
+      "length": 52.5,
+      "volume": 0.4,
+      "marks": [
+        [
+          15.7,
+          "풀린 손들"
+        ],
+        [
+          42.3,
+          "순사의 고함, 쉼"
+        ],
+        [
+          47.1,
+          "볼 것이 없는 사내"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-hairline-s3c",
+      "title": "폴라리스 3화 · 실금",
+      "scene": "장면3 바가지 ③",
+      "abc": "hairline-s3c.abc",
+      "file": "polaris-ep03-hairline-s3c",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 4.2,
+      "stop": 21.8,
+      "length": 17.6,
+      "volume": 0.4,
+      "marks": [
+        [
+          4.2,
+          "표는 두 장 끊어요"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-baggage-ticket-s4a",
+      "title": "폴라리스 3화 · 짐표 한 장",
+      "scene": "장면4 해 질 녘 역 ①",
+      "abc": "baggage-ticket-s4a.abc",
+      "file": "polaris-ep03-baggage-ticket-s4a",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 1.2,
+      "stop": 107.87,
+      "length": 106.667,
+      "volume": 0.5,
+      "marks": [
+        [
+          1.2,
+          "해 질 녘의 승강장"
+        ],
+        [
+          16.2,
+          "내 총, 기우는 어깨"
+        ],
+        [
+          40.7,
+          "큰일 났어요"
+        ],
+        [
+          80.7,
+          "진짜 짐표"
+        ],
+        [
+          100.1,
+          "잃었던 팔"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-baggage-ticket-s4b",
+      "title": "폴라리스 3화 · 짐표 한 장",
+      "scene": "장면4 해 질 녘 역 ②",
+      "abc": "baggage-ticket-s4b.abc",
+      "file": "polaris-ep03-baggage-ticket-s4b",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 0.0,
+      "stop": 61.4,
+      "length": 61.4,
+      "volume": 0.5,
+      "marks": [
+        [
+          0.0,
+          "무겁네, 기차로 돌아가는 길, 고갯마루"
+        ],
+        [
+          55.9,
+          "거기서 뛰어요"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-only-my-footprints-s5a",
+      "title": "폴라리스 3화 · 내 발자국만",
+      "scene": "장면5 고갯마루",
+      "abc": "only-my-footprints-s5a.abc",
+      "file": "polaris-ep03-only-my-footprints-s5a",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 1.6,
+      "stop": 49.87,
+      "length": 48.267,
+      "volume": 0.5,
+      "marks": [
+        [
+          1.6,
+          "뛰어내림"
+        ],
+        [
+          14.3,
+          "꼬리등이 사라지고, 고요"
+        ],
+        [
+          24.7,
+          "홍산의 땅"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-only-my-footprints-s5b",
+      "title": "폴라리스 3화 · 내 발자국만",
+      "scene": "장면5 산줄기",
+      "abc": "only-my-footprints-s5b.abc",
+      "file": "polaris-ep03-only-my-footprints-s5b",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 1.2,
+      "stop": 139.0,
+      "length": 137.8,
+      "volume": 0.5,
+      "marks": [
+        [
+          1.2,
+          "내 발자국만 밟으시오, 번갈아 깃듦"
+        ],
+        [
+          26.9,
+          "물결, 북적입니다"
+        ],
+        [
+          86.5,
+          "한 번에 한 사람 곁에만"
+        ],
+        [
+          128.5,
+          "사람도 그래요, 미르"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-ferryman-s6a",
+      "title": "폴라리스 3화 · 뱃사공의 노래",
+      "scene": "장면6 새벽 강",
+      "abc": "ferryman-s6a.abc",
+      "file": "polaris-ep03-ferryman-s6a",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 0.0,
+      "stop": 65.1,
+      "length": 65.1,
+      "volume": 0.5,
+      "marks": [
+        [
+          0.0,
+          "나는 강을 처음 보았다"
+        ],
+        [
+          5.4,
+          "가장 큰 강"
+        ],
+        [
+          27.9,
+          "얼음이 풀리는 철, 배로"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-ferryman-s6b",
+      "title": "폴라리스 3화 · 뱃사공의 노래",
+      "scene": "장면6 강가의 움막",
+      "abc": "ferryman-s6b.abc",
+      "file": "polaris-ep03-ferryman-s6b",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 14.4,
+      "stop": 124.5,
+      "length": 110.1,
+      "volume": 0.5,
+      "marks": [
+        [
+          14.4,
+          "노인의 답"
+        ],
+        [
+          25.0,
+          "그 울음을 아는 놈, 길에서 만나는 법"
+        ],
+        [
+          88.1,
+          "은골무"
+        ],
+        [
+          109.8,
+          "아비에게 받은 삯"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-held-out-rifle-s7a",
+      "title": "폴라리스 3화 · 내미는 총",
+      "scene": "장면7 밤의 강",
+      "abc": "held-out-rifle-s7a.abc",
+      "file": "polaris-ep03-held-out-rifle-s7a",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 189.33,
+      "stop": 217.17,
+      "length": 27.837,
+      "volume": 0.5,
+      "marks": [
+        [
+          189.3,
+          "숨어 오는 얼음장"
+        ],
+        [
+          196.6,
+          "쾅, 고요"
+        ],
+        [
+          209.5,
+          "홍산!"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-held-out-rifle-s7b",
+      "title": "폴라리스 3화 · 내미는 총",
+      "scene": "장면7 내미는 총",
+      "abc": "held-out-rifle-s7b.abc",
+      "file": "polaris-ep03-held-out-rifle-s7b",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 1.2,
+      "stop": 134.77,
+      "length": 133.567,
+      "volume": 0.5,
+      "marks": [
+        [
+          1.2,
+          "강이 켜짐"
+        ],
+        [
+          17.5,
+          "첼로가 달림"
+        ],
+        [
+          36.2,
+          "손이 닿음, 끊어질 듯 당김"
+        ],
+        [
+          57.9,
+          "얼음장이 스치고 숨을 고름"
+        ],
+        [
+          86.4,
+          "아, 아저씨. 사람 건진 건 처음이죠"
+        ],
+        [
+          103.1,
+          "이십 년 닦은 총"
+        ],
+        [
+          123.7,
+          "아바이가 아시면"
+        ],
+        [
+          129.1,
+          "좋아하실 게요"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-ferryman-s8",
+      "title": "폴라리스 3화 · 뱃사공의 노래",
+      "scene": "장면8 건너편 자갈밭",
+      "abc": "ferryman-s8.abc",
+      "file": "polaris-ep03-ferryman-s8",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 4.0,
+      "stop": 56.57,
+      "length": 52.567,
+      "volume": 0.5,
+      "marks": [
+        [
+          4.0,
+          "내가 가면 다음에 오는 놈은"
+        ],
+        [
+          31.2,
+          "돌아올 때 그 울음을 울어라"
+        ],
+        [
+          42.6,
+          "멀어지는 울음"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-by-the-fire-s9a",
+      "title": "폴라리스 3화 · 돌아오려고 가는 길",
+      "scene": "장면9 둑 아래 불가",
+      "abc": "by-the-fire-s9a.abc",
+      "file": "polaris-ep03-by-the-fire-s9a",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 16.2,
+      "stop": 172.6,
+      "length": 156.4,
+      "volume": 0.5,
+      "marks": [
+        [
+          16.2,
+          "강 건너 눌린 불빛"
+        ],
+        [
+          99.4,
+          "불가가 켜짐"
+        ],
+        [
+          121.9,
+          "돌아올 수 있을까요"
+        ],
+        [
+          136.4,
+          "돌아오려고 가는 거요"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-by-the-fire-s9b",
+      "title": "폴라리스 3화 · 돌아오려고 가는 길",
+      "scene": "장면9 불가의 종이",
+      "abc": "by-the-fire-s9b.abc",
+      "file": "polaris-ep03-by-the-fire-s9b",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 0.0,
+      "stop": 255.45,
+      "length": 255.45,
+      "volume": 0.5,
+      "marks": [
+        [
+          0.0,
+          "장부와 충칭, 갈 데"
+        ],
+        [
+          148.4,
+          "미르의 속말, 여리게"
+        ],
+        [
+          184.1,
+          "가겠습니다"
+        ],
+        [
+          220.6,
+          "같이 간대요, 은심의 웃음"
+        ],
+        [
+          238.8,
+          "북극성"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep03-by-the-fire-s9c",
+      "title": "폴라리스 3화 · 돌아오려고 가는 길",
+      "scene": "장면9 새벽 둑길",
+      "abc": "by-the-fire-s9c.abc",
+      "file": "polaris-ep03-by-the-fire-s9c",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 0.0,
+      "stop": 12.7,
+      "length": 12.7,
+      "volume": 0.5,
+      "marks": [
+        [
+          0.0,
+          "걷기 시작했다"
+        ]
+      ],
+      "status": "draft"
+    }
+  ]
+}

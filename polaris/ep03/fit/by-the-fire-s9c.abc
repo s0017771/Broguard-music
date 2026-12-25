@@ -1,0 +1,23 @@
+X:1
+T:폴라리스 3화 · 돌아오려고 가는 길 (장면9 새벽 둑길)
+T:Polaris Ep.3 · Going So We Can Return, fitted to picture
+R:VR 드라마 장면 음악 (한 번)
+M:4/4
+L:1/8
+Q:1/4=66.1
+%%score { 1 | 2 | 3 | 4 | 5 | 6 }
+V:1 clef=treble name="은심 (클라리넷)"
+V:2 clef=bass name="홍산 (첼로)"
+V:3 clef=treble name="피아노 오른손 (미르)"
+V:4 clef=bass name="피아노 왼손"
+V:5 clef=treble name="현악"
+V:6 clef=treble name="하프"
+K:Am
+% 3화 초안 by-the-fire.abc를 장면 시각에 맞춘 판(2026-12-26). 장면 0.00초에 들어온다. 빠르기 표시는 장면의 순간에 마디를 맞추려고 조금씩 다르다.
+% 1–3마디 — 걷기 시작했다 (장면 0.0초)
+[V:1] d8 | e8 | z8 |]
+[V:2] D4 B,4 | C8 | z8 |]
+[V:3] g2a2b2d'2 | c'8 | c''8 |]
+[V:4] G,,D,G,B,DB,G,D, | C,G,CEGECG, | C,8 |]
+[V:5] [G,B,D]8 | [G,CE]8 | [G,CE]8 |]
+[V:6] z8 | CEGceg z2 | z8 |]
