@@ -577,7 +577,29 @@
       "suggestedCues": {
         "drama": "polaris-ep01-lights와 같은 자리, 같은 볼륨. 74초보다 긴 자리는 -long(105.8초)을 씀"
       },
-      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음. 현악 세기 두 가지: 기본(180Hz 위에서 피아노보다 약 6 dB 작게)과 -more(약 1 dB 작게)",
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음. 현악 세기 두 가지: 기본(180Hz 위에서 피아노보다 약 6 dB 작게)과 -more(약 1 dB 작게). 대표님 말씀으로 더 키운 -full(-more보다 6 dB 크게)도 있음",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-lights-strings",
+      "title": "폴라리스 1화 · 불빛 (현악)",
+      "abc": "lights-strings.abc",
+      "file": "polaris-ep01-lights-strings",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": false,
+      "length": 73.8,
+      "loopStart": 36.0,
+      "loopEnd": 68.0,
+      "fadeIn": 1.0,
+      "fadeOut": 4.0,
+      "volume": 0.55,
+      "suggestedCues": {
+        "drama": "polaris-ep01-lights와 같은 자리, 같은 볼륨. 긴 자리는 -long(105.8초)"
+      },
+      "render": "MusyngKite 현악 합주만. 피아노 없음",
       "status": "draft"
     }
   ]
