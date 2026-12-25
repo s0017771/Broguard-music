@@ -46,7 +46,7 @@
         "drama": "2화_장면4나_G9 139.0초부터 한 번. 자막은 three-scenes-timetable.md"
       },
       "render": "MusyngKite 클라리넷·첼로·피아노·현악 합주·하프",
-      "status": "draft"
+      "status": "ready"
     },
     {
       "id": "polaris-ep02-borrow-eyes-ensemble",
@@ -68,7 +68,7 @@
         "drama": "2화_장면6나_G9 130.3초부터 한 번"
       },
       "render": "MusyngKite 클라리넷·피아노·현악 합주·하프",
-      "status": "draft"
+      "status": "ready"
     },
     {
       "id": "polaris-ep02-eunsim-confession-ensemble",
@@ -90,7 +90,7 @@
         "drama": "2화_장면8가_G9 180.5초부터 장면8나 끝 곡 앞까지 한 번"
       },
       "render": "MusyngKite 클라리넷·첼로·피아노·현악 합주·하프",
-      "status": "draft"
+      "status": "ready"
     }
   ]
 }
