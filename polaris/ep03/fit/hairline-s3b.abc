@@ -1,0 +1,27 @@
+X:1
+T:폴라리스 3화 · 실금 (장면3 바가지 ②)
+T:Polaris Ep.3 · The Hairline, fitted to picture
+R:VR 드라마 장면 음악 (한 번)
+M:4/4
+L:1/8
+Q:1/4=63.2
+%%score { 1 | 2 }
+V:1 clef=treble name="은심 (클라리넷)"
+V:2 clef=bass name="뜯는 현악"
+K:Am
+% 3화 초안 hairline.abc를 장면 시각에 맞춘 판(2026-12-26). 장면 15.70초에 들어온다. 빠르기 표시는 장면의 순간에 마디를 맞추려고 조금씩 다르다.
+% 1–4마디 — 풀린 손들 (장면 15.7초)
+[V:1] z2ge c2ge | dBGB d2z2 | z2ge c2eg | f2d2 B2z2 |
+[V:2] C,2z2 G,2z2 | G,,2z2 D,2z2 | C,2z2 G,2z2 | G,,2z2 G,,2z2 |
+% 5–7마디
+[V:1] z2ge c2ge | dBGB d2z2 | f2d2 B2z2 |
+[V:2] C,2z2 G,2z2 | G,,2z2 D,2z2 | G,,2z2 G,,2z2 |
+% 8–8마디 — 순사의 고함, 쉼 (장면 42.3초)
+[V:1] [Q:1/4=50] z8 |
+[V:2] z8 |
+% 9–12마디 — 볼 것이 없는 사내 (장면 47.1초)
+[V:1] [Q:1/4=63.8] z8 | z8 | z2ge c2ge | dBGB d2z2 |
+[V:2] C,2z2 G,2z2 | G,,2z2 D,2z2 | C,2z2 G,2z2 | G,,2z2 D,2z2 |
+% 13–13마디
+[V:1] f2d2 B2z2 |]
+[V:2] G,,2z2 G,,2z2 |]

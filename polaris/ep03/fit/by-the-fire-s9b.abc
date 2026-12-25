@@ -1,0 +1,156 @@
+X:1
+T:폴라리스 3화 · 돌아오려고 가는 길 (장면9 불가의 종이)
+T:Polaris Ep.3 · Going So We Can Return, fitted to picture
+R:VR 드라마 장면 음악 (한 번)
+M:4/4
+L:1/8
+Q:1/4=66.3
+%%score { 1 | 2 | 3 | 4 | 5 | 6 }
+V:1 clef=treble name="은심 (클라리넷)"
+V:2 clef=bass name="홍산 (첼로)"
+V:3 clef=treble name="피아노 오른손 (미르)"
+V:4 clef=bass name="피아노 왼손"
+V:5 clef=treble name="현악"
+V:6 clef=treble name="하프"
+K:Am
+% 3화 초안 by-the-fire.abc를 장면 시각에 맞춘 판(2026-12-26). 장면 0.00초에 들어온다. 빠르기 표시는 장면의 순간에 마디를 맞추려고 조금씩 다르다.
+% 1–4마디 — 장부와 충칭, 갈 데 (장면 0.0초)
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] C,G,CEGECG, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [G,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 5–8마디
+[V:1] A2B2 c2e2 | c4 A4 | G2A2 c2d2 | B4 d4 |
+[V:2] A,8 | F,4 A,4 | E,4 G,4 | G,8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] Aceac' z3 | z8 | z8 | z8 |
+% 9–12마디
+[V:1] c4 f4 | e6 d2 | d4 A4 | B8 |
+[V:2] A,8 | G,4 C4 | F4 D4 | D8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] F,,C,F,A,CA,F,C, | C,G,CEGECG, | D,A,DFAFDA, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CF]8 | [G,CE]8 | [A,DF]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 13–16마디
+[V:1] G4 A2c2 | A6 G2 | E4 G2c2 | d6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] C,G,CEGECG, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [G,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 17–20마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,8 | F,,8 | A,,8 | F,,8 |
+[V:5] [A,CE]8 | [A,CF]8 | [A,CE]8 | [A,CF]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 21–24마디
+[V:1] A2B2 c2e2 | c4 A4 | G2A2 c2d2 | B4 d4 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 25–28마디
+[V:1] e4 d2c2 | A4 c4 | d2e2 f4 | d8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | D,A,DFAFDA, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CE]8 | [A,CF]8 | [A,DF]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 29–32마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] G,4 A,2C2 | C6 A,2 | E4 D2C2 | D6 z2 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] C,G,CEGECG, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [G,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 33–36마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] A,2B,2 C4 | A,4 F,4 | G,4 B,4 | C8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | G,,D,G,B,DB,G,D, | C,G,CEGECG, |
+[V:5] [A,CE]8 | [A,CF]8 | [G,B,D]8 | [G,CE]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 37–40마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] A,8 | G,4 C4 | F4 D4 | D8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] F,,C,F,A,CA,F,C, | C,G,CEGECG, | D,A,DFAFDA, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CF]8 | [G,CE]8 | [A,DF]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 41–41마디
+[V:1] z8 |
+[V:2] z8 |
+[V:3] z8 |
+[V:4] G,,8 |
+[V:5] [G,B,D]8 |
+[V:6] z8 |
+% 42–45마디 — 미르의 속말, 여리게 (장면 148.4초)
+[V:1] [Q:1/4=67.2] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,8 | F,,8 | A,,8 | F,,8 |
+[V:5] [A,CE]8 | [A,CF]8 | [A,CE]8 | [A,CF]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 46–49마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z4 e4 | z4 a4 | z4 g4 | z4 d4 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 50–51마디
+[V:1] z8 | z8 |
+[V:2] z8 | z8 |
+[V:3] z8 | z8 |
+[V:4] F,,8 | F,,8 |
+[V:5] [A,CF]8 | [A,CF]8 |
+[V:6] z8 | z8 |
+% 52–55마디 — 가겠습니다 (장면 184.1초)
+[V:1] [Q:1/4=65.8] G8 | A8 | c8 | B8 |
+[V:2] C8 | C8 | E8 | D8 |
+[V:3] z4 g'2a'2 | c''6 a'2 | g'4 e'4 | d'8 |
+[V:4] C,G,CEGECG, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [G,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] CEGceg z2 | z8 | z8 | z8 |
+% 56–59마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+% 60–61마디
+[V:1] c8 | B8 |
+[V:2] E8 | D8 |
+[V:3] g'4 e'4 | d'8 |
+[V:4] C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [G,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 |
+% 62–65마디 — 같이 간대요, 은심의 웃음 (장면 220.6초)
+[V:1] [Q:1/4=65.9] G4 A2c2 | A6 G2 | E4 G2c2 | d6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] C,G,CEGECG, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [G,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] CEGceg z2 | z8 | z8 | z8 |
+% 66–66마디
+[V:1] d8 |
+[V:2] z8 |
+[V:3] z8 |
+[V:4] G,,D,G,B,DB,G,D, |
+[V:5] [G,B,D]8 |
+[V:6] z8 |
+% 67–70마디 — 북극성 (장면 238.8초)
+[V:1] [Q:1/4=60.8] e8 | c8 | G8 | B8 |]
+[V:2] A,8 | F,4 A,4 | G,8 | B,4 D4 |]
+[V:3] a2b2c'3b/2a/2 | a3a/2g/2f2c2 | g3a/2g/2e2c2 | d3e/2d/2B2G2 |]
+[V:4] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |]
+[V:5] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |]
+[V:6] Aceac' z3 | z8 | z8 | z8 |]
