@@ -5,8 +5,11 @@
 | 곡 | 파일 | 템포 · 길이 | 상태 |
 |---|---|---|---|
 | 첫 마주 앉음 (합주판) | [`first-meeting.abc`](first-meeting.abc) (음원 `polaris-ep02-first-meeting-ensemble`) | ♩=72 · 28마디 · 93.3초 + 잔향 | 확정 (대표님 12-25 "좋은데요?") |
+| 미르의 이름 | [`naming-mir.abc`](naming-mir.abc) | ♩=80, 3/4 · 47마디 · 105.75초 + 잔향 | 초안 |
+| 눈을 빌려도 되겠습니까 | [`borrow-eyes.abc`](borrow-eyes.abc) | ♩=60 · 10마디 · 40초 + 잔향 | 초안 |
+| 은심의 고백 | [`eunsim-confession.abc`](eunsim-confession.abc) | ♩=72 · 22마디 · 73.3초 + 잔향 | 초안 |
 
-- 자막 시간표: [`first-meeting-timetable.md`](first-meeting-timetable.md)
+- 자막 시간표: [`first-meeting-timetable.md`](first-meeting-timetable.md), 나머지 세 장면 [`three-scenes-timetable.md`](three-scenes-timetable.md)
 - **인물의 가락:** 두 사람 모두 A–B–C(주제 「흐르는 밤」의 첫머리)에서 시작합니다. 홍산(첼로)은 E에서 올라와 내려앉고, 은심(클라리넷)은 E로 뛰어올라 묻듯이 끝납니다. 은심의 가락은 2화 끝 고백(32:31~33:21)에서 처음 C로 맺을 계획입니다.
 - **합주는 끊기지 않습니다(대표님 12-25):** 짧게 오가는 말은 합주가 함께 이어 가고, 긴 말은 첼로(홍산)와 클라리넷(은심)이 독주로 받습니다. 처음 판은 말없는 네 자리에서 음악이 멈췄습니다. 지금은 그 자리에서도 이어지고, 은심이 홍산을 들여다보는 23~24마디(73.3~80초)가 곡에서 가장 여립니다. 24마디는 현악 한 줄만 남습니다(촬영감독·대표님 12-25). 총소리 줄(컷 15의 첫 자막)에는 독주가 없습니다.
 - 피아노판은 고르지 않으셔서 뺐습니다(#187에 남아 있음).
