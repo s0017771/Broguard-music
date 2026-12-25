@@ -2,7 +2,7 @@
   "project": "polaris",
   "episode": "ep02",
   "updated": "2026-12-25",
-  "note": "곡을 먼저 쓰고 장면을 곡에 맞추는 시험(대표님 12-25). 합주판으로 정함. 끊기지 않게 다시 쓴 판을 대표님이 들어 보신 뒤 치프엔지니어가 장면을 맞춘다. 미르 두 음(45.8초)은 음원에 들어 있다.",
+  "note": "곡을 먼저 쓰고 장면을 곡에 맞추는 시험(대표님 12-25). 합주판으로 정함. 끊기지 않게 다시 쓴 판을 대표님이 듣고 좋다고 하심(12-25). 치프엔지니어가 장면을 맞춘다. 미르 두 음(45.8초)은 음원에 들어 있다.",
   "tracks": [
     {
       "id": "polaris-ep02-first-meeting-ensemble",
@@ -20,7 +20,7 @@
       "fadeIn": 0,
       "fadeOut": 0,
       "volume": 0.5,
-      "status": "draft",
+      "status": "ready",
       "suggestedCues": {
         "drama": "2화_장면1_G9(장면 1 ③ 마주 앉다)의 0초부터 한 번. 자막은 first-meeting-timetable.md의 새 시각으로 옮김"
       },
