@@ -5,9 +5,9 @@
 | 곡 | 파일 | 템포 · 길이 | 상태 |
 |---|---|---|---|
 | 첫 마주 앉음 (합주판) | [`first-meeting.abc`](first-meeting.abc) (음원 `polaris-ep02-first-meeting-ensemble`) | ♩=72 · 28마디 · 93.3초 + 잔향 | 확정 (대표님 12-25 "좋은데요?") |
-| 미르의 이름 | [`naming-mir.abc`](naming-mir.abc) | ♩=80, 3/4 · 47마디 · 105.75초 + 잔향 | 초안 |
-| 눈을 빌려도 되겠습니까 | [`borrow-eyes.abc`](borrow-eyes.abc) | ♩=60 · 10마디 · 40초 + 잔향 | 초안 |
-| 은심의 고백 | [`eunsim-confession.abc`](eunsim-confession.abc) | ♩=72 · 22마디 · 73.3초 + 잔향 | 초안 |
+| 미르의 이름 | [`naming-mir.abc`](naming-mir.abc) | ♩=80, 3/4 · 47마디 · 105.75초 + 잔향 | 통과 (대표님 12-25). 화면으로 보신 뒤 고칠 수 있음 |
+| 눈을 빌려도 되겠습니까 | [`borrow-eyes.abc`](borrow-eyes.abc) | ♩=60 · 10마디 · 40초 + 잔향 | 통과 (대표님 12-25). 화면으로 보신 뒤 고칠 수 있음 |
+| 은심의 고백 | [`eunsim-confession.abc`](eunsim-confession.abc) | ♩=72 · 22마디 · 73.3초 + 잔향 | 통과 (대표님 12-25). 화면으로 보신 뒤 고칠 수 있음 |
 
 - 자막 시간표: [`first-meeting-timetable.md`](first-meeting-timetable.md), 나머지 세 장면 [`three-scenes-timetable.md`](three-scenes-timetable.md)
 - **인물의 가락:** 두 사람 모두 A–B–C(주제 「흐르는 밤」의 첫머리)에서 시작합니다. 홍산(첼로)은 E에서 올라와 내려앉고, 은심(클라리넷)은 E로 뛰어올라 묻듯이 끝납니다. 은심의 가락은 2화 끝 고백(32:31~33:21)에서 처음 C로 맺을 계획입니다.
