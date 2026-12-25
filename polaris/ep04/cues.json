@@ -5,6 +5,50 @@
   "note": "자막 시각이 나오기 전의 초안. 장면이 만들어지면 길이와 숨을 맞춘다. 대표님이 들어 보고 정하신다.",
   "tracks": [
     {
+      "id": "polaris-ep04-do-you-not-sleep",
+      "title": "폴라리스 4화 · 미르는 안 자요",
+      "abc": "do-you-not-sleep.abc",
+      "file": "polaris-ep04-do-you-not-sleep",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 62.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 1–13. 14.5초 \"미르는 안 자요?\"(7), 29초 \"잠이 무엇인지 모릅니다\"(10)"
+      },
+      "render": "MusyngKite 클라리넷·첼로·피아노·현악 합주",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep04-countless-lights",
+      "title": "폴라리스 4화 · 수십만 개의 등불",
+      "abc": "countless-lights.abc",
+      "file": "polaris-ep04-countless-lights",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 90.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.45,
+      "suggestedCues": {
+        "drama": "컷 14–28. 28.8초 건너감(21), 38.4초 등불(23), 67.2초 따로 있는 불빛(27)"
+      },
+      "render": "MusyngKite 호른·피아노·현악 합주·떠는 현악·하프",
+      "status": "draft"
+    },
+    {
       "id": "polaris-ep04-grey-sea",
       "title": "폴라리스 4화 · 잿빛 바다",
       "abc": "grey-sea.abc",
@@ -46,6 +90,28 @@
         "drama": "컷 113–125. 24초 빈 방파제(116), 72초 철모를 벗어 가슴에(121), 88초 손을 듦(123), 104초 \"갔네\"(124), 114초부터 고요"
       },
       "render": "MusyngKite 호른·현악 합주·피아노",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep04-two-sips",
+      "title": "폴라리스 4화 · 물 두 모금",
+      "abc": "two-sips.abc",
+      "file": "polaris-ep04-two-sips",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 88.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.45,
+      "suggestedCues": {
+        "drama": "컷 126–142. 53.3초 \"집에 못 가는 놈이 없게\"(132), 71.1초 \"이제 가\"(136), 84.4초 울림까지 뚝 끊김(140). 그 뒤는 무음"
+      },
+      "render": "MusyngKite 호른·피아노·낮은 현악",
       "status": "draft"
     },
     {
