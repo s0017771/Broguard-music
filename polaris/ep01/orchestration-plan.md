@@ -24,3 +24,11 @@
 | 15:31.8~끝 | 1화 끝 | 흐르는 밤 (완주판) | 피아노 | 확정한 곡 그대로 |
 
 새 악보: [`two-alone-ensemble.abc`](two-alone-ensemble.abc) · [`spring-night-ensemble.abc`](spring-night-ensemble.abc) (확정) · [`waking-ensemble.abc`](waking-ensemble.abc) · [`chase-start-breath.abc`](chase-start-breath.abc) · [`chase-ensemble.abc`](chase-ensemble.abc) · [`memory-ensemble.abc`](memory-ensemble.abc) · [`memory-ensemble-2.abc`](memory-ensemble-2.abc) · [`dont-leave-ensemble.abc`](dont-leave-ensemble.abc) · [`polestar-ensemble.abc`](polestar-ensemble.abc) · [`eunsim-voice.abc`](eunsim-voice.abc) (확정)
+
+## 피아노만 나오던 자리 (2026-12-25 이어서)
+
+대표님: 합주를 듣고 나니 피아노만 나오는 소리가 걸린다, 피아노는 합주 위에서 나는 것이 낫겠다. 촬영감독과 상의해 「불빛」 한 곡부터 시험합니다.
+
+- 「불빛」: [`lights-ensemble.abc`](lights-ensemble.abc) (초안). 피아노는 그대로, 여린 현악만 더함. 첼로·클라리넷 가락은 넣지 않음.
+- 「게임: 애자」: 피아노 그대로.
+- 「손목」, 「쫓김의 시작」: 「불빛」을 들어 보고 정함.

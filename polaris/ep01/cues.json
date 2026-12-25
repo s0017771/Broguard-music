@@ -557,6 +557,28 @@
       },
       "render": "MusyngKite 클라리넷",
       "status": "ready"
+    },
+    {
+      "id": "polaris-ep01-lights-ensemble",
+      "title": "폴라리스 1화 · 불빛 (현악 위의 피아노)",
+      "abc": "lights-ensemble.abc",
+      "file": "polaris-ep01-lights-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": false,
+      "length": 73.8,
+      "loopStart": 36.0,
+      "loopEnd": 68.0,
+      "fadeIn": 1.0,
+      "fadeOut": 4.0,
+      "volume": 0.55,
+      "suggestedCues": {
+        "drama": "polaris-ep01-lights와 같은 자리, 같은 볼륨. 74초보다 긴 자리는 -long(105.8초)을 씀"
+      },
+      "render": "원래 피아노 음원에 MusyngKite 현악 합주를 얹음. 현악 세기 두 가지: 기본(180Hz 위에서 피아노보다 약 6 dB 작게)과 -more(약 1 dB 작게)",
+      "status": "draft"
     }
   ]
 }
