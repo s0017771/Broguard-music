@@ -25,6 +25,72 @@
         "drama": "2화_장면1_G9(장면 1 ③ 마주 앉다)의 0초부터 한 번. 자막은 first-meeting-timetable.md의 새 시각으로 옮김"
       },
       "render": "MusyngKite 클라리넷·첼로 독주 + 피아노·현악 합주·하프. 독주가 아닌 자리의 클라리넷·첼로는 7~8 dB 여리게. 가장 큰 소리 0.316"
+    },
+    {
+      "id": "polaris-ep02-naming-mir-ensemble",
+      "title": "폴라리스 2화 · 미르의 이름",
+      "abc": "naming-mir.abc",
+      "file": "polaris-ep02-naming-mir-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 108.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "2화_장면4나_G9 139.0초부터 한 번. 자막은 three-scenes-timetable.md"
+      },
+      "render": "MusyngKite 클라리넷·첼로·피아노·현악 합주·하프",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep02-borrow-eyes-ensemble",
+      "title": "폴라리스 2화 · 눈을 빌려도 되겠습니까",
+      "abc": "borrow-eyes.abc",
+      "file": "polaris-ep02-borrow-eyes-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 43.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.4,
+      "suggestedCues": {
+        "drama": "2화_장면6나_G9 130.3초부터 한 번"
+      },
+      "render": "MusyngKite 클라리넷·피아노·현악 합주·하프",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep02-eunsim-confession-ensemble",
+      "title": "폴라리스 2화 · 은심의 고백",
+      "abc": "eunsim-confession.abc",
+      "file": "polaris-ep02-eunsim-confession-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 76.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.3,
+      "suggestedCues": {
+        "drama": "2화_장면8가_G9 180.5초부터 장면8나 끝 곡 앞까지 한 번"
+      },
+      "render": "MusyngKite 클라리넷·첼로·피아노·현악 합주·하프",
+      "status": "draft"
     }
   ]
 }
