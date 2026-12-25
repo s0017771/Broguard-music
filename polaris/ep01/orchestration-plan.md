@@ -1,6 +1,6 @@
 # 1화 음악: 피아노와 합주 나누기
 
-대표님 결정(2026-12-25): "1화는 촬영감독님 의견대로 나누고". 처음에는 2화 장면을 본 뒤에 시작하기로 했다가, 같은 날 1화를 먼저 하기로 바꿨습니다. **「둘만의 대화」와 「봄밤의 종로」 두 곡의 합주 초안만 먼저 만들었습니다.** 대표님이 듣고 좋으시면 나머지를 이어서 합니다. 피아노판은 모두 그대로 보관합니다.
+대표님 결정(2026-12-25): "1화는 촬영감독님 의견대로 나누고". 처음에는 2화 장면을 본 뒤에 시작하기로 했다가, 같은 날 1화를 먼저 하기로 바꿨습니다. **「둘만의 대화」와 「봄밤의 종로」 합주는 대표님이 듣고 "너무 좋은데요?"라고 하셔서 확정했습니다(12-25).** 나머지 곡은 그 소리를 기준으로 만든 초안입니다. 피아노판은 모두 그대로 보관합니다.
 
 - 장면·곡 길이·들어가고 나가는 자리는 그대로 두고 악기만 바꿉니다. 가락도 그대로입니다.
 - 홍산은 첼로, 미르는 높은 피아노입니다. 내레이션(미르의 목소리)은 가운데 음역의 피아노로 나눕니다.
@@ -23,4 +23,4 @@
 | 15:25.7 | 은심 "거기 지붕 위에 계신 분." | 새로 한 구절 | **클라리넷** | 1화에서 처음이자 한 번. 2화 「첫 마주 앉음」 클라리넷 첫 가락(E–A–B–C)의 앞머리를 한 숨 길이로 여리게, 15:31.8 끝 곡으로 이어짐. 15:19 문 열림과 15:22 올려다봄은 비움 |
 | 15:31.8~끝 | 1화 끝 | 흐르는 밤 (완주판) | 피아노 | 확정한 곡 그대로 |
 
-새 악보: [`two-alone-ensemble.abc`](two-alone-ensemble.abc) · [`spring-night-ensemble.abc`](spring-night-ensemble.abc) (초안)
+새 악보: [`two-alone-ensemble.abc`](two-alone-ensemble.abc) · [`spring-night-ensemble.abc`](spring-night-ensemble.abc) (확정) · [`waking-ensemble.abc`](waking-ensemble.abc) · [`chase-start-breath.abc`](chase-start-breath.abc) · [`chase-ensemble.abc`](chase-ensemble.abc) · [`memory-ensemble.abc`](memory-ensemble.abc) · [`memory-ensemble-2.abc`](memory-ensemble-2.abc) · [`dont-leave-ensemble.abc`](dont-leave-ensemble.abc) · [`polestar-ensemble.abc`](polestar-ensemble.abc) · [`eunsim-voice.abc`](eunsim-voice.abc) (초안)
