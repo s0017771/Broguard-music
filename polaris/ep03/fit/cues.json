@@ -354,6 +354,37 @@
       "status": "draft"
     },
     {
+      "id": "polaris-ep03-far-lights-s7a",
+      "title": "폴라리스 3화 · 둑 위의 넷",
+      "scene": "장면7 밤의 강",
+      "abc": "far-lights-s7a.abc",
+      "file": "polaris-ep03-far-lights-s7a",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "start": 106.4,
+      "stop": 154.6,
+      "length": 48.2,
+      "volume": 0.5,
+      "marks": [
+        [
+          106.4,
+          "강이 꺼졌다, 불빛 셋"
+        ],
+        [
+          120.4,
+          "멀리 둑 위에 넷"
+        ],
+        [
+          148.4,
+          "고향의 누군가에게"
+        ]
+      ],
+      "status": "draft"
+    },
+    {
       "id": "polaris-ep03-held-out-rifle-s7a",
       "title": "폴라리스 3화 · 내미는 총",
       "scene": "장면7 밤의 강",
