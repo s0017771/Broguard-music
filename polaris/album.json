@@ -2,7 +2,7 @@
   "album": "폴라리스",
   "category": "영화음악",
   "updated": "2026-12-25",
-  "count": 26,
+  "count": 32,
   "tracks": [
     {"no": 1, "id": "polaris-ep11-theme", "title": "폴라리스 · 주제곡", "file": "ep11/polaris-theme.abc"},
     {"no": 2, "id": "polaris-ep11-theme-a", "title": "폴라리스 · 주제곡 시안 A — 별을 올려다보며", "file": "ep11/polaris-theme-a.abc"},
@@ -29,6 +29,12 @@
     {"no": 23, "id": "polaris-teaser-eunsim-interview", "title": "폴라리스 · 은심 인터뷰", "file": "teaser/eunsim-interview.abc"},
     {"no": 24, "id": "polaris-ep02-first-meeting", "title": "폴라리스 2화 · 첫 마주 앉음", "file": "ep02/first-meeting.abc"},
     {"no": 25, "id": "polaris-ep01-two-alone-ensemble", "title": "폴라리스 1화 · 둘만의 대화 (합주)", "file": "ep01/two-alone-ensemble.abc"},
-    {"no": 26, "id": "polaris-ep01-spring-night-ensemble", "title": "폴라리스 1화 · 봄밤의 종로 (합주)", "file": "ep01/spring-night-ensemble.abc"}
+    {"no": 26, "id": "polaris-ep01-spring-night-ensemble", "title": "폴라리스 1화 · 봄밤의 종로 (합주)", "file": "ep01/spring-night-ensemble.abc"},
+    {"no": 27, "id": "polaris-ep01-waking-ensemble", "title": "폴라리스 1화 · 깨어남 (합주)", "file": "ep01/waking-ensemble.abc"},
+    {"no": 28, "id": "polaris-ep01-chase-start-breath", "title": "폴라리스 1화 · 쫓김의 시작 (숨을 비운 판)", "file": "ep01/chase-start-breath.abc"},
+    {"no": 29, "id": "polaris-ep01-chase-ensemble", "title": "폴라리스 1화 · 쫓김 (합주)", "file": "ep01/chase-ensemble.abc"},
+    {"no": 30, "id": "polaris-ep01-memory-ensemble", "title": "폴라리스 1화 · 회상 (첼로)", "file": "ep01/memory-ensemble.abc"},
+    {"no": 31, "id": "polaris-ep01-dont-leave-ensemble", "title": "폴라리스 1화 · 나가지 마시오 (합주)", "file": "ep01/dont-leave-ensemble.abc"},
+    {"no": 32, "id": "polaris-ep01-polestar-ensemble", "title": "폴라리스 1화 · 북극성 (피아노와 첼로)", "file": "ep01/polestar-ensemble.abc"}
   ]
 }

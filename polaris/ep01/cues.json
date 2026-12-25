@@ -402,7 +402,7 @@
         "drama": "장면① 12(1:06)–1:41. waking과 같은 자리"
       },
       "render": "MusyngKite 플루트·첼로·피아노·현악 합주·하프",
-      "status": "draft"
+      "status": "ready"
     },
     {
       "id": "polaris-ep01-chase-start-breath",
@@ -424,7 +424,7 @@
         "drama": "장면② 55–63(4:51–5:33). chase-start와 같은 자리"
       },
       "render": "MusyngKite 피아노",
-      "status": "draft"
+      "status": "ready"
     },
     {
       "id": "polaris-ep01-chase-ensemble",
@@ -446,7 +446,7 @@
         "drama": "장면② 끝–④(6:50–8:01). chase와 같은 자리, 파일 위치도 같음"
       },
       "render": "MusyngKite 현악 합주·첼로·피아노·현악 뜯기·현악 떨림",
-      "status": "draft"
+      "status": "ready"
     },
     {
       "id": "polaris-ep01-memory-ensemble",
@@ -468,7 +468,7 @@
         "drama": "장면④ 118–121(11:28–11:58). memory와 같은 자리"
       },
       "render": "MusyngKite 첼로·피아노·현악 합주",
-      "status": "draft"
+      "status": "ready"
     },
     {
       "id": "polaris-ep01-memory-ensemble-2",
@@ -490,7 +490,7 @@
         "drama": "장면④ 129(12:59). memory가 두 번째로 나오는 자리. 음원이 스스로 끝나므로 따로 줄이지 않음"
       },
       "render": "MusyngKite 첼로·현악 합주",
-      "status": "draft"
+      "status": "ready"
     },
     {
       "id": "polaris-ep01-dont-leave-ensemble",
@@ -512,7 +512,7 @@
         "drama": "장면④ 134–143(13:34–14:32). dont-leave와 같은 자리"
       },
       "render": "MusyngKite 첼로·피아노·현악 합주",
-      "status": "draft"
+      "status": "ready"
     },
     {
       "id": "polaris-ep01-polestar-ensemble",
@@ -534,7 +534,7 @@
         "drama": "장면④ 143–150(14:33–15:18). polestar와 같은 자리"
       },
       "render": "MusyngKite 피아노·첼로",
-      "status": "draft"
+      "status": "ready"
     },
     {
       "id": "polaris-ep01-eunsim-voice",
@@ -556,7 +556,7 @@
         "drama": "장면⑤ 15:25(\"거기 지붕 위에 계신 분.\")에 한 번. 새로 넣는 자리"
       },
       "render": "MusyngKite 클라리넷",
-      "status": "draft"
+      "status": "ready"
     }
   ]
 }
