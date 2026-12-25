@@ -351,14 +351,14 @@
       "length": 106.0,
       "loopStart": null,
       "loopEnd": null,
-      "fadeIn": 0,
+      "fadeIn": 1.0,
       "fadeOut": 0,
       "volume": 0.35,
       "suggestedCues": {
         "drama": "장면④ 90–104(8:02–9:45). polaris-ep01-two-alone과 같은 자리에서 되풀이 없이 한 번"
       },
       "render": "MusyngKite 첼로·피아노·현악 합주·하프. 피아노판과 평균 크기를 맞춤",
-      "status": "draft"
+      "status": "ready"
     },
     {
       "id": "polaris-ep01-spring-night-ensemble",
@@ -380,6 +380,182 @@
         "drama": "장면② 19–38(1:52–3:03). polaris-ep01-spring-night와 같은 자리에서 한 번"
       },
       "render": "MusyngKite 플루트·현악 합주·첼로·피아노·하프. 피아노판과 평균 크기를 맞춤",
+      "status": "ready"
+    },
+    {
+      "id": "polaris-ep01-waking-ensemble",
+      "title": "폴라리스 1화 · 깨어남 (합주)",
+      "abc": "waking-ensemble.abc",
+      "file": "polaris-ep01-waking-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 36.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.55,
+      "suggestedCues": {
+        "drama": "장면① 12(1:06)–1:41. waking과 같은 자리"
+      },
+      "render": "MusyngKite 플루트·첼로·피아노·현악 합주·하프",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-chase-start-breath",
+      "title": "폴라리스 1화 · 쫓김의 시작 (숨을 비운 판)",
+      "abc": "chase-start-breath.abc",
+      "file": "polaris-ep01-chase-start-breath",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 46.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.3,
+      "suggestedCues": {
+        "drama": "장면② 55–63(4:51–5:33). chase-start와 같은 자리"
+      },
+      "render": "MusyngKite 피아노",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-chase-ensemble",
+      "title": "폴라리스 1화 · 쫓김 (합주)",
+      "abc": "chase-ensemble.abc",
+      "file": "polaris-ep01-chase-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 70.4,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.3,
+      "suggestedCues": {
+        "drama": "장면② 끝–④(6:50–8:01). chase와 같은 자리, 파일 위치도 같음"
+      },
+      "render": "MusyngKite 현악 합주·첼로·피아노·현악 뜯기·현악 떨림",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-memory-ensemble",
+      "title": "폴라리스 1화 · 회상 (첼로)",
+      "abc": "memory-ensemble.abc",
+      "file": "polaris-ep01-memory-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 45.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "장면④ 118–121(11:28–11:58). memory와 같은 자리"
+      },
+      "render": "MusyngKite 첼로·피아노·현악 합주",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-memory-ensemble-2",
+      "title": "폴라리스 1화 · 회상 둘째 (첼로)",
+      "abc": "memory-ensemble-2.abc",
+      "file": "polaris-ep01-memory-ensemble-2",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 8.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "장면④ 129(12:59). memory가 두 번째로 나오는 자리. 음원이 스스로 끝나므로 따로 줄이지 않음"
+      },
+      "render": "MusyngKite 첼로·현악 합주",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-dont-leave-ensemble",
+      "title": "폴라리스 1화 · 나가지 마시오 (합주)",
+      "abc": "dont-leave-ensemble.abc",
+      "file": "polaris-ep01-dont-leave-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 69.3,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.35,
+      "suggestedCues": {
+        "drama": "장면④ 134–143(13:34–14:32). dont-leave와 같은 자리"
+      },
+      "render": "MusyngKite 첼로·피아노·현악 합주",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-polestar-ensemble",
+      "title": "폴라리스 1화 · 북극성 (피아노와 첼로)",
+      "abc": "polestar-ensemble.abc",
+      "file": "polaris-ep01-polestar-ensemble",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 78.9,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.6,
+      "suggestedCues": {
+        "drama": "장면④ 143–150(14:33–15:18). polestar와 같은 자리"
+      },
+      "render": "MusyngKite 피아노·첼로",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep01-eunsim-voice",
+      "title": "폴라리스 1화 · 은심의 첫마디 (클라리넷)",
+      "abc": "eunsim-voice.abc",
+      "file": "polaris-ep01-eunsim-voice",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 5.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.35,
+      "suggestedCues": {
+        "drama": "장면⑤ 15:25(\"거기 지붕 위에 계신 분.\")에 한 번. 새로 넣는 자리"
+      },
+      "render": "MusyngKite 클라리넷",
       "status": "draft"
     }
   ]
