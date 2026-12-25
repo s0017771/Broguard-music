@@ -30,6 +30,6 @@
 대표님: 합주를 듣고 나니 피아노만 나오는 소리가 걸린다, 피아노는 합주 위에서 나는 것이 낫겠다. 촬영감독과 상의해 「불빛」 한 곡부터 시험합니다.
 
 - 「불빛」: [`lights-ensemble.abc`](lights-ensemble.abc) **확정** (대표님 12-25 "현악 크게 깔고 피아노 얹은 걸로"). 음원 `polaris-ep01-lights-ensemble-full`, 긴 자리는 `-full-long`(105.8초). 첼로·클라리넷 가락은 넣지 않음. 현악만 있는 [`lights-strings.abc`](lights-strings.abc)는 고르지 않은 시안으로 보관.
-- 나머지 피아노곡도 모두 현악을 얹음(대표님 12-25 "피아노곡은 전부 현악을 얹어주세요"). 악보는 `<곡>-pad.abc` 아홉 곡(초안): two-alone, wrist, spring-night, dont-leave, chase-start, chase-start-breath, game-aeja, waking, ending.
+- 나머지 피아노곡도 모두 현악을 얹음(대표님 12-25 "피아노곡은 전부 현악을 얹어주세요"). 악보는 `<곡>-pad.abc` 아홉 곡(**확정**, 대표님 12-25 "모두 현악이 깔리는 것이 더 나은것 같아요"): two-alone, wrist, spring-night, dont-leave, chase-start, chase-start-breath, game-aeja, waking, ending.
 - 피아노 음원은 그대로이고 현악 화음만 더해 길이와 자리가 같음. 「쫓김의 시작」의 숨을 멈춘 자리(10–13마디)는 현악도 비움.
-- 「게임: 애자」와 끝 곡은 전에 피아노로 두기로 하신 곡이라, 바꿀지 대표님께 다시 여쭘.
+- 전에 피아노로 두기로 했던 「게임: 애자」와 끝 곡 「흐르는 밤」도 현악을 얹은 판으로 바꿈. 피아노판은 모두 보관.
