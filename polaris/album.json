@@ -2,7 +2,7 @@
   "album": "폴라리스",
   "category": "영화음악",
   "updated": "2026-12-25",
-  "count": 36,
+  "count": 45,
   "tracks": [
     {"no": 1, "id": "polaris-ep11-theme", "title": "폴라리스 · 주제곡", "file": "ep11/polaris-theme.abc"},
     {"no": 2, "id": "polaris-ep11-theme-a", "title": "폴라리스 · 주제곡 시안 A — 별을 올려다보며", "file": "ep11/polaris-theme-a.abc"},
@@ -39,6 +39,15 @@
     {"no": 33, "id": "polaris-ep02-naming-mir", "title": "폴라리스 2화 · 미르의 이름", "file": "ep02/naming-mir.abc"},
     {"no": 34, "id": "polaris-ep02-borrow-eyes", "title": "폴라리스 2화 · 눈을 빌려도 되겠습니까", "file": "ep02/borrow-eyes.abc"},
     {"no": 35, "id": "polaris-ep02-eunsim-confession", "title": "폴라리스 2화 · 은심의 고백", "file": "ep02/eunsim-confession.abc"},
-    {"no": 36, "id": "polaris-ep01-lights-ensemble", "title": "폴라리스 1화 · 불빛 (현악 위의 피아노)", "file": "ep01/lights-ensemble.abc"}
+    {"no": 36, "id": "polaris-ep01-lights-ensemble", "title": "폴라리스 1화 · 불빛 (현악 위의 피아노)", "file": "ep01/lights-ensemble.abc"},
+    {"no": 37, "id": "polaris-ep01-two-alone-pad", "title": "폴라리스 1화 · 둘만의 대화 (현악 위의 피아노)", "file": "ep01/two-alone-pad.abc"},
+    {"no": 38, "id": "polaris-ep01-wrist-pad", "title": "폴라리스 1화 · 손목 (현악 위의 피아노)", "file": "ep01/wrist-pad.abc"},
+    {"no": 39, "id": "polaris-ep01-spring-night-pad", "title": "폴라리스 1화 · 봄밤의 종로 (현악 위의 피아노)", "file": "ep01/spring-night-pad.abc"},
+    {"no": 40, "id": "polaris-ep01-dont-leave-pad", "title": "폴라리스 1화 · 나가지 마시오 (현악 위의 피아노)", "file": "ep01/dont-leave-pad.abc"},
+    {"no": 41, "id": "polaris-ep01-chase-start-pad", "title": "폴라리스 1화 · 쫓김의 시작 (현악 위의 피아노)", "file": "ep01/chase-start-pad.abc"},
+    {"no": 42, "id": "polaris-ep01-chase-start-breath-pad", "title": "폴라리스 1화 · 쫓김의 시작 (숨을 비운 판) (현악 위의 피아노)", "file": "ep01/chase-start-breath-pad.abc"},
+    {"no": 43, "id": "polaris-ep01-game-aeja-pad", "title": "폴라리스 1화 · 게임: 애자 (현악 위의 피아노)", "file": "ep01/game-aeja-pad.abc"},
+    {"no": 44, "id": "polaris-ep01-waking-pad", "title": "폴라리스 1화 · 깨어남 (현악 위의 피아노)", "file": "ep01/waking-pad.abc"},
+    {"no": 45, "id": "polaris-ep01-ending-pad", "title": "폴라리스 1화 · 끝 — 흐르는 밤 (완주판) (현악 위의 피아노)", "file": "ep01/ending-pad.abc"}
   ]
 }
