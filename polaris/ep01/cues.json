@@ -342,7 +342,7 @@
       "id": "polaris-ep01-two-alone-ensemble",
       "title": "폴라리스 1화 · 둘만의 대화 (합주)",
       "abc": "two-alone-ensemble.abc",
-      "file": "polaris-ep01-two-alone-ensemble",
+      "file": "polaris-ep01-two-alone-ensemble-2",
       "formats": [
         "wav",
         "mp3"
@@ -357,7 +357,7 @@
       "suggestedCues": {
         "drama": "장면④ 90–104(8:02–9:45). polaris-ep01-two-alone과 같은 자리에서 되풀이 없이 한 번"
       },
-      "render": "MusyngKite 첼로·피아노·현악 합주·하프. 피아노판과 평균 크기를 맞춤",
+      "render": "MusyngKite 첼로·피아노·현악 합주·하프. 피아노판과 평균 크기를 맞춤. -2는 13–39마디에 여린 현악을 깐 판",
       "status": "ready"
     },
     {
@@ -518,7 +518,7 @@
       "id": "polaris-ep01-polestar-ensemble",
       "title": "폴라리스 1화 · 북극성 (피아노와 첼로)",
       "abc": "polestar-ensemble.abc",
-      "file": "polaris-ep01-polestar-ensemble",
+      "file": "polaris-ep01-polestar-ensemble-2",
       "formats": [
         "wav",
         "mp3"
@@ -533,7 +533,7 @@
       "suggestedCues": {
         "drama": "장면④ 143–150(14:33–15:18). polestar와 같은 자리"
       },
-      "render": "MusyngKite 피아노·첼로",
+      "render": "MusyngKite 피아노·첼로·현악 합주. -2는 처음부터 여린 현악을 깐 판",
       "status": "ready"
     },
     {
