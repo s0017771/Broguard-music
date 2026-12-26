@@ -1,0 +1,35 @@
+X:1
+T:폴라리스 10화 · 옆으로 흐르는 모래
+T:Polaris Ep.10 · Sand Flowing Sideways
+R:VR 드라마 장면 음악 (한 번)
+M:4/4
+L:1/8
+Q:1/4=80
+%%score { 1 | 2 | 3 | 4 | 5 }
+V:1 clef=treble name="옆으로 흐르는 모래 (비올라)"
+V:2 clef=treble name="블루이 (하모니카)"
+V:3 clef=treble name="등불 (하프)"
+V:4 clef=bass name="낮은 현악"
+V:5 clef=treble name="높은 현악"
+K:Am
+% 10화 컷 9–64. 주제 시안(2026-12-27). 장면 음악은 화면이 나온 뒤 이 가락으로 쓴다.
+% 낮은 비올라가 쉬지 않고 옆으로 흐른다. 하프의 라 음 하나가 멀리서 보였다 사라지는 등불이고, 하모니카는 그 음을 겨누지만 한 음 위로, 다음에는 아래로 빗나간다. 바람 소리에 묻히지 않도록 높은 소리를 쓰지 않는다.
+% ♩=80, 12마디 36.0초. 코드 기호는 넣지 않았다.
+% 1–4마디 — 1마디 볼 것이 없는 밤 / 3마디 가끔 보이는 붉은 점
+[V:1] A,CEC A,CEC | A,CEC A,CEC | A,CEC A,CEC | A,CEC A,CEC |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | A2z2 z4 | z4 A2z2 |
+[V:4] [A,,E,]8 | [A,,E,]8 | [A,,E,]8 | [A,,E,]8 |
+[V:5] z8 | z8 | z8 | z8 |
+% 5–8마디 — 7마디 오른쪽으로 빗나감
+[V:1] A,CFC A,CFC | A,DFD A,DFD | A,CEC A,CEC | A,CEC A,CEC |
+[V:2] z8 | z8 | E2G2 B4 | z8 |
+[V:3] z8 | z2A2 z4 | A2z2 z4 | z4 A2z2 |
+[V:4] [F,,C,]8 | [D,A,]8 | [A,,E,]8 | [A,,E,]8 |
+[V:5] [c'f']8 | [d'a']8 | z8 | z8 |
+% 9–12마디 — 11마디 왼쪽으로 빗나감 / 12마디 점은 그대로 깜박였다(63)
+[V:1] A,CFC A,CFC | A,DFD A,DFD | ^G,B,EB, ^G,B,EB, | A,CEC A,CEC |]
+[V:2] z8 | z8 | E2F2 E4 | z8 |]
+[V:3] A2z2 A2z2 | z8 | z8 | A2z2 z4 |]
+[V:4] [F,,C,]8 | [D,A,]8 | [E,,B,,]8 | [A,,E,]8 |]
+[V:5] [c'f']8 | [d'a']8 | [e'b']8 | z8 |]
