@@ -21,3 +21,17 @@
 - 음악을 두지 않는 자리: 28–43(비행장, 정비 소리), 61–81(뒤를 밟는 점, 엔진 소리), 177–187(편대장).
 - 일부러 비운 곳과 마디마다의 시각은 `cues.json`에 있습니다. 비운 곳은 채우지 말아 주세요.
 - 앨범 목록에는 대표님이 확정하신 뒤 넣습니다. 음원은 OneDrive `폴라리스 음악\7화\`에 있습니다.
+
+## 장면에 맞춘 판 (2026-12-26)
+
+장면이 곡보다 길어진 곳을 실제 컷 시각에 맞춰 다시 짰습니다. 초안의 마디를 되풀이하거나 줄이고 빠르기를 조금 고쳤으며, 되풀이할 때는 가락을 다른 악기가 받거나 반주만 남깁니다. 표에 없는 곡은 초안이 장면과 맞아 그대로 씁니다.
+
+| 곡 | 파일 | 7화 시작 | 길이 |
+|---|---|---|---|
+| 붉은 공 | [`fit/red-ball-fit.abc`](fit/red-ball-fit.abc) | 0:00.0 | 50마디 · 142.7초 |
+| 미끼 | [`fit/bait-fit.abc`](fit/bait-fit.abc) | 6:30.9 | 70마디 · 136.5초 |
+| 흰 것 속 | [`fit/inside-the-white-fit.abc`](fit/inside-the-white-fit.abc) | 8:47.5 | 21마디 · 99.3초 |
+| 불빛의 줄 | [`fit/line-of-lights-fit.abc`](fit/line-of-lights-fit.abc) | 10:26.8 | 38마디 · 154.5초 |
+| 솜의 바다 | [`fit/sea-of-cotton-fit.abc`](fit/sea-of-cotton-fit.abc) | 13:13.4 | 21마디 · 82.7초 |
+| 데리고 간 거예요 | [`fit/taken-along-fit.abc`](fit/taken-along-fit.abc) | 15:35.4 | 35마디 · 103.8초 |
+| 털모자 | [`fit/fur-hat-fit.abc`](fit/fur-hat-fit.abc) | 17:19.2 | 46마디 · 179.7초 |

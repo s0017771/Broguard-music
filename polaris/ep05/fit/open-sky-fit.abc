@@ -1,0 +1,73 @@
+X:1
+T:폴라리스 5화 · 하늘이 열리다 (장면에 맞춤)
+T:Polaris Ep.5 · The Sky Opens, fitted to picture
+R:VR 드라마 장면 음악 (한 번)
+M:4/4
+L:1/8
+Q:1/4=76
+%%score { 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 }
+V:1 clef=treble name="얀 (바이올린)"
+V:2 clef=treble name="호른"
+V:3 clef=bass name="피아노 왼손"
+V:4 clef=treble name="현악"
+V:5 clef=bass name="낮은 현악"
+V:6 clef=bass name="떠는 현악"
+V:7 clef=treble name="높은 현악"
+V:8 clef=treble name="하프"
+K:Am
+% 5화 11:42.8에 들어가 57.6초. 실제 컷 시각(2026-12-26 자막시각표)에 맞춰 초안 open-sky.abc의 마디를 되풀이하거나 줄이고 빠르기를 고쳤다.
+% 9마디 첫 박이 하늘이 한꺼번에 열리는 순간(118)이다.
+% 1–4마디 — 맑아진 불빛(112–114)
+[V:1] [Q:1/4=76.2] E2A2 c2B2 | A4 F4 | G2c2 e2d2 | d8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] z8 | z8 | z8 | z8 |
+[V:8] z8 | z8 | z8 | z8 |
+% 5–5마디 — 물결(115)
+[V:1] [Q:1/4=54.5] z8 |
+[V:2] z8 |
+[V:3] z8 |
+[V:4] z8 |
+[V:5] z8 |
+[V:6] z8 |
+[V:7] z8 |
+[V:8] GBdgb z3 |
+% 6–8마디 — 떨림과 냄새(116–117)
+[V:1] [Q:1/4=93.5] z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 |
+[V:5] z8 | z8 | z8 |
+[V:6] [G,,D,]8 | [G,,D,]8 | [G,,D,]8 |
+[V:7] z8 | z8 | z8 |
+[V:8] z8 | z8 | z8 |
+% 9–12마디 — 빛(118)
+[V:1] [Q:1/4=76.2] e2g2 c'4 | d'6 b2 | c'2e'2 a4 | a6 g2 |
+[V:2] E4 G4 | G8 | E8 | F4 A4 |
+[V:3] C,G,CEGECG, | G,,D,G,B,DB,G,D, | A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, |
+[V:4] [G,CE]8 | [G,B,D]8 | [A,CE]8 | [A,CF]8 |
+[V:5] [C,G,]8 | [G,,D,]8 | [A,,E,]8 | [F,,C,]8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] [c'g']8 | [d'g']8 | [e'a']8 | [c'f']8 |
+[V:8] CEGceg z2 | z8 | z8 | z8 |
+% 13–16마디 — 조각보 들판과 구름 섬(119–120)
+[V:1] [Q:1/4=76.2] g2c'2 e'4 | d'4 b4 | a2c'2 f'4 | g'8 |
+[V:2] G8 | B4 d4 | A8 | B8 |
+[V:3] C,G,CEGECG, | G,,D,G,B,DB,G,D, | F,,C,F,A,CA,F,C, | G,,D,G,B,DB,G,D, |
+[V:4] [G,CE]8 | [G,B,D]8 | [A,CF]8 | [G,B,D]8 |
+[V:5] [C,G,]8 | [G,,D,]8 | [F,,C,]8 | [G,,D,]8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] [c'g']8 | [d'g']8 | [c'f']8 | [d'g']8 |
+[V:8] CEGceg z2 | z8 | z8 | z8 |
+% 17–18마디 — 아래의 검은 십자(121)
+[V:1] [Q:1/4=71.6] c'2b2 a4 | g4 b4 |]
+[V:2] c8 | G8 |]
+[V:3] A,,E,A,CECA,E, | G,,D,G,B,DB,G,D, |]
+[V:4] [A,CE]8 | [G,B,D]8 |]
+[V:5] [A,,E,]8 | [G,,D,]8 |]
+[V:6] z8 | z8 |]
+[V:7] [e'a']8 | [d'g']8 |]
+[V:8] Aceac' z3 | z8 |]

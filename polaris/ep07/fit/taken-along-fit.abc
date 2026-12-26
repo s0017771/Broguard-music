@@ -1,0 +1,109 @@
+X:1
+T:폴라리스 7화 · 데리고 간 거예요 (장면에 맞춤)
+T:Polaris Ep.7 · I Took It With Me, fitted to picture
+R:VR 드라마 장면 음악 (한 번)
+M:4/4
+L:1/8
+Q:1/4=84
+%%score { 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 }
+V:1 clef=treble name="권비연 (플루트)"
+V:2 clef=treble name="병사 (먼 호른)"
+V:3 clef=treble name="피아노 오른손 (미르)"
+V:4 clef=bass name="현악 뜯기"
+V:5 clef=bass name="피아노 왼손"
+V:6 clef=treble name="현악"
+V:7 clef=bass name="낮은 현악"
+V:8 clef=treble name="하프"
+K:Am
+% 7화 15:35.4에 들어가 103.8초. 실제 컷 시각(2026-12-26 자막시각표)에 맞춰 초안 taken-along.abc의 마디를 되풀이하거나 줄이고 빠르기를 고쳤다.
+% 웃음이 플루트 혼자에서 온 합주로 굵어진다.
+% 1–4마디 — 처음에는 얇았다가(188)
+[V:1] [Q:1/4=84.2] gac'e' z2 d'2 | c'4 z2 g2 | ac'e'g' z2 e'2 | d'6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,2z2 [E,A,C]2z2 | C,2z2 [G,CE]2z2 | A,,2z2 [E,A,C]2z2 | G,,2z2 [G,B,D]2z2 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] z8 | z8 | z8 | z8 |
+[V:8] z8 | z8 | z8 | z8 |
+% 5–8마디 — 굵어지는 웃음(189)
+[V:1] [Q:1/4=83.8] gac'e' z2 d'2 | e'4 z2 g'2 | f'2e'2 z2 d'2 | c'6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,2z2 [E,A,C]2z2 | C,2z2 [G,CE]2z2 | D,2z2 [F,A,D]2z2 | C,2z2 [G,CE]2z2 |
+[V:5] A,,E,A,CECA,E, | C,G,CEGECG, | D,A,DFAFDA, | C,G,CEGECG, |
+[V:6] [A,CE]8 | [G,CE]8 | [A,DF]8 | [G,CE]8 |
+[V:7] z8 | z8 | z8 | z8 |
+[V:8] z8 | z8 | z8 | z8 |
+% 9–12마디
+[V:1] gac'e' z2 d'2 | c'4 z2 g2 | ac'e'g' z2 e'2 | d'6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,2z2 [E,A,C]2z2 | C,2z2 [G,CE]2z2 | A,,2z2 [E,A,C]2z2 | G,,2z2 [G,B,D]2z2 |
+[V:5] A,,E,A,CECA,E, | C,G,CEGECG, | A,,E,A,CECA,E, | G,,D,G,B,DB,G,D, |
+[V:6] [A,CE]8 | [G,CE]8 | [A,CE]8 | [G,B,D]8 |
+[V:7] z8 | z8 | z8 | z8 |
+[V:8] z8 | z8 | z8 | z8 |
+% 13–16마디 — 데리고 간 거예요(190–195)
+[V:1] [Q:1/4=85.0] a2c'2 f'4 | e'4 g'4 | f'2d'2 a4 | b8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z4 a'4 | z4 d''4 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] F,,C,F,A,CA,F,C, | C,G,CEGECG, | D,A,DFAFDA, | G,,D,G,B,DB,G,D, |
+[V:6] [A,CF]8 | [G,CE]8 | [A,DF]8 | [G,B,D]8 |
+[V:7] [F,,C,]8 | [C,G,]8 | [D,A,]8 | [G,,D,]8 |
+[V:8] FAcfa z3 | z8 | z8 | z8 |
+% 17–20마디
+[V:1] A2c2 f4 | e4 g4 | f2d2 A4 | B8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] F,,C,F,A,CA,F,C, | C,G,CEGECG, | D,A,DFAFDA, | G,,D,G,B,DB,G,D, |
+[V:6] [A,CF]8 | [G,CE]8 | [A,DF]8 | [G,B,D]8 |
+[V:7] [F,,C,]8 | [C,G,]8 | [D,A,]8 | [G,,D,]8 |
+[V:8] FAcfa z3 | z8 | z8 | z8 |
+% 21–21마디
+[V:1] z8 |
+[V:2] z8 |
+[V:3] z8 |
+[V:4] z8 |
+[V:5] G,,D,G,B,DB,G,D, |
+[V:6] [G,B,D]8 |
+[V:7] [G,,D,]8 |
+[V:8] z8 |
+% 22–25마디 — 석 달 전의 병사(196–198)
+[V:1] [Q:1/4=82.1] z8 | z8 | z8 | z8 |
+[V:2] D2E2 G4 | A3G E4 | D4 z4 | E8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] [G,CE]8 | [A,CE]8 | [G,B,D]8 | [A,CE]8 |
+[V:7] [C,G,]8 | [A,,E,]8 | [G,,D,]8 | [A,,E,]8 |
+[V:8] z8 | z8 | z8 | z8 |
+% 26–29마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] D2E2 G4 | c3B A4 | G4 z4 | A8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] [G,CE]8 | [A,CF]8 | [G,CE]8 | [A,CF]8 |
+[V:7] [C,G,]8 | [F,,C,]8 | [C,G,]8 | [F,,C,]8 |
+[V:8] z8 | z8 | z8 | z8 |
+% 30–32마디 — 그 사람이 살았는지(199–200)
+[V:1] [Q:1/4=81.8] z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 |
+[V:5] F,,C,F,A,CA,F,C, | C,G,CEGECG, | D,A,DFAFDA, |
+[V:6] [A,CF]8 | [G,CE]8 | [A,DF]8 |
+[V:7] [F,,C,]8 | [C,G,]8 | [D,A,]8 |
+[V:8] FAcfa z3 | z8 | z8 |
+% 33–35마디 — 그럼 살았다고 쳐요(201)
+[V:1] [Q:1/4=80.0] a4 c'4 | g8 | z8 |]
+[V:2] z8 | z8 | z8 |]
+[V:3] z8 | z4 e''4 | z8 |]
+[V:4] z8 | z8 | z8 |]
+[V:5] z8 | z8 | z8 |]
+[V:6] [A,CF]8 | [G,CE]8 | [G,CE]8 |]
+[V:7] [F,,C,]8 | [C,G,]8 | [C,G,]8 |]
+[V:8] z8 | z8 | z8 |]

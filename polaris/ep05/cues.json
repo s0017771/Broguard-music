@@ -2,7 +2,7 @@
   "project": "polaris",
   "episode": "ep05",
   "updated": "2026-12-26",
-  "note": "자막 시각이 나오기 전의 초안. 치프엔지니어가 곡에 맞춰 찍고, 시각이 나오면 길이와 숨을 맞춘다. 대표님이 들어 보고 정하신다.",
+  "note": "치프엔지니어가 찍은 실제 컷 시각(2026-12-26)에 맞춘 곡은 -fit이다. -fit이 있는 곡은 초안 대신 -fit을 쓴다. 대표님이 들어 보고 정하신다.",
   "tracks": [
     {
       "id": "polaris-ep05-twelve-lights",
@@ -187,6 +187,121 @@
       "silence": null,
       "render": "MusyngKite 클라리넷·첼로·바이올린·피아노·현악·높은 현악·낮은 현악",
       "status": "draft"
+    },
+    {
+      "id": "polaris-ep05-tricycle-fit",
+      "title": "폴라리스 5화 · 세발자전거 (장면에 맞춤)",
+      "abc": "fit/tricycle-fit.abc",
+      "file": "polaris-ep05-tricycle-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 72.1,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "5화 2:20.0에 시작. 0.0초 세 박으로 도는 바퀴(17), 4.0초 얀의 가락(18–20), 21.5초 무전기의 짧은 말(21–24), 47.3초 맞는 말이지(25), 54.5초 오늘도 셋이 죽었어(26), 60.7초 혼자 남음(27), 66.7초 걸어감(28)"
+      },
+      "silence": null,
+      "render": "MusyngKite 바이올린·현악 뜯기·현악·낮은 현악",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep05-barracks-night-fit",
+      "title": "폴라리스 5화 · 막사의 밤 (장면에 맞춤)",
+      "abc": "fit/barracks-night-fit.abc",
+      "file": "polaris-ep05-barracks-night-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 286.1,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "5화 6:16.5에 시작. 0.0초 잠들지 않은 불빛(58–59), 8.4초 너는 또 뭐야(60–63), 33.2초 혼자 우는 사람(64–68), 70.9초 이름이 있나(69–77), 122.1초 틀린 말은 없었습니다(78–82), 159.9초 세 번을 달아났지(83–91), 211.8초 너는 뭘 줄 건데(92–93), 225.9초 병사의 말(94–97), 250.1초 나가라고 하면 나갑니까(98–102)"
+      },
+      "silence": null,
+      "render": "MusyngKite 바이올린·호른·피아노·현악·낮은 현악",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep05-open-sky-fit",
+      "title": "폴라리스 5화 · 하늘이 열리다 (장면에 맞춤)",
+      "abc": "fit/open-sky-fit.abc",
+      "file": "polaris-ep05-open-sky-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 57.6,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "5화 11:42.8에 시작. 0.0초 맑아진 불빛(112–114), 12.6초 물결(115), 17.0초 떨림과 냄새(116–117), 24.7초 빛(118), 37.3초 조각보 들판과 구름 섬(119–120), 49.9초 아래의 검은 십자(121)"
+      },
+      "silence": "15.4–17.0초",
+      "render": "MusyngKite 바이올린·호른·피아노·현악·낮은 현악·떠는 현악·높은 현악·하프",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep05-two-handshakes-fit",
+      "title": "폴라리스 5화 · 두 악수 (장면에 맞춤)",
+      "abc": "fit/two-handshakes-fit.abc",
+      "file": "polaris-ep05-two-handshakes-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 135.9,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "5화 14:21.2에 시작. 0.0초 정식으로 견책한다(143–145), 13.3초 그리고(145–146), 20.0초 한 일에 대한 악수(147–149), 40.0초 저녁의 사내(150–152), 60.0초 손이 더러워서(153–154), 67.2초 지나쳐 걸어감(155), 74.8초 욱신거리는 손목(156–158), 89.8초 그게 내 몫이지(159–166)"
+      },
+      "silence": "60.0–67.2초",
+      "render": "MusyngKite 바이올린·호른·바순·피아노·현악 뜯기·현악·높은 현악·낮은 현악",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep05-before-that-man-fit",
+      "title": "폴라리스 5화 · 그 사내보다 먼저 (장면에 맞춤)",
+      "abc": "fit/before-that-man-fit.abc",
+      "file": "polaris-ep05-before-that-man-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 107.4,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "5화 16:37.1에 시작. 0.0초 모닥불로 돌아와(167–168), 14.5초 손뼉(169–170), 29.0초 가난한 포수는 가까이서(171–173), 45.2초 그의 곁에는 아무도(174–176), 62.2초 그 사내보다 먼저 가는 거요(177–181), 92.5초 먼저 가서 기다리는 쪽(182–183)"
+      },
+      "silence": null,
+      "render": "MusyngKite 클라리넷·첼로·바이올린·피아노·현악·높은 현악·낮은 현악",
+      "status": "fitted"
     }
   ]
 }

@@ -1,0 +1,115 @@
+X:1
+T:폴라리스 7화 · 붉은 공 (장면에 맞춤)
+T:Polaris Ep.7 · The Red Ball, fitted to picture
+R:VR 드라마 장면 음악 (한 번)
+M:4/4
+L:1/8
+Q:1/4=88
+%%score { 1 | 2 | 3 | 4 | 5 | 6 }
+V:1 clef=treble name="권비연 (플루트)"
+V:2 clef=bass name="홍산 (첼로)"
+V:3 clef=treble name="은심 (클라리넷)"
+V:4 clef=bass name="현악 뜯기"
+V:5 clef=bass name="피아노 왼손"
+V:6 clef=treble name="현악"
+K:Am
+% 7화 0:00.0에 들어가 142.7초. 실제 컷 시각(2026-12-26 자막시각표)에 맞춰 초안 red-ball.abc의 마디를 되풀이하거나 줄이고 빠르기를 고쳤다.
+% 이 도시가 여름 내내 해 온 일이라 서두르지 않는다.
+% 1–3마디 — 그친 사이렌(1–2)
+[V:1] [Q:1/4=76.6] z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 |
+[V:4] A,,2z2 [E,A,C]2z2 | A,,2z2 [E,A,C]2z2 | A,,2z2 [E,A,C]2z2 |
+[V:5] z8 | z8 | z8 |
+[V:6] z8 | z8 | z8 |
+% 4–7마디 — 하나네(3–8)
+[V:1] [Q:1/4=83.2] gac'e' z2 d'2 | c'4 z2 g2 | ac'e'g' z2 e'2 | d'6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,2z2 [E,A,C]2z2 | C,2z2 [G,CE]2z2 | A,,2z2 [E,A,C]2z2 | G,,2z2 [G,B,D]2z2 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] [A,CE]8 | [G,CE]8 | [A,CE]8 | [G,B,D]8 |
+% 8–11마디
+[V:1] gac'e' z2 d'2 | e'4 z2 g'2 | f'2e'2 z2 d'2 | c'6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,2z2 [E,A,C]2z2 | C,2z2 [G,CE]2z2 | D,2z2 [F,A,D]2z2 | C,2z2 [G,CE]2z2 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] [A,CE]8 | [G,CE]8 | [A,DF]8 | [G,CE]8 |
+% 12–15마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] GAce z2 d2 | e4 z2 g2 | f2e2 z2 d2 | c6 z2 |
+[V:4] A,,2z2 [E,A,C]2z2 | C,2z2 [G,CE]2z2 | D,2z2 [F,A,D]2z2 | C,2z2 [G,CE]2z2 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] [A,CE]8 | [G,CE]8 | [A,DF]8 | [G,CE]8 |
+% 16–19마디 — 싸우러 가오?(9–12)
+[V:1] [Q:1/4=90.0] z8 | z8 | z8 | z8 |
+[V:2] A,2C2 E4 | F4 D4 | B,4 ^G,4 | A,8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,2z2 [E,A,C]2z2 | D,2z2 [F,A,D]2z2 | E,,2z2 [E,^G,B,]2z2 | A,,2z2 [E,A,C]2z2 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] [A,CE]8 | [A,DF]8 | [^G,B,E]8 | [A,CE]8 |
+% 20–21마디
+[V:1] z8 | z8 |
+[V:2] z8 | z8 |
+[V:3] z8 | z8 |
+[V:4] E,,2z2 [E,^G,B,]2z2 | A,,2z2 [E,A,C]2z2 |
+[V:5] z8 | z8 |
+[V:6] [^G,B,E]8 | [A,CE]8 |
+% 22–25마디 — 싸우지 말래요(13–17)
+[V:1] [Q:1/4=90.6] c'4 z2 a2 | g4 z2 e2 | f2a2 z2 d'2 | b8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] F,,2z2 [F,A,C]2z2 | C,2z2 [G,CE]2z2 | D,2z2 [F,A,D]2z2 | E,,2z2 [E,^G,B,]2z2 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] [A,CF]8 | [G,CE]8 | [A,DF]8 | [^G,B,E]8 |
+% 26–29마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,2z2 [E,A,C]2z2 | D,2z2 [F,A,D]2z2 | E,,2z2 [E,^G,B,]2z2 | A,,2z2 [E,A,C]2z2 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] [A,CE]8 | [A,DF]8 | [^G,B,E]8 | [A,CE]8 |
+% 30–33마디
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] c4 z2 A2 | G4 z2 E2 | F2A2 z2 d2 | B8 |
+[V:4] F,,2z2 [F,A,C]2z2 | C,2z2 [G,CE]2z2 | D,2z2 [F,A,D]2z2 | E,,2z2 [E,^G,B,]2z2 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] [A,CF]8 | [G,CE]8 | [A,DF]8 | [^G,B,E]8 |
+% 34–37마디 — 하늘 본 적 있어요?(18–24)
+[V:1] [Q:1/4=85.7] a2c'2 f'4 | e'4 z2 c'2 | d'2a2 z2 f2 | g8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] F,,C,F,A,CA,F,C, | C,G,CEGECG, | D,A,DFAFDA, | G,,D,G,B,DB,G,D, |
+[V:6] [A,CF]8 | [G,CE]8 | [A,DF]8 | [G,B,D]8 |
+% 38–41마디
+[V:1] c'4 f'4 | d'8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | A2c2 f4 | e4 z2 c2 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] F,,C,F,A,CA,F,C, | G,,D,G,B,DB,G,D, | F,,C,F,A,CA,F,C, | C,G,CEGECG, |
+[V:6] [A,CF]8 | [G,B,D]8 | [A,CF]8 | [G,CE]8 |
+% 42–44마디
+[V:1] z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 |
+[V:3] G8 | c4 f4 | d8 |
+[V:4] z8 | z8 | z8 |
+[V:5] G,,D,G,B,DB,G,D, | F,,C,F,A,CA,F,C, | G,,D,G,B,DB,G,D, |
+[V:6] [G,B,D]8 | [A,CF]8 | [G,B,D]8 |
+% 45–48마디 — 다녀오시오, 손님(25–27)
+[V:1] [Q:1/4=83.7] c'4 z4 | z4 a4 | z8 | z4 a4 |
+[V:2] C4 E4 | F4 C4 | z8 | F4 C4 |
+[V:3] e4 g4 | a4 f4 | e4 g4 | a4 f4 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] C,G,CEGECG, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | F,,C,F,A,CA,F,C, |
+[V:6] [G,CE]8 | [A,CF]8 | [G,CE]8 | [A,CF]8 |
+% 49–50마디
+[V:1] b4 z4 | c'8 |]
+[V:2] B,4 D4 | C8 |]
+[V:3] d4 g4 | e8 |]
+[V:4] z8 | z8 |]
+[V:5] G,,D,G,B,DB,G,D, | z8 |]
+[V:6] [G,B,D]8 | [G,CE]8 |]

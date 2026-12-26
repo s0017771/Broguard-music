@@ -2,7 +2,7 @@
   "project": "polaris",
   "episode": "ep07",
   "updated": "2026-12-26",
-  "note": "자막 시각이 나오기 전의 초안. 치프엔지니어가 곡에 맞춰 찍고, 시각이 나오면 길이와 숨을 맞춘다. 대표님이 들어 보고 정하신다.",
+  "note": "치프엔지니어가 찍은 실제 컷 시각(2026-12-26)에 맞춘 곡은 -fit이다. -fit이 있는 곡은 초안 대신 -fit을 쓴다. 대표님이 들어 보고 정하신다.",
   "tracks": [
     {
       "id": "polaris-ep07-red-ball",
@@ -210,6 +210,167 @@
       "silence": null,
       "render": "MusyngKite 피아노·플루트·클라리넷·첼로·호른·현악·낮은 현악·하프",
       "status": "draft"
+    },
+    {
+      "id": "polaris-ep07-red-ball-fit",
+      "title": "폴라리스 7화 · 붉은 공 (장면에 맞춤)",
+      "abc": "fit/red-ball-fit.abc",
+      "file": "polaris-ep07-red-ball-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 142.7,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "7화 0:00.0에 시작. 0.0초 그친 사이렌(1–2), 9.4초 하나네(3–8), 44.0초 싸우러 가오?(9–12), 60.0초 싸우지 말래요(13–17), 91.8초 하늘 본 적 있어요?(18–24), 122.6초 다녀오시오, 손님(25–27)"
+      },
+      "silence": null,
+      "render": "MusyngKite 플루트·첼로·클라리넷·현악 뜯기·피아노·현악",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep07-bait-fit",
+      "title": "폴라리스 7화 · 미끼 (장면에 맞춤)",
+      "abc": "fit/bait-fit.abc",
+      "file": "polaris-ep07-bait-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 136.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "7화 6:30.9에 시작. 0.0초 솜에서 떠오름(82–84), 12.0초 움직이는 걸 보게 돼 있어요(85–89), 32.0초 점은 그대로 갔다(90–91), 48.0초 번쩍이는 날개(92–93), 56.0초 점이 기움, ……물었다(94–95), 60.0초 올라갔다가 잠기고(96–99), 86.8초 커졌습니다, 작아졌습니다(100–104), 105.8초 덤비지 말라잖아요(105–112), 128.6초 솜이 삼킴(113)"
+      },
+      "silence": "56.0–58.0초; 58.5–60.0초",
+      "render": "MusyngKite 플루트·첼로·현악 뜯기·피아노·달리는 현악·떠는 현악·낮은 현악·현악·하프",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep07-inside-the-white-fit",
+      "title": "폴라리스 7화 · 흰 것 속 (장면에 맞춤)",
+      "abc": "fit/inside-the-white-fit.abc",
+      "file": "polaris-ep07-inside-the-white-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 99.3,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.7,
+      "suggestedCues": {
+        "drama": "7화 8:47.5에 시작. 0.0초 흰 것뿐이었다(114–116), 14.0초 거짓말하는 몸(117–122), 47.8초 나가면 사람의 불빛은 보입니다(123–128), 83.8초 당신 혼자의 것입니다(129–130), 93.8초 나가요(131)"
+      },
+      "silence": null,
+      "render": "MusyngKite 플루트·피아노·높은 현악·떠는 현악",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep07-line-of-lights-fit",
+      "title": "폴라리스 7화 · 불빛의 줄 (장면에 맞춤)",
+      "abc": "fit/line-of-lights-fit.abc",
+      "file": "polaris-ep07-line-of-lights-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 154.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "7화 10:26.8에 시작. 0.0초 어둠, 그 아래의 줄(132–136), 31.6초 열한 시 쪽으로(137–144), 66.4초 굽이를 읽다(145–147), 86.0초 늦었다, 소나무(148–149), 97.6초 굽기 전에 말해요(150–152), 106.4초 위의 두 불빛(153–155), 129.6초 하나는 집에 가고 싶어 했습니다(156–161)"
+      },
+      "silence": "89.9–97.6초",
+      "render": "MusyngKite 플루트·호른·피아노·현악·낮은 현악·높은 현악",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep07-sea-of-cotton-fit",
+      "title": "폴라리스 7화 · 솜의 바다 (장면에 맞춤)",
+      "abc": "fit/sea-of-cotton-fit.abc",
+      "file": "polaris-ep07-sea-of-cotton-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 82.7,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "7화 13:13.4에 시작. 0.0초 흰 것을 뚫고(165), 7.0초 빛이었다(166–167), 22.8초 솜 위의 하늘(168), 35.5초 갔다(169–170), 44.8초 젖은 눈가(172), 55.6초 함께 세다, 열하나(173–175), 72.8초 엔진이 멎음(176)"
+      },
+      "silence": null,
+      "render": "MusyngKite 플루트·호른·피아노·현악 뜯기·현악·낮은 현악·떠는 현악·하프",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep07-taken-along-fit",
+      "title": "폴라리스 7화 · 데리고 간 거예요 (장면에 맞춤)",
+      "abc": "fit/taken-along-fit.abc",
+      "file": "polaris-ep07-taken-along-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 103.8,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "7화 15:35.4에 시작. 0.0초 처음에는 얇았다가(188), 11.4초 굵어지는 웃음(189), 34.3초 데리고 간 거예요(190–195), 59.7초 석 달 전의 병사(196–198), 83.1초 그 사람이 살았는지(199–200), 91.9초 그럼 살았다고 쳐요(201)"
+      },
+      "silence": null,
+      "render": "MusyngKite 플루트·호른·피아노·현악 뜯기·현악·낮은 현악·하프",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep07-fur-hat-fit",
+      "title": "폴라리스 7화 · 털모자 (장면에 맞춤)",
+      "abc": "fit/fur-hat-fit.abc",
+      "file": "polaris-ep07-fur-hat-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 179.7,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "7화 17:19.2에 시작. 0.0초 저녁, 내려간 공(202–206), 16.4초 얼굴마다 비춰 보면서요(207–217), 63.8초 줄을 비추는 등(218–226), 106.4초 눈먼 포수요(227–229), 125.6초 미안할 일이 아니에요(230–233), 141.0초 아버지 것이오(234–239), 170.8초 싸 두라고요(240)"
+      },
+      "silence": null,
+      "render": "MusyngKite 첼로·클라리넷·플루트·피아노·현악 뜯기·현악·높은 현악·낮은 현악",
+      "status": "fitted"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "project": "polaris",
   "episode": "ep06",
   "updated": "2026-12-26",
-  "note": "자막 시각이 나오기 전의 초안. 치프엔지니어가 곡에 맞춰 찍고, 시각이 나오면 길이와 숨을 맞춘다. 대표님이 들어 보고 정하신다.",
+  "note": "치프엔지니어가 찍은 실제 컷 시각(2026-12-26)에 맞춘 곡은 -fit이다. -fit이 있는 곡은 초안 대신 -fit을 쓴다. 대표님이 들어 보고 정하신다.",
   "tracks": [
     {
       "id": "polaris-ep06-water-city",
@@ -187,6 +187,75 @@
       "silence": null,
       "render": "MusyngKite 플루트·클라리넷·첼로·피아노·현악·낮은 현악·하프",
       "status": "draft"
+    },
+    {
+      "id": "polaris-ep06-brim-bow-fit",
+      "title": "폴라리스 6화 · 모자챙의 인사 (장면에 맞춤)",
+      "abc": "fit/brim-bow-fit.abc",
+      "file": "polaris-ep06-brim-bow-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 144.4,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "6화 13:58.4에 시작. 0.0초 만세(194–195), 24.0초 비어져 나온 덮개(196–199), 40.0초 고개를 들었다(200), 44.0초 모자챙의 인사(201–205), 60.0초 쫓아가오?(206–213), 102.6초 그 사이의 틈(214–217), 123.6초 넘어가지 않은 얼굴들(218–220)"
+      },
+      "silence": "40.0–44.0초",
+      "render": "MusyngKite 클라리넷·호른·첼로·바순·피아노·현악 뜯기·현악·높은 현악·낮은 현악·하프",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep06-torn-place-fit",
+      "title": "폴라리스 6화 · 뜯긴 자리 (장면에 맞춤)",
+      "abc": "fit/torn-place-fit.abc",
+      "file": "polaris-ep06-torn-place-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 184.6,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "6화 16:50.1에 시작. 0.0초 굴 안이 켜짐(228–230), 15.2초 움직이는 것을 보는 눈(232–237), 45.7초 찻잔이 멈춤(238–244), 69.1초 나흘 전이에요(245–249), 96.7초 지워지는 점들(250–253), 116.5초 이 도시는 누가 지켜요(254–258), 149.1초 미르가 먼저 온 거네(259–265)"
+      },
+      "silence": null,
+      "render": "MusyngKite 플루트·클라리넷·피아노·현악·낮은 현악·하프",
+      "status": "fitted"
+    },
+    {
+      "id": "polaris-ep06-polaris-fit",
+      "title": "폴라리스 6화 · 폴라리스 (장면에 맞춤)",
+      "abc": "fit/polaris-fit.abc",
+      "file": "polaris-ep06-polaris-fit",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 135.6,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "6화 21:15.3에 시작. 0.0초 강물 소리(281), 6.2초 홍산이 입을 열다(283–284), 25.4초 나 방금 우리라고 했네(285–288), 40.6초 넷이면 이름이 있어야지(289–290), 53.6초 길 잃은 포수가 찾는 별(292–297), 89.6초 폴라리스(298–303), 114.9초 지금은 그 곁에 이름 둘이 있다(304–306)"
+      },
+      "silence": null,
+      "render": "MusyngKite 플루트·클라리넷·첼로·피아노·현악·낮은 현악·하프",
+      "status": "fitted"
     }
   ]
 }
