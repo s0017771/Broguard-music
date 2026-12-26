@@ -1,0 +1,99 @@
+X:1
+T:폴라리스 6화 · 뜯긴 자리
+T:Polaris Ep.6 · The Torn Edge
+R:VR 드라마 장면 음악 (한 번)
+M:4/4
+L:1/8
+Q:1/4=63
+%%score { 1 | 2 | 3 | 4 | 5 | 6 | 7 }
+V:1 clef=treble name="권비연 (플루트)"
+V:2 clef=treble name="은심 (클라리넷)"
+V:3 clef=treble name="피아노 오른손 (미르)"
+V:4 clef=bass name="피아노 왼손"
+V:5 clef=treble name="현악"
+V:6 clef=bass name="낮은 현악"
+V:7 clef=treble name="하프"
+K:Am
+% 6화 컷 228–265. 초안(2026-12-26). 치프엔지니어가 이 곡에 맞춰 찍고, 자막 시각이 나오면 길이와 숨을 맞춘다.
+% 「소매치기예요?」의 가락이 느리게 돌아온다. 이제 빈 박이 뜯긴 자리로 들린다. 끝에 가서도 빈 박은 메워지지 않고, 둘레가 따뜻해질 뿐이다.
+% ♩=63, 40마디 152.4초. 코드 기호는 넣지 않았다.
+% 1–4마디 — 1마디 굴 안이 켜짐(228–230)
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z4 g'4 | z4 c''4 | z4 e''4 | z4 d''4 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] [G,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] z8 | z8 | CEGceg z2 | z8 |
+% 5–8마디 — 5마디 움직이는 것을 보는 눈(231–237)
+[V:1] gac'e' z2 d'2 | c'4 z2 g2 | ac'e'g' z2 e'2 | d'6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,E,A,CECA,E, | C,G,CEGECG, | A,,E,A,CECA,E, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CE]8 | [G,CE]8 | [A,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] Aceac' z3 | z8 | z8 | z8 |
+% 9–12마디
+[V:1] gac'e' z2 d'2 | e'4 z2 g'2 | f'2e'2 z2 d'2 | c'6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] A,,E,A,CECA,E, | C,G,CEGECG, | D,A,DFAFDA, | C,G,CEGECG, |
+[V:5] [A,CE]8 | [G,CE]8 | [A,DF]8 | [G,CE]8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] z8 | z8 | z8 | z8 |
+% 13–16마디 — 13마디 찻잔이 멈춤(238–244)
+[V:1] f4 z2 c'2 | b4 z4 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z4 e'4 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] [A,CF]8 | [^G,B,E]8 | [A,CE]8 | [^G,B,E]8 |
+[V:6] [F,,C,]8 | [E,,B,,]8 | [A,,E,]8 | [E,,B,,]8 |
+[V:7] z8 | z8 | z8 | z8 |
+% 17–20마디 — 17마디 나흘 전이에요(245–249)
+[V:1] e4 z2 c2 | d4 z4 | c2e2 z2 A2 | B6 z2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] [A,CE]8 | [A,DF]8 | [A,CE]8 | [^G,B,E]8 |
+[V:6] [A,,E,]8 | [D,A,]8 | [A,,E,]8 | [E,,B,,]8 |
+[V:7] z8 | z8 | z8 | z8 |
+% 21–24마디
+[V:1] A4 z2 c2 | d2f2 z2 a2 | e4 z4 | ^g4 b4 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] [A,CF]8 | [A,DF]8 | [A,CE]8 | [^G,B,E]8 |
+[V:6] [F,,C,]8 | [D,A,]8 | [A,,E,]8 | [E,,B,,]8 |
+[V:7] z8 | z8 | z8 | z8 |
+% 25–28마디 — 25마디 지워지는 점들(250–253)
+[V:1] a2f2 d4 | e4 z4 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] a'4 f'4 | e'4 z4 | b4 z4 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] [A,DF]8 | [A,CE]8 | [^G,B,E]8 | [^G,B,E]8 |
+[V:6] [D,A,]8 | [A,,E,]8 | [E,,B,,]8 | [E,,B,,]8 |
+[V:7] z8 | z8 | z8 | z8 |
+% 29–32마디 — 29마디 이 도시는 누가 지켜요(254–258)
+[V:1] f4 c'4 | g4 e4 | f4 a4 | e8 |
+[V:2] A8 | G8 | A8 | c8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] F,,C,F,A,CA,F,C, | C,G,CEGECG, | D,A,DFAFDA, | A,,E,A,CECA,E, |
+[V:5] [A,CF]8 | [G,CE]8 | [A,DF]8 | [A,CE]8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] z8 | z8 | z8 | z8 |
+% 33–36마디 — 35마디 미르가 먼저 온 거네(259–265)
+[V:1] a4 z2 c'2 | d'8 | z8 | z8 |
+[V:2] c8 | d8 | z4 G2c2 | B8 |
+[V:3] z8 | z8 | z4 g'4 | z4 d''4 |
+[V:4] F,,C,F,A,CA,F,C, | G,,D,G,B,DB,G,D, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:5] [A,CF]8 | [G,B,D]8 | [G,CE]8 | [G,B,D]8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] z8 | z8 | z8 | z8 |
+% 37–40마디
+[V:1] gac'e' z2 d'2 | e'4 z2 g'2 | f'2e'2 z2 d'2 | c'6 z2 |]
+[V:2] z8 | z8 | z8 | z8 |]
+[V:3] z8 | z8 | z8 | z8 |]
+[V:4] A,,E,A,CECA,E, | C,G,CEGECG, | D,A,DFAFDA, | z8 |]
+[V:5] [A,CE]8 | [G,CE]8 | [A,DF]8 | [G,CE]8 |]
+[V:6] z8 | z8 | z8 | z8 |]
+[V:7] Aceac' z3 | z8 | z8 | z8 |]
