@@ -1,0 +1,101 @@
+X:1
+T:폴라리스 7화 · 그놈
+T:Polaris Ep.7 · That Star
+R:VR 드라마 장면 음악 (한 번)
+M:4/4
+L:1/8
+Q:1/4=56
+%%score { 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 }
+V:1 clef=treble name="피아노 오른손 (북극성)"
+V:2 clef=treble name="권비연 (플루트)"
+V:3 clef=treble name="은심 (클라리넷)"
+V:4 clef=bass name="홍산 (첼로)"
+V:5 clef=treble name="병사 (먼 호른)"
+V:6 clef=bass name="피아노 왼손"
+V:7 clef=treble name="현악"
+V:8 clef=bass name="낮은 현악"
+V:9 clef=treble name="하프"
+K:Am
+% 7화 컷 241–261. 초안(2026-12-26). 치프엔지니어가 이 곡에 맞춰 찍고, 자막 시각이 나오면 길이와 숨을 맞춘다.
+% 5마디 아주 높은 피아노가 6화 「폴라리스」의 가락을 여리게. 끝은 4화 병사의 가락이고, 마지막 음은 이번에 온다.
+% ♩=56, 32마디 137.1초. 코드 기호는 넣지 않았다.
+% 1–4마디 — 1마디 걷힌 안개(241–244)
+[V:1] z8 | z8 | z8 | z4 z2 d'2 |
+[V:2] z8 | a4 z2 c'2 | g4 z4 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] [A,E]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:8] z8 | z8 | z8 | z8 |
+[V:9] z8 | z8 | z8 | z8 |
+% 5–8마디 — 5마디 국자 끝의 별 둘(245–250)
+[V:1] a'2b'2 c''3b'/2a'/2 | a'3a'/2g'/2 f'2c'2 | g'3a'/2g'/2 e'2c'2 | d'3e'/2d'/2 b2g2 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:7] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:8] z8 | z8 | z8 | z8 |
+[V:9] Aceac' z3 | z8 | z8 | z8 |
+% 9–12마디
+[V:1] a'2b'2 c''3b'/2a'/2 | a'3a'/2g'/2 f'2c'2 | g'2a'2 b'2d''2 | c''8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | G,,D,G,B,DB,G,D, | C,G,CEGECG, |
+[V:7] [A,CE]8 | [A,CF]8 | [G,B,D]8 | [G,CE]8 |
+[V:8] z8 | z8 | z8 | z8 |
+[V:9] z8 | z8 | z8 | z8 |
+% 13–16마디 — 13마디 사람들이 길이었는지도(251–253)
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] a4 c'4 | g4 z2 e2 | f4 a4 | b8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] F,,C,F,A,CA,F,C, | C,G,CEGECG, | D,A,DFAFDA, | G,,D,G,B,DB,G,D, |
+[V:7] [A,CF]8 | [G,CE]8 | [A,DF]8 | [G,B,D]8 |
+[V:8] z8 | z8 | z8 | z8 |
+[V:9] FAcfa z3 | z8 | z8 | z8 |
+% 17–20마디 — 17마디 새 줄을 적는 은심(254–256)
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] c2e2 a4 | a4 f4 | e4 G4 | d8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] A,,E,A,CECA,E, | F,,C,F,A,CA,F,C, | C,G,CEGECG, | G,,D,G,B,DB,G,D, |
+[V:7] [A,CE]8 | [A,CF]8 | [G,CE]8 | [G,B,D]8 |
+[V:8] z8 | z8 | z8 | z8 |
+[V:9] z8 | z8 | z8 | z8 |
+% 21–24마디 — 21마디 그 곁에 놓다(257–258)
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] F,4 A,4 | G,4 E4 | D4 F4 | D8 |
+[V:5] z8 | z8 | z8 | z8 |
+[V:6] F,,C,F,A,CA,F,C, | C,G,CEGECG, | D,A,DFAFDA, | G,,D,G,B,DB,G,D, |
+[V:7] [A,CF]8 | [G,CE]8 | [A,DF]8 | [G,B,D]8 |
+[V:8] [F,,C,]8 | [C,G,]8 | [D,A,]8 | [G,,D,]8 |
+[V:9] z8 | z8 | z8 | z8 |
+% 25–28마디 — 25마디 다는 안 되겠지, 되는 만큼만(259–261)
+[V:1] z8 | z8 | z8 | z8 |
+[V:2] z8 | z8 | z8 | z8 |
+[V:3] z8 | z8 | z8 | z8 |
+[V:4] z8 | z8 | z8 | z8 |
+[V:5] D2E2 G4 | A3G E4 | D4 z4 | E8 |
+[V:6] z8 | z8 | z8 | z8 |
+[V:7] [G,CE]8 | [A,CE]8 | [G,B,D]8 | [A,CE]8 |
+[V:8] [C,G,]8 | [A,,E,]8 | [G,,D,]8 | [A,,E,]8 |
+[V:9] z8 | z8 | z8 | z8 |
+% 29–32마디
+[V:1] z8 | z8 | z8 | z8 |]
+[V:2] z8 | z8 | z8 | z8 |]
+[V:3] z8 | z8 | z8 | z8 |]
+[V:4] z8 | z8 | z8 | z8 |]
+[V:5] D2E2 G4 | c3B A4 | G4 z4 | A8 |]
+[V:6] z8 | z8 | z8 | z8 |]
+[V:7] [G,CE]8 | [A,CF]8 | [G,CE]8 | [A,CF]8 |]
+[V:8] [C,G,]8 | [F,,C,]8 | [C,G,]8 | [F,,C,]8 |]
+[V:9] z8 | z8 | z8 | z8 |]

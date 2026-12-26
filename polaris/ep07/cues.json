@@ -1,0 +1,215 @@
+{
+  "project": "polaris",
+  "episode": "ep07",
+  "updated": "2026-12-26",
+  "note": "자막 시각이 나오기 전의 초안. 치프엔지니어가 곡에 맞춰 찍고, 시각이 나오면 길이와 숨을 맞춘다. 대표님이 들어 보고 정하신다.",
+  "tracks": [
+    {
+      "id": "polaris-ep07-red-ball",
+      "title": "폴라리스 7화 · 붉은 공",
+      "abc": "red-ball.abc",
+      "file": "polaris-ep07-red-ball",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 80.4,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 1–27. 0.0초 그친 사이렌(1–2), 5.5초 하나네(3–8), 27.3초 싸우러 가오?(9–12), 38.2초 싸우지 말래요(13–17), 49.1초 하늘 본 적 있어요?(18–24), 65.5초 다녀오시오, 손님(25–27)"
+      },
+      "silence": null,
+      "render": "MusyngKite 플루트·첼로·클라리넷·현악 뜯기·피아노·현악",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep07-take-off",
+      "title": "폴라리스 7화 · 못생긴 비행기",
+      "abc": "take-off.abc",
+      "file": "polaris-ep07-take-off",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 68.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 44–60. 0.0초 기침하는 엔진(44–46), 7.3초 맨 뒤 자리(47–49), 14.5초 땅이 떨어져 나감(50), 29.1초 바람과 두 줄기 강(51–54), 43.6초 안개 위의 열두 대(55–58), 58.2초 그 눈이 멈췄다(59)"
+      },
+      "silence": "35마디부터(61.8초–)",
+      "render": "MusyngKite 플루트·호른·피아노·현악 뜯기·달리는 현악·현악·낮은 현악·떠는 현악",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep07-bait",
+      "title": "폴라리스 7화 · 미끼",
+      "abc": "bait.abc",
+      "file": "polaris-ep07-bait",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 114.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 82–113. 0.0초 솜에서 떠오름(82–84), 8.0초 움직이는 걸 보게 돼 있어요(85–89), 24.0초 점은 그대로 갔다(90–91), 40.0초 번쩍이는 날개(92–93), 48.0초 ……물었다(94–95), 52.0초 올라갔다가 잠기고(96–102), 68.0초 커졌습니다, 작아졌습니다(100–104), 84.0초 덤비지 말라잖아요(105–112), 100.0초 솜이 삼킴(113)"
+      },
+      "silence": "25마디(48–50초), 55마디부터(108초–)",
+      "render": "MusyngKite 플루트·첼로·현악 뜯기·피아노·달리는 현악·떠는 현악·낮은 현악·현악·하프",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep07-inside-the-white",
+      "title": "폴라리스 7화 · 흰 것 속",
+      "abc": "inside-the-white.abc",
+      "file": "polaris-ep07-inside-the-white",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 90.4,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.45,
+      "suggestedCues": {
+        "drama": "컷 114–131. 0.0초 흰 것뿐이었다(114–116), 19.2초 거짓말하는 몸(117–122), 38.4초 나가면 사람의 불빛은 보입니다(123–128), 57.6초 당신 혼자의 것입니다(129–130), 76.8초 나가요(131)"
+      },
+      "silence": "거의 전체가 여림, 18마디(81.6초–)는 빔",
+      "render": "MusyngKite 플루트·피아노·높은 현악·떠는 현악",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep07-line-of-lights",
+      "title": "폴라리스 7화 · 불빛의 줄",
+      "abc": "line-of-lights.abc",
+      "file": "polaris-ep07-line-of-lights",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 148.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 132–161. 0.0초 어둠, 그 아래의 줄(132–136), 32.0초 열한 시 쪽으로(137–144), 64.0초 굽이를 읽다(145–147), 80.0초 늦었다, 소나무(148–149), 88.0초 굽기 전에 말해요(150–152), 96.0초 위의 두 불빛(153–155), 120.0초 하나는 집에 가고 싶어 했습니다(156–161)"
+      },
+      "silence": "22마디(84–88초)",
+      "render": "MusyngKite 플루트·호른·피아노·현악·낮은 현악·높은 현악",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep07-sea-of-cotton",
+      "title": "폴라리스 7화 · 솜의 바다",
+      "abc": "sea-of-cotton.abc",
+      "file": "polaris-ep07-sea-of-cotton",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 80.5,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 165–176. 0.0초 흰 것을 뚫고(165), 7.0초 빛이었다(166–167), 34.8초 갔다(168–170), 41.7초 젖은 눈가(171–172), 55.7초 함께 세다, 열하나(173–175), 66.1초 엔진이 멎음(176)"
+      },
+      "silence": null,
+      "render": "MusyngKite 플루트·호른·피아노·현악 뜯기·현악·낮은 현악·떠는 현악·하프",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep07-taken-along",
+      "title": "폴라리스 7화 · 데리고 간 거예요",
+      "abc": "taken-along.abc",
+      "file": "polaris-ep07-taken-along",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 78.3,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 188–201. 0.0초 처음에는 얇았다가(188), 11.4초 굵어지는 웃음(189), 34.3초 데리고 간 거예요(190–195), 45.7초 석 달 전의 병사(196–198), 68.6초 그럼 살았다고 쳐요(199–201)"
+      },
+      "silence": null,
+      "render": "MusyngKite 플루트·호른·피아노·현악 뜯기·현악·낮은 현악·하프",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep07-fur-hat",
+      "title": "폴라리스 7화 · 털모자",
+      "abc": "fur-hat.abc",
+      "file": "polaris-ep07-fur-hat",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 132.0,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 202–240. 0.0초 저녁, 내려간 공(202–206), 16.0초 얼굴마다 비춰 보면서요(207–217), 48.0초 눈먼 포수요(218–229), 64.0초 미안할 일이 아니에요(230–233), 96.0초 아버지 것이오(234–239), 112.0초 싸 두라고요(240)"
+      },
+      "silence": null,
+      "render": "MusyngKite 첼로·클라리넷·플루트·피아노·현악 뜯기·현악·높은 현악·낮은 현악",
+      "status": "draft"
+    },
+    {
+      "id": "polaris-ep07-that-star",
+      "title": "폴라리스 7화 · 그놈",
+      "abc": "that-star.abc",
+      "file": "polaris-ep07-that-star",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 141.1,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 241–261. 0.0초 걷힌 안개(241–244), 17.1초 국자 끝의 별 둘(245–250), 51.4초 사람들이 길이었는지도(251–253), 68.6초 새 줄을 적는 은심(254–256), 85.7초 그 곁에 놓다(257–258), 102.9초 다는 안 되겠지, 되는 만큼만(259–261)"
+      },
+      "silence": null,
+      "render": "MusyngKite 피아노·플루트·클라리넷·첼로·호른·현악·낮은 현악·하프",
+      "status": "draft"
+    }
+  ]
+}
