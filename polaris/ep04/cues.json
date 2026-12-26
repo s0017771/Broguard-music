@@ -2,7 +2,7 @@
   "project": "polaris",
   "episode": "ep04",
   "updated": "2026-12-26",
-  "note": "자막 시각이 나오기 전의 초안. 장면이 만들어지면 길이와 숨을 맞춘다. 대표님이 들어 보고 정하신다.",
+  "note": "컷 1–150은 치프엔지니어가 초안에 맞춰 찍어 그대로 쓴다(2026-12-26 대조). 끝의 회상은 cello-greeting-full로 맞췄다. 대표님이 들어 보고 정하신다.",
   "tracks": [
     {
       "id": "polaris-ep04-do-you-not-sleep",
@@ -131,10 +131,32 @@
       "fadeOut": 0,
       "volume": 0.5,
       "suggestedCues": {
-        "drama": "컷 143–156. 17.1초 \"이름도 못 물어봤어요?\"(145), 34.3초 \"이름 없는 사람이\"(147), 51.4초 홍산의 인사(148–150), 94.3초 기록(151)"
+        "drama": "컷 143–156. 17.1초 \"이름도 못 물어봤어요?\"(145), 34.3초 \"이름 없는 사람이\"(147), 51.4초 홍산의 인사(148–150), 94.3초 기록(151) (뒤쪽은 cello-greeting-full로 바뀜)"
       },
       "render": "MusyngKite 첼로·클라리넷·호른·피아노·현악 합주",
       "status": "draft"
+    },
+    {
+      "id": "polaris-ep04-cello-greeting-full",
+      "title": "폴라리스 4화 · 첼로의 인사 (끝까지 이은 판)",
+      "abc": "fit/cello-greeting-full.abc",
+      "file": "polaris-ep04-cello-greeting-full",
+      "formats": [
+        "wav",
+        "mp3"
+      ],
+      "oneShot": true,
+      "length": 156.83,
+      "loopStart": null,
+      "loopEnd": null,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "volume": 0.5,
+      "suggestedCues": {
+        "drama": "컷 143–156, 됭케르크 구출 회상 포함(시각 2026-12-26 11:40). 94.3초 기록실(155), 102.8초 군함과 배들(63), 122.8초 건져 올리는 손(65), 126.8초 삼십삼만(152), 143.9초 이름 모름(156)"
+      },
+      "render": "MusyngKite 첼로·클라리넷·호른·피아노·현악 합주",
+      "status": "fitted"
     }
   ]
 }
