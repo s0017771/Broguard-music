@@ -542,3 +542,73 @@ test('validateAndFix: 줄 충돌 시 해당 자리 베이스를 자동 생략', 
   assert.equal(events[0].bass, null, '충돌 베이스는 제거');
   assert.ok(!events[0].frets.some(f => f.isBass), '베이스 프렛 제거');
 });
+
+// ---------- 작곡 세션 점검 반영 (2027-01): 주석 글자·옥타브 유지·모든 성부 ----------
+test('parseABC: "^rit." "_설명" 같은 주석 글자는 코드로 읽지 않는다', () => {
+  const song = TabCore.parseABC('X:1\nM:4/4\nL:1/4\nK:C\n"C"c d "^rit."e "_글자"f | "G"g2 "Am"a2 |]');
+  const syms = [];
+  song.voices['1'].events.forEach(e => { if (e.type === 'note' && e.chordSym) syms.push(e.chordSym); });
+  assert.deepEqual(syms, ['C', 'G', 'Am']);
+});
+
+test('convert: 사용 코드에 주석 글자가 섞이지 않는다', () => {
+  const res = TabCore.convert('X:1\nM:4/4\nL:1/4\nK:C\n"C"c d "^rit."e "_글자"f | "G"g2 "Am"a2 |]',
+    { arrange: 'off', octaveShift: '0', bass: 'off' });
+  assert.ok(res.ok);
+  assert.deepEqual(res.report.usedChords, ['C', 'G', 'Am']);
+});
+
+test('chooseShift: 9프렛 이내로 연주 가능한 곡을 같은 조의 옥타브로 옮기지 않는다', () => {
+  const key = TabCore.parseKey('Am');
+  const inRange = [69, 71, 72, 69, 67, 64, 69, 72];   // E4~C5 — 전부 9프렛 이내
+  const sh = TabCore.chooseShift(inRange, key, 15);
+  assert.ok(!(sh !== 0 && sh % 12 === 0), '순수 옥타브 이동 금지: ' + sh);
+  const tooHigh = [84, 86, 88, 91, 93];               // C6~A6 — 기타 저포지션 불가
+  const sh2 = TabCore.chooseShift(tooHigh, TabCore.parseKey('C'), 15);
+  assert.ok(sh2 <= -12, '음역 밖 피아노 곡은 여전히 내린다: ' + sh2);
+});
+
+test('자동 편곡: 이미 기타 음역(A4~C5)으로 적은 멜로디는 같은 조 옥타브로 내리지 않는다', () => {
+  const res = TabCore.convert(
+    'X:1\nM:4/4\nL:1/8\nK:Am\n"Am"a2 b2 c\'2 a2 | "F"a2 g2 e2 a2 | "G"b2 a2 g2 e2 | "Am"a8 |]',
+    { arrange: 'auto', bass: 'off' });
+  assert.ok(res.ok);
+  assert.ok(!(res.shift !== 0 && res.shift % 12 === 0), '같은 조 옥타브 이동 없음: ' + res.shift);
+});
+
+test('폴라리스 기타 편곡: 원조 유지 + 옥타브 0 + 모든 성부 = 편곡 그대로 변환', () => {
+  // 멜로디에 12프렛 하모닉스(A5=81)가 있어 자동 편곡은 여전히 낮출 수 있다 —
+  // 미리 편곡된 악보의 정답 경로는 원조 유지 + 모든 성부.
+  const abc = readFileSync(join(root, 'polaris/guitar/polaris-theme-guitar.abc'), 'utf8');
+  const res = TabCore.convert(abc, { voice: 'all', arrange: 'off', octaveShift: '0', bass: 'off' });
+  assert.ok(res.ok);
+  assert.equal(res.shift, 0);
+  assert.equal(res.mergedVoices, true);
+  assert.ok(!res.bassApplied);
+});
+
+test('convert(voice=all): 다중 성부를 버리지 않고 한 타브로 합친다 — 베이스 반주는 덧입히지 않음', () => {
+  const res = TabCore.convert(PIANO_ABC, { voice: 'all', arrange: 'off', octaveShift: '0', bass: 'boomchick' });
+  assert.ok(res.ok);
+  assert.equal(res.mergedVoices, true);
+  assert.equal(res.voiceUsed, '(모든 성부)');
+  assert.ok(!res.bassApplied, '모든 성부 모드에서는 자동 베이스 반주 없음');
+  const firstNote = res.events.find(e => e.type === 'note');
+  assert.ok(firstNote.midis.includes(67) && firstNote.midis.includes(48),
+    'RH G4(67)+LH C3(48)가 한 화음: ' + JSON.stringify(firstNote.midis));
+  const bars = res.events.filter(e => e.type === 'bar').length;
+  assert.ok(bars >= 8, '마디선 유지: ' + bars);
+});
+
+test('mergeVoices: 폴라리스 3성부가 전부 들어가고 전체 길이가 보존된다', () => {
+  const abc = readFileSync(join(root, 'polaris/guitar/polaris-theme-guitar.abc'), 'utf8');
+  const song = TabCore.parseABC(abc);
+  const merged = TabCore.mergeVoices(song);
+  const lenOf = evs => evs.reduce((a, e) => a + (e.dur || 0), 0);
+  const mLen = lenOf(merged.events);
+  const v1Len = lenOf(song.voices[song.voiceOrder[0]].events);
+  assert.ok(Math.abs(mLen - v1Len) < 1e-3, '길이 보존: ' + mLen + ' vs ' + v1Len);
+  // 베이스 성부(V:3)의 저음이 합쳐진 이벤트에 존재
+  const hasLow = merged.events.some(e => e.type === 'note' && e.midis.some(m2 => m2 < 52));
+  assert.ok(hasLow, 'V:3 베이스 음이 포함됨');
+});
