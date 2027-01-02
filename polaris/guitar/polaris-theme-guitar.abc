@@ -1,0 +1,53 @@
+X:1
+T:폴라리스 · 주제곡 — 흐르는 밤 (기타 핑거스타일)
+T:Polaris · Main Theme — The Flowing Night (Fingerstyle Guitar)
+R:기타 핑거스타일 · 카포 5
+M:4/4
+L:1/16
+Q:1/4=68
+%%score {(1 2) | 3}
+V:1 clef=treble name="Guitar"
+V:2 clef=treble
+V:3 clef=bass
+%%MIDI program 24
+K:Am
+% 폴라리스 주제곡 「흐르는 밤」 완주판(polaris/ep11/polaris-theme-flowing-night-complete.abc)을 기타 한 대로 편곡. 운지는 같은 폴더의 .txt 타브가 정본.
+% 카포 5에 Em 모양으로 친다 → 실제 소리는 Am(드라마 음악과 같은 조). 이 악보는 카포를 낀 실제 소리 높이로 적었다.
+% 성부: V:1 멜로디(손가락 a·m), V:2 채움음(손가락 i·m), V:3 베이스(엄지 p). 기타는 실제 소리보다 한 옥타브 높게 적는 관례가 있지만, 여기서는 실제 소리 그대로 적었다.
+% 구성: 도입 1–4 · 주제 5–12 · 잔물결 13–20(해머온·풀오프) · 깊은 물살 21–28(클라이맥스, 5~8프렛) · 주제의 귀환 29–36 · 맺음 37–40(12프렛 하모닉스로 끝)
+% ===== 1–4마디: 도입 =====
+[V:1] !mp!z8 E4 A4 | z8 c4 A4 | z8 G4 E4 | z8 E4 G4 |
+[V:2] z2 C2 E2 C4 z6 | z2 C2 F2 C4 z6 | z2 C2 E2 C4 z6 | z2 D2 G2 D4 z6 |
+[V:3] A,,8 E,8 | F,8 C,8 | C,8 G,8 | G,8 D,8 |
+% ===== 5–12마디: 주제 =====
+[V:1] A4 B4 c6 B A | A6 A G F4 C4 | G6 A G E4 C4 | D6 E D B,4 G,4 |
+[V:2] z6 E4 z6 | z12 z2 A,2 | z12 z2 E,2 | z16 |
+[V:3] A,,8 E,8 | F,8 C,8 | C,8 G,8 | G,8 D,8 |
+[V:1] A4 B4 c6 B A | A6 A G F4 C4 | G6 A G E4 G4 | A8 ^G4 E4 |
+[V:2] z6 E4 z6 | z12 z2 A,2 | z12 z2 C2 | z6 D4 z4 ^G,2 |
+[V:3] A,,8 E,8 | F,8 C,8 | C,8 G,8 | E,8 B,,8 |
+% ===== 13–20마디: 잔물결 =====
+[V:1] A4 B4 c4 B c B A | A6 A G F4 C4 | G6 A G E4 C4 | D6 E D B,4 G,4 |
+[V:2] z2 C4 E4 C4 z2 | z2 C4 z4 A,4 A,2 | z2 C4 z4 E,4 E,2 | z16 |
+[V:3] A,,8 E,8 | F,8 C,8 | C,8 G,8 | G,8 D,8 |
+[V:1] A4 B4 c4 B c B A | A6 A G F4 C4 | G6 A G E4 G4 | A4 B4 ^G4 E4 |
+[V:2] z2 C4 E4 C4 z2 | z2 C4 z4 A,4 A,2 | z2 C4 z4 E,4 C2 | z2 D4 ^G,4 D4 G,2 |
+[V:3] A,,8 E,8 | F,8 C,8 | C,8 G,8 | E,8 B,,8 |
+% ===== 21–28마디: 깊은 물살 (클라이맥스, 5~8프렛) =====
+[V:1] !mf!d6 c d f4 d4 | e6 d e c4 A4 | !f!f6 e f c4 A4 | e8 B4 ^G4 |
+[V:2] z2 F4 z4 A4 F2 | z2 C4 z4 C4 C2 | z2 C4 z4 F4 C2 | z2 D4 ^G4 D4 D2 |
+[V:3] D,8 D,8 | A,,8 A,,8 | F,8 F,8 | E,8 E,8 |
+[V:1] d6 c d f4 d4 | e6 d e c4 A4 | f4 e4 d4 c4 | B6 c B ^G4 E4 |
+[V:2] z2 F4 z4 A4 F2 | z2 C4 z4 C4 C2 | z2 C4 A4 C4 F2 | z2 D4 z4 D4 D2 |
+[V:3] D,8 D,8 | A,,8 A,,8 | F,8 F,8 | E,8 E,8 |
+% ===== 29–36마디: 주제의 귀환 =====
+[V:1] !p!A4 B4 c6 B A | A6 A G F4 C4 | G6 A G E4 C4 | D6 E D B,4 G,4 |
+[V:2] z6 E4 z6 | z12 z2 A,2 | z12 z2 E,2 | z16 |
+[V:3] A,,8 E,8 | F,8 C,8 | C,8 G,8 | G,8 D,8 |
+[V:1] A4 B4 c6 B A | A6 A G F4 C4 | G6 A G E4 G4 | A8 ^G4 E4 |
+[V:2] z6 E4 z6 | z12 z2 A,2 | z12 z2 C2 | z6 D4 z4 ^G,2 |
+[V:3] A,,8 E,8 | F,8 C,8 | C,8 G,8 | E,8 B,,8 |
+% ===== 37–40마디: 맺음 =====
+[V:1] !pp!E4 A4 c8 | c4 B4 A8 | [Q:1/4=62]"^rit."B4 ^G4 E8 | [Q:1/4=56]z8 "_하모닉스(12프렛)"[cea]8 |]
+[V:2] z6 C4 z4 E2 | z6 F4 z4 C2 | z6 D4 z4 ^G,2 | [CEA]16 |]
+[V:3] A,,8 E,8 | F,8 C,8 | E,8 B,,8 | A,,16 |]

@@ -1,8 +1,8 @@
 {
   "album": "폴라리스",
   "category": "영화음악",
-  "updated": "2026-12-25",
-  "count": 45,
+  "updated": "2027-01-02",
+  "count": 46,
   "tracks": [
     {"no": 1, "id": "polaris-ep11-theme", "title": "폴라리스 · 주제곡", "file": "ep11/polaris-theme.abc"},
     {"no": 2, "id": "polaris-ep11-theme-a", "title": "폴라리스 · 주제곡 시안 A — 별을 올려다보며", "file": "ep11/polaris-theme-a.abc"},
@@ -48,6 +48,7 @@
     {"no": 42, "id": "polaris-ep01-chase-start-breath-pad", "title": "폴라리스 1화 · 쫓김의 시작 (숨을 비운 판) (현악 위의 피아노)", "file": "ep01/chase-start-breath-pad.abc"},
     {"no": 43, "id": "polaris-ep01-game-aeja-pad", "title": "폴라리스 1화 · 게임: 애자 (현악 위의 피아노)", "file": "ep01/game-aeja-pad.abc"},
     {"no": 44, "id": "polaris-ep01-waking-pad", "title": "폴라리스 1화 · 깨어남 (현악 위의 피아노)", "file": "ep01/waking-pad.abc"},
-    {"no": 45, "id": "polaris-ep01-ending-pad", "title": "폴라리스 1화 · 끝 — 흐르는 밤 (완주판) (현악 위의 피아노)", "file": "ep01/ending-pad.abc"}
+    {"no": 45, "id": "polaris-ep01-ending-pad", "title": "폴라리스 1화 · 끝 — 흐르는 밤 (완주판) (현악 위의 피아노)", "file": "ep01/ending-pad.abc"},
+    {"no": 46, "id": "polaris-theme-guitar-fingerstyle", "title": "폴라리스 · 주제곡 — 흐르는 밤 (기타 핑거스타일)", "file": "guitar/polaris-theme-guitar.abc"}
   ]
 }
